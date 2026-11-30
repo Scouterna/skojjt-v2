@@ -13,8 +13,17 @@
 <Router AppAssembly="typeof(Program).Assembly">
     <Found Context="routeData">
         <AuthorizeRouteView RouteData="routeData" DefaultLayout="typeof(Layout.MainLayout)">
-            <NotAuthorized>
-                <RedirectToLogin />
+            <NotAuthorized Context="authContext">
+                @if (authContext.User.Identity?.IsAuthenticated == true)
+                {
+                    @* Signed in but missing permission (e.g. Admin policy). Redirecting to login
+                       here would loop, since ScoutID signs the user straight back in via SSO. *@
+                    <MudAlert Severity="Severity.Error">Du har inte behörighet att visa denna sida.</MudAlert>
+                }
+                else
+                {
+                    <RedirectToLogin />
+                }
             </NotAuthorized>
         </AuthorizeRouteView>
         <FocusOnNavigate RouteData="routeData" Selector="h1" />

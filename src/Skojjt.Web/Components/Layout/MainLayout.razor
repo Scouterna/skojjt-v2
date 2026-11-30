@@ -3,6 +3,7 @@
 @inject ICurrentUserService CurrentUserService
 @inject IAdminModeService AdminModeService
 @inject IJSRuntime JS
+@inject NavigationManager NavigationManager
 @implements IDisposable
 
 <MudLayout>
@@ -46,7 +47,7 @@
                 </MudTooltip>
             </Authorized>
             <NotAuthorized>
-                <MudButton Color="Color.Inherit" Href="/login" StartIcon="@Icons.Material.Filled.Login">Logga in</MudButton>
+                <MudButton Color="Color.Inherit" Href="@RedirectToLogin.BuildLoginUrl(NavigationManager)" StartIcon="@Icons.Material.Filled.Login">Logga in</MudButton>
             </NotAuthorized>
         </AuthorizeView>
     </MudAppBar>

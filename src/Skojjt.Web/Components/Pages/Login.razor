@@ -22,14 +22,6 @@
             <MudText Typo="Typo.h4" Align="Align.Center">Logga in på Skojjt</MudText>
         </div>
 
-        @* Error messages *@
-        @if (!string.IsNullOrEmpty(Error))
-        {
-            <MudAlert Severity="Severity.Error" Class="mb-4" Dense="true">
-                @GetErrorMessage(Error)
-            </MudAlert>
-        }
-
         @* Environment banner for development *@
         @if (IsDevMode)
         {
@@ -159,17 +151,8 @@
         }
         else
         {
-            @* Real ScoutID login *@
-            <MudText Typo="Typo.body2" Color="Color.Secondary" Align="Align.Center" Class="mb-4">
-                Använd ditt ScoutID för att logga in
-            </MudText>
-
-            <MudAlert Severity="Severity.Info" Class="mb-4" Dense="true">
-                <MudText Typo="Typo.body2">
-                    ScoutID är Scouternas inloggningslösning. Du loggar in med samma uppgifter som på Scoutnet.
-                </MudText>
-            </MudAlert>
-
+            @* Real ScoutID login. The app's login buttons go straight to /auth/challenge;
+               this is only a fallback for old bookmarks and direct links to /login. *@
             <form method="get" action="/auth/challenge">
                 <input type="hidden" name="returnUrl" value="@ReturnUrl" />
                 <MudButton ButtonType="ButtonType.Submit"
@@ -257,9 +240,6 @@
     [SupplyParameterFromQuery]
     public string? ReturnUrl { get; set; }
 
-    [SupplyParameterFromQuery]
-    public string? Error { get; set; }
-
     private IScoutIdSimulator? ScoutIdSimulator => ServiceProvider.GetService<IScoutIdSimulator>();
 
     private bool IsDevMode => Environment.IsDevelopment();
@@ -279,12 +259,4 @@
         ScoutnetOptions.Value.BaseUrl;
 
     private string AppVersion => AppVersionHelper.GetVersion(Assembly.GetExecutingAssembly());
-
-    private string GetErrorMessage(string error) => error switch
-    {
-        "fallback_disabled" => "Nödinloggning är inte aktiverad.",
-        "invalid_credentials" => "Felaktig e-postadress eller lösenord. Endast administratörer kan använda nödinloggning.",
-        "scoutid_unavailable" => "ScoutID är för tillfället otillgängligt. Prova nödinloggningen nedan om du är administratör.",
-        _ => $"Ett fel uppstod: {error}"
-    };
 }

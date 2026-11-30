@@ -118,7 +118,7 @@ public class AuthController : Controller
     {
         if (string.IsNullOrEmpty(returnUrl) || !Url.IsLocalUrl(returnUrl))
         {
-            returnUrl = "/login";
+            returnUrl = "/";
         }
 
         await HttpContext.SignOutAsync(CookieAuthenticationDefaults.AuthenticationScheme);

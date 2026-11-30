@@ -1,14 +1,28 @@
 @inject NavigationManager NavigationManager
-@inject IConfiguration Configuration
 
 @code {
     protected override void OnInitialized()
     {
-        // Check if using development login
-        var loginPath = string.IsNullOrEmpty(Configuration["ScoutId:ClientId"]) 
-            ? "/login" 
-            : "/auth/challenge";
-            
-        NavigationManager.NavigateTo($"{loginPath}?returnUrl={Uri.EscapeDataString(NavigationManager.Uri)}", forceLoad: true);
+        NavigationManager.NavigateTo(BuildLoginUrl(NavigationManager), forceLoad: true);
+    }
+
+    /// <summary>
+    /// Builds the URL that starts a ScoutID login and returns to the current page afterwards.
+    /// /auth/challenge falls back to the dev login page when ScoutID isn't configured.
+    /// </summary>
+    public static string BuildLoginUrl(NavigationManager navigationManager)
+    {
+        // Must be a local (relative) URL, otherwise AuthController rejects it and returns to "/".
+        var returnUrl = "/" + navigationManager.ToBaseRelativePath(navigationManager.Uri);
+
+        // Don't return to the login page itself. Compare the whole path so e.g. /login-help isn't matched.
+        var path = new Uri(navigationManager.Uri).AbsolutePath.TrimEnd('/');
+        if (path.Equals(navigationManager.ToAbsoluteUri("/login").AbsolutePath, StringComparison.OrdinalIgnoreCase) ||
+            path.Equals(navigationManager.ToAbsoluteUri("/dev-login").AbsolutePath, StringComparison.OrdinalIgnoreCase))
+        {
+            returnUrl = "/";
+        }
+
+        return $"/auth/challenge?returnUrl={Uri.EscapeDataString(returnUrl)}";
     }
 }

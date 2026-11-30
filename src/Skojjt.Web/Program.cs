@@ -375,7 +375,13 @@ builder.Services.AddTransient<IClaimsTransformation, ScoutIdClaimsTransformation
 builder.Services.AddDistributedMemoryCache();
 builder.Services.AddSingleton<ITicketStore, DistributedCacheTicketStore>();
 builder.Services.AddOptions<CookieAuthenticationOptions>(CookieAuthenticationDefaults.AuthenticationScheme)
-    .Configure<ITicketStore>((options, ticketStore) => options.SessionStore = ticketStore);
+    .Configure<ITicketStore>((options, ticketStore) =>
+    {
+        options.SessionStore = ticketStore;
+        // Signed-in users who lack permission for a page (e.g. /admin) land here instead of
+        // the non-existent default /Account/AccessDenied.
+        options.AccessDeniedPath = "/access-denied";
+    });
 
 builder.Services.AddAuthorization(options =>
 {
@@ -387,14 +393,12 @@ builder.Services.AddAuthorization(options =>
     options.AddPolicy("GroupAccess", policy =>
         policy.RequireAuthenticatedUser());
 
-    // Policy for system administrators — accepts cookie auth or API key
+    // Policy for system administrators. Uses the default schemes so pages challenge via ScoutID.
+    // Don't add authentication schemes here: challenging Cookies + ApiKey together makes the
+    // ApiKey handler's 401 overwrite the login redirect. Endpoints that accept API keys
+    // (AdminController) list the schemes in their own [Authorize] attribute.
     options.AddPolicy("Admin", policy =>
-    {
-        policy.AddAuthenticationSchemes(
-            CookieAuthenticationDefaults.AuthenticationScheme,
-            ApiKeyAuthenticationHandler.SchemeName);
-        policy.RequireRole("Admin");
-    });
+        policy.RequireRole("Admin"));
 });
 
 builder.Services.AddCascadingAuthenticationState();

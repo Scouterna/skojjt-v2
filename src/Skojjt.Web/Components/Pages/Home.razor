@@ -1,6 +1,7 @@
 @page "/"
 @using Microsoft.JSInterop
 @inject IJSRuntime JSRuntime
+@inject NavigationManager NavigationManager
 
 <PageTitle>Skojjt - Hem</PageTitle>
 
@@ -83,7 +84,7 @@
                                     Color="Color.Primary" 
                                     Size="Size.Large" 
                                     FullWidth="true"
-                                    Href="/login"
+                                    Href="@RedirectToLogin.BuildLoginUrl(NavigationManager)"
                                     StartIcon="@Icons.Material.Filled.Login">
                             Logga in med ScoutID
                         </MudButton>

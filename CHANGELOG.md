@@ -1,5 +1,8 @@
 # Changelog
 
+## [2.5.18] - 2026-11-29
+* Skippa /login sidan för att logga in med scoutid.
+
 ## [2.5.17] - 2026-11-27
 * Uppdateringar för nya scoutid (json claims)
 * Bugfix: Det gick inte att ändra mötestiden.

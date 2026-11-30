@@ -361,8 +361,10 @@ The unified login page at `/login` automatically adapts to the environment:
    - Displays version number
 
 2. **Production mode** (ScoutID configured):
-   - Shows "Login with ScoutID" button
-   - Redirects to ScoutID for authentication
+   - The app's "Logga in" buttons skip this page and go straight to `/auth/challenge`,
+     which redirects to ScoutID
+   - `/login` itself only shows a "Logga in med ScoutID" button, as a fallback for
+     bookmarks and direct links
 
 ### Quick Login Endpoints
 
