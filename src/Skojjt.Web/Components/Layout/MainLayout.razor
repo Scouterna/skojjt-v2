@@ -9,10 +9,11 @@
 <MudLayout>
     <MudAppBar Elevation="1">
         <MudIconButton Icon="@Icons.Material.Filled.Menu" Color="Color.Inherit" Edge="Edge.Start" OnClick="@ToggleDrawer" />
-        <MudLink Href="/" Color="Color.Inherit" Underline="Underline.None" Class="d-flex align-center ml-2">
-            <MudImage Src="@Assets["img/icon.webp"]" Alt="Skojjt" Width="32" Height="32" Class="mr-2" />
-            <MudText Typo="Typo.h5" Color="Color.Inherit">Skojjt</MudText>
-        </MudLink>
+        @* Scouternas logotyp i Dis, ett streck och produktnamnet, som i Scoutnet 2 (css/scouterna-mud.css). *@
+        <a href="/" class="sn-brand ml-2" aria-label="Skojjt, startsidan">
+            <img class="sn-brand-logo" src="@Assets["img/brand/scouterna_lockup_dis.svg"]" alt="Scouterna" />
+            <span class="sn-brand-product">Skojjt</span>
+        </a>
         <MudSpacer />
         @if (AdminModeService.IsAdminModeActive)
         {
@@ -38,7 +39,7 @@
                 }
                 <MudTooltip Text="Min profil">
                     <MudLink Href="/me" Color="Color.Inherit" Underline="Underline.None" Class="d-flex align-center ml-2 mr-2">
-                        <MudIcon Icon="@Icons.Material.Filled.AccountCircle" Size="Size.Medium" Class="mr-1" />
+                        <span class="sn-avatar mr-2" aria-hidden="true">@Initial</span>
                         <MudText Typo="Typo.body2" Color="Color.Inherit" Class="d-none d-sm-inline">@CurrentUserService.DisplayName</MudText>
                     </MudLink>
                 </MudTooltip>
@@ -71,6 +72,10 @@
 
 @code {
     private bool _drawerOpen = true;
+
+    private string Initial => string.IsNullOrWhiteSpace(CurrentUserService.DisplayName)
+        ? "?"
+        : CurrentUserService.DisplayName.Trim()[..1].ToUpperInvariant();
 
     protected override void OnInitialized()
     {

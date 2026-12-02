@@ -1,9 +1,6 @@
-html, body {
-    font-family: 'Roboto', 'Helvetica Neue', Helvetica, Arial, sans-serif;
-}
-
+/* Typsnitt och färger kommer från Scouternas tema: Theme/SkojjtTheme.cs och css/scouterna-mud.css. */
 a, .btn-link {
-    color: #006bb7;
+    color: var(--mud-palette-secondary);
 }
 
 .btn-primary {
@@ -42,21 +39,11 @@ h1:focus {
 }
 
 .hover-card:hover {
-    box-shadow: 0 6px 20px rgba(2, 58, 90, 0.20) !important;
+    box-shadow: 0 8px 24px 0 rgb(42 36 24 / 16%) !important; /* shadow-md */
     transform: translateY(-2px);
 }
 
-/* Drawer visual separation */
-.mud-drawer {
-    border-right: 1px solid var(--mud-palette-divider);
-}
-
-/* Drawer active item accent */
-.mud-nav-link.active {
-    border-left: 3px solid var(--mud-palette-primary);
-    background-color: rgba(var(--mud-palette-primary-rgb), 0.08);
-    font-weight: 600;
-}
+/* Menyn och aktivt menyval: se css/scouterna-mud.css. */
 
 /* Smooth page transitions */
 .mud-main-content {

@@ -1,0 +1,166 @@
+/* Scouternas grafiska profil 2026 för MudBlazor: samma tema som Scoutnet 2.
+ *
+ * Färgerna sätts i Theme/SkojjtTheme.cs (MudBlazors palett) och kommer från Scouternas designtokens
+ * (scouterna-tokens.css). Här finns det som paletten inte räcker till: knappformerna från scout-button,
+ * aktivt menyval, kort, toppraden med logotypen och fokus. Färger tas från MudBlazors variabler
+ * (--mud-palette-*), så att ljust och mörkt läge följer temat. Instruktion: docs/scouterna-tema.md. */
+@import './scouterna-tokens.css';
+
+:root {
+    /* Knappformerna "cut" (handlingar) och "arrow" (navigering) från scout-button i Scouterna/ui. */
+    --shape-cut: polygon(3px 0, calc(100% - 3px) 0, 100% calc(100% - 3px), calc(100% - 3px) 100%, 0 100%, 0 3px);
+    --shape-arrow: polygon(0 0, calc(100% - 12px) 0, 100% 50%, calc(100% - 12px) 100%, 0 100%);
+    /* Profilens handklippta form för avataren. */
+    --cut-blob: polygon(30% 2%, 72% 0, 98% 28%, 100% 70%, 74% 98%, 28% 100%, 2% 72%, 0 30%);
+}
+
+html,
+body {
+    font-family: var(--font-family-body);
+}
+
+/* Länkar i sidans innehåll i Hav (mörkt läge: ljusare), som i Scoutnet 2. Toppraden behåller sin färg. */
+.mud-main-content a:not(.mud-button-root):not(.mud-nav-link):not(.mud-link) {
+    color: var(--mud-palette-secondary);
+}
+
+/* ---------------------------------------------------------------------------------------------
+   Knappar: fylld primär knapp får formen "cut", och en fylld knapp som är en länk (Href) formen
+   "arrow". Övriga knappar (kontur och text) är vanliga rutor med radien 4 px. */
+.mud-button-filled.mud-button-filled-primary,
+.mud-button-filled.mud-button-filled-secondary,
+.mud-button-filled.mud-button-filled-dark {
+    border-radius: 0;
+    box-shadow: none;
+    clip-path: var(--shape-cut);
+}
+a.mud-button-filled.mud-button-filled-primary,
+a.mud-button-filled.mud-button-filled-secondary,
+a.mud-button-filled.mud-button-filled-dark {
+    clip-path: var(--shape-arrow);
+    padding-right: 26px;
+}
+.mud-button-filled.mud-button-filled-primary:hover,
+.mud-button-filled.mud-button-filled-secondary:hover {
+    box-shadow: none;
+}
+/* Konturknappar: tunn kontur i textens färg, som "secondary" i scout-button. */
+.mud-button-outlined {
+    border-width: 1px;
+}
+
+/* ---------------------------------------------------------------------------------------------
+   Toppraden: logotypen i Dis, ett streck och produktnamnet. */
+.mud-appbar {
+    box-shadow: none;
+}
+.sn-brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: inherit;
+    text-decoration: none;
+}
+.sn-brand:hover {
+    text-decoration: none;
+}
+.sn-brand-logo {
+    height: 26px;
+    width: auto;
+    display: block;
+}
+.sn-brand-product {
+    padding-left: 12px;
+    margin-left: 4px;
+    border-left: 1px solid color-mix(in srgb, currentColor 35%, transparent);
+    font-size: 1.15rem;
+    font-weight: 500;
+    line-height: 1.2;
+}
+/* Avataren: handklippt form i Gul med initialen. */
+.sn-avatar {
+    display: inline-grid;
+    place-items: center;
+    width: 30px;
+    height: 30px;
+    clip-path: var(--cut-blob);
+    background: var(--color-brand-gul);
+    color: var(--color-brand-scoutbla);
+    font-weight: 700;
+    font-size: 0.95rem;
+    flex: none;
+}
+@media (max-width: 600px) {
+    .sn-brand-logo {
+        height: 20px;
+    }
+    .sn-brand-product {
+        font-size: 1rem;
+        padding-left: 8px;
+    }
+}
+
+/* ---------------------------------------------------------------------------------------------
+   Menyn: aktivt val i Himmel med Scoutblå text, som i Scoutnet 2 (samma i båda lägena). */
+.mud-drawer {
+    border-right: 1px solid var(--mud-palette-divider);
+    box-shadow: none !important;
+}
+.mud-navmenu {
+    padding: 8px;
+}
+.mud-nav-link {
+    border-radius: var(--radius-md);
+    margin-bottom: 2px;
+}
+.mud-nav-link.active:not(.mud-nav-link-disabled) {
+    background-color: var(--color-nav-active) !important;
+    color: var(--color-brand-scoutbla) !important;
+    font-weight: 600;
+}
+.mud-nav-link.active:not(.mud-nav-link-disabled) .mud-nav-link-icon {
+    color: var(--color-brand-scoutbla) !important;
+}
+
+/* ---------------------------------------------------------------------------------------------
+   Kort och ytor: radien 8 px, tunn kant och en mjuk skugga (shadow-sm). Toppraden, menyn och
+   tabellernas rader behåller sina egna former. */
+.mud-card,
+.mud-paper:not(.mud-appbar):not(.mud-drawer):not(.mud-popover):not(.mud-table-container) {
+    border-radius: var(--radius-lg);
+}
+.mud-paper.mud-elevation-1,
+.mud-paper.mud-elevation-2,
+.mud-paper.mud-elevation-3,
+.mud-card.mud-elevation-1 {
+    box-shadow: 0 2px 8px 0 rgb(42 36 24 / 12%);
+}
+
+/* Rubriker i Scoutblå (mörkt läge: Dis) via temat. Season Mix har bara vikten 600. */
+.mud-typography-h1,
+.mud-typography-h2,
+.mud-typography-h3,
+.mud-typography-h4 {
+    line-height: 1.2;
+}
+
+/* Chips och små märken: rundade som badge i Scoutnet 2. */
+.mud-chip {
+    font-weight: 600;
+}
+
+/* Fokus syns tydligt: Hav på ljus yta, Himmel på Scoutblå. */
+.mud-button-root:focus-visible,
+.mud-nav-link:focus-visible,
+a:focus-visible {
+    outline: 2px solid var(--mud-palette-secondary);
+    outline-offset: 2px;
+}
+/* Formen skulle klippa bort fokusramen, så en fylld knapp med tangentbordsfokus blir en vanlig ruta. */
+.mud-button-filled:focus-visible {
+    clip-path: none;
+}
+.mud-appbar .mud-button-root:focus-visible,
+.mud-appbar a:focus-visible {
+    outline-color: var(--color-border-focus-inverse);
+}

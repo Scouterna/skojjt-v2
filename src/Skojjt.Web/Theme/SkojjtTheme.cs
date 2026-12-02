@@ -1,201 +1,177 @@
 using MudBlazor;
-using MudBlazor.Utilities;
 
 namespace Skojjt.Web.Theme;
 
 /// <summary>
-/// Custom MudBlazor theme for Skojjt using scout colors.
-/// Primary color: #023A5A (Scout shirt blue)
+/// MudBlazor-temat för Skojjt, enligt Scouternas grafiska profil 2026 och samma tema som Scoutnet 2.
+/// Färgerna är Scouternas designtokens (wwwroot/css/scouterna-tokens.css). Ändra hellre här än att
+/// skriva färgkoder i komponenterna. Instruktion: docs/scouterna-tema.md.
 /// </summary>
 public static class SkojjtTheme
 {
-    // Scout colors
-    public const string ScoutBlue = "#023A5A";
-    public const string ScoutBlueLight = "#0D5A8A";
-    public const string ScoutBlueDark = "#012840";
-    public const string ScoutYellow = "#FFD700";
+    // Profilfärger (tokens --color-brand-*).
+    public const string Scoutbla = "#003946"; // blue-900, text och toppraden
+    public const string Hav = "#1B7386"; // blue-600, länkar och fokus
+    public const string Himmel = "#A9CCD5"; // blue-300, aktivt menyval
+    public const string Dis = "#F2EEE6"; // neutral-50, sidans bakgrund
+    public const string Sno = "#FFFFFF"; // ytor
+    public const string Gul = "#F9C04E"; // yellow-300, accent
+
+    // Mörkt läge: Scouternas tokens har bara ett ljust tema, så det mörka är härlett ur samma skalor
+    // (samma värden som Scoutnet 2).
+    private const string DarkBg = "#0F2B32"; // blue-950
+    private const string DarkSurface = "#15363E";
+    private const string DarkSubtle = "#12323A";
+    private const string DarkBorder = "#284951";
 
     public static MudTheme Theme => new()
     {
         PaletteLight = new PaletteLight
         {
-            // Primary colors - Scout blue
-            Primary = ScoutBlue,
-            PrimaryContrastText = Colors.Shades.White,
-            PrimaryLighten = "#1565A0",
-            PrimaryDarken = ScoutBlueDark,
+            // Knappar och viktiga ytor i Scoutblå (tonen "default" i scout-button).
+            Primary = Scoutbla,
+            PrimaryContrastText = Sno,
+            PrimaryLighten = "#004958", // blue-800 (hover)
+            PrimaryDarken = DarkBg, // blue-950 (nedtryckt)
 
-            // Secondary colors
-            Secondary = "#4A56A0",
-            SecondaryContrastText = Colors.Shades.White,
+            Secondary = Hav,
+            SecondaryContrastText = Sno,
 
-            // Tertiary colors - Scout teal/green
-            Tertiary = "#1E8C82",
-            TertiaryContrastText = Colors.Shades.White,
+            Tertiary = "#227649", // green-700
+            TertiaryContrastText = Sno,
 
-            // Info colors
-            Info = "#1976D2",
-            InfoContrastText = Colors.Shades.White,
+            Info = Hav,
+            InfoContrastText = Sno,
+            Success = "#227649", // feedback-success-solid
+            SuccessContrastText = Sno,
+            // Mörkare gul än profilens Gul, så att texten går att läsa mot ljus bakgrund.
+            Warning = "#9D7100", // yellow-600
+            WarningContrastText = Sno,
+            Error = "#D42F45", // feedback-error-solid
+            ErrorContrastText = Sno,
 
-            // Success colors
-            Success = "#388E3C",
-            SuccessContrastText = Colors.Shades.White,
+            Dark = Scoutbla,
+            DarkContrastText = Sno,
 
-            // Warning colors
-            Warning = "#F57C00",
-            WarningContrastText = Colors.Shades.White,
+            // Dis är sidans bakgrund, Snö ytor.
+            Background = Dis,
+            BackgroundGray = "#EBE7DF", // bg-subtle
+            Surface = Sno,
 
-            // Error colors
-            Error = "#D32F2F",
-            ErrorContrastText = Colors.Shades.White,
+            // Scoutblå används i stället för svart.
+            TextPrimary = Scoutbla,
+            TextSecondary = "#535656", // neutral-700
+            TextDisabled = "#A3A19C", // neutral-400
 
-            // Dark colors (for dark text on light backgrounds)
-            Dark = "#1A2027",
-            DarkContrastText = Colors.Shades.White,
+            ActionDefault = "#535656",
+            ActionDisabled = "#A3A19C",
+            ActionDisabledBackground = "#DEDAD3", // action-disabled-solid
 
-            // Background colors - visible contrast between bg and surface cards
-            Background = "#EBEEF2",
-            BackgroundGray = "#DEE2E8",
-            Surface = Colors.Shades.White,
+            AppbarBackground = Scoutbla,
+            AppbarText = Sno,
 
-            // Text colors - high contrast for readability
-            TextPrimary = "#0F1419",
-            TextSecondary = "#3D5060",
-            TextDisabled = "#90A4AE",
+            DrawerBackground = Sno,
+            DrawerText = Scoutbla,
+            DrawerIcon = "#535656",
 
-            // Action colors
-            ActionDefault = "#3D5060",
-            ActionDisabled = "#B0BEC5",
-            ActionDisabledBackground = "#DEE2E8",
+            Divider = "#DEDAD3", // border-subtle
+            DividerLight = "#EBE7DF",
 
-            // App bar - deep scout blue
-            AppbarBackground = ScoutBlue,
-            AppbarText = Colors.Shades.White,
+            TableLines = "#DEDAD3",
+            TableStriped = "#F7F5F0",
+            TableHover = "#F2F6F7", // blue-50
 
-            // Drawer - white with clear visual boundary
-            DrawerBackground = Colors.Shades.White,
-            DrawerText = "#0F1419",
-            DrawerIcon = "#3D5060",
-
-            // Dividers and lines - visible but not heavy
-            Divider = "#CFD8DC",
-            DividerLight = "#ECEFF1",
-
-            // Table colors
-            TableLines = "#CFD8DC",
-            TableStriped = "#F5F7FA",
-            TableHover = "#E8ECF1",
-
-            // Special: Leader row background - using a light blue that contrasts well
-            LinesDefault = "#BBDEFB",
-            LinesInputs = "#90CAF9",
+            // Ledarrader och fältens kanter.
+            LinesDefault = "#CCE1E6", // blue-200
+            LinesInputs = "#878580", // border-input
         },
 
         PaletteDark = new PaletteDark
         {
-            // Primary colors - bright enough to read on dark surfaces (WCAG AA)
-            Primary = "#5BB8E8",
-            PrimaryContrastText = "#0F1214",
-            PrimaryLighten = "#8AD0F0",
-            PrimaryDarken = "#3A96C8",
+            Primary = Himmel,
+            PrimaryContrastText = Scoutbla,
+            PrimaryLighten = "#CCE1E6", // blue-200
+            PrimaryDarken = "#6EA9B8", // blue-400
 
-            // Secondary colors
-            Secondary = "#B0B8E8",
-            SecondaryContrastText = "#0F1214",
+            Secondary = "#6EA9B8",
+            SecondaryContrastText = DarkBg,
 
-            // Tertiary colors
-            Tertiary = "#80CBC4",
-            TertiaryContrastText = "#0F1214",
+            Tertiary = "#519F70", // green-500
+            TertiaryContrastText = DarkBg,
 
-            // Info colors
-            Info = "#64B5F6",
-            InfoContrastText = "#0F1214",
+            Info = "#6EA9B8",
+            InfoContrastText = DarkBg,
+            Success = "#519F70",
+            SuccessContrastText = DarkBg,
+            Warning = Gul,
+            WarningContrastText = Scoutbla,
+            Error = "#F07A7D", // red-400
+            ErrorContrastText = DarkBg,
 
-            // Success colors
-            Success = "#81C784",
-            SuccessContrastText = "#0F1214",
+            Dark = Dis,
+            DarkContrastText = DarkBg,
 
-            // Warning colors
-            Warning = "#FFB74D",
-            WarningContrastText = "#0F1214",
+            Background = DarkBg,
+            BackgroundGray = DarkSubtle,
+            Surface = DarkSurface,
 
-            // Error colors
-            Error = "#EF9A9A",
-            ErrorContrastText = "#0F1214",
+            TextPrimary = Dis,
+            TextSecondary = "#C8C5BF", // neutral-300
+            TextDisabled = "#6B6B67", // neutral-600
 
-            // Dark colors
-            Dark = "#E8EAED",
-            DarkContrastText = "#0F1214",
+            ActionDefault = "#C8C5BF",
+            ActionDisabled = "#6B6B67",
+            ActionDisabledBackground = DarkBorder,
 
-            // Background colors - three-tier layering: bg < surface < elevated
-            Background = "#0F1214",
-            BackgroundGray = "#161A1F",
-            Surface = "#1E2329",
+            // Toppraden är Scoutblå i båda lägena, som i Scoutnet 2.
+            AppbarBackground = Scoutbla,
+            AppbarText = Dis,
 
-            // Text colors - higher contrast for readability
-            TextPrimary = "#ECEFF1",
-            TextSecondary = "#B0BEC5",
-            TextDisabled = "#546E7A",
+            DrawerBackground = DarkSurface,
+            DrawerText = Dis,
+            DrawerIcon = "#C8C5BF",
 
-            // Action colors
-            ActionDefault = "#B0BEC5",
-            ActionDisabled = "#546E7A",
-            ActionDisabledBackground = "#263238",
+            Divider = DarkBorder,
+            DividerLight = "#1B424B",
 
-            // App bar - visually distinct from page surface
-            AppbarBackground = "#141820",
-            AppbarText = "#ECEFF1",
+            TableLines = DarkBorder,
+            TableStriped = DarkSubtle,
+            TableHover = "#1B424B",
 
-            // Drawer - slightly lighter than appbar for visual distinction
-            DrawerBackground = "#1A1F26",
-            DrawerText = "#ECEFF1",
-            DrawerIcon = "#B0BEC5",
-
-            // Dividers and lines - visible separators
-            Divider = "#37414B",
-            DividerLight = "#2A323A",
-
-            // Table colors - distinct stripe and hover
-            TableLines = "#37414B",
-            TableStriped = "#1A1F26",
-            TableHover = "#263038",
-
-            // Special: Leader row background - darker blue that contrasts well with white text
-            LinesDefault = "#1A3A5C",
-            LinesInputs = "#234B6E",
+            LinesDefault = "#004958", // blue-800
+            LinesInputs = "#36585F",
         },
 
+        // Inter för text och Season Mix (vikt 600) för sidrubriker, från cdn.scouterna.net (App.razor).
+        // Mindre rubriker i Inter fet, som tokens för title-nivån, så att täta vyer förblir lugna.
         Typography = new Typography
         {
             Default = new DefaultTypography
             {
-                FontFamily = ["Roboto", "Helvetica Neue", "Helvetica", "Arial", "sans-serif"],
+                FontFamily = ["Inter", "system-ui", "sans-serif"],
                 LetterSpacing = "normal",
             },
-            H4 = new H4Typography
-            {
-                FontWeight = "600",
-            },
-            H5 = new H5Typography
-            {
-                FontWeight = "600",
-            },
-            H6 = new H6Typography
-            {
-                FontWeight = "600",
-            },
+            H1 = new H1Typography { FontFamily = ["Season Mix", "Inter", "sans-serif"], FontWeight = "600", LetterSpacing = "normal" },
+            H2 = new H2Typography { FontFamily = ["Season Mix", "Inter", "sans-serif"], FontWeight = "600", LetterSpacing = "normal" },
+            H3 = new H3Typography { FontFamily = ["Season Mix", "Inter", "sans-serif"], FontWeight = "600", LetterSpacing = "normal" },
+            H4 = new H4Typography { FontFamily = ["Season Mix", "Inter", "sans-serif"], FontWeight = "600", LetterSpacing = "normal" },
+            H5 = new H5Typography { FontWeight = "700", LetterSpacing = "normal" },
+            H6 = new H6Typography { FontWeight = "700", LetterSpacing = "normal" },
+            Subtitle1 = new Subtitle1Typography { FontWeight = "600" },
             Button = new ButtonTypography
             {
                 FontWeight = "500",
                 TextTransform = "none",
+                LetterSpacing = "normal",
             },
         },
 
+        // Knappar och fält har radien 4 px (radius-md). Kort får 8 px i scouterna-mud.css.
         LayoutProperties = new LayoutProperties
         {
-            DefaultBorderRadius = "8px",
+            DefaultBorderRadius = "4px",
             DrawerWidthLeft = "260px",
             DrawerWidthRight = "260px",
-        }
+        },
     };
 }
