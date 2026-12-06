@@ -5,14 +5,18 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <base href="/" />
-    <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=swap" rel="stylesheet" />
+    <!-- Scouternas typsnitt (Inter och Season Mix) från Scouternas CDN, som i Scoutnet 2 och Scouterna/ui.
+         Season Mix är licensierat för Scouterna och får inte checkas in. -->
+    <link rel="preconnect" href="https://cdn.scouterna.net" crossorigin />
+    <link rel="stylesheet" href="https://cdn.scouterna.net/fonts/fonts.css" />
     <link href="_content/MudBlazor/MudBlazor.min.css" rel="stylesheet" />
     <link rel="stylesheet" href="@Assets["app.css"]" />
+    <link rel="stylesheet" href="@Assets["css/scouterna-mud.css"]" />
     <link rel="stylesheet" href="@Assets["Skojjt.Web.styles.css"]" />
     <ImportMap />
     <link rel="icon" type="image/png" href="favicon.png" />
     <link rel="manifest" href="manifest.json" />
-    <meta name="theme-color" content="#1B5E20" />
+    <meta name="theme-color" content="#003946" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <meta name="apple-mobile-web-app-title" content="Skojjt" />
@@ -48,48 +52,48 @@
     <style>
         .dark-preload,
         .dark-preload body {
-            background-color: #0F1214 !important;
-            color: #ECEFF1 !important;
+            background-color: #0F2B32 !important;
+            color: #F2EEE6 !important;
         }
         .dark-preload .mud-appbar {
-            background-color: #141820 !important;
-            color: #ECEFF1 !important;
+            background-color: #003946 !important;
+            color: #F2EEE6 !important;
         }
         .dark-preload .mud-drawer {
-            background-color: #1A1F26 !important;
-            color: #ECEFF1 !important;
+            background-color: #15363E !important;
+            color: #F2EEE6 !important;
         }
         .dark-preload .mud-main-content,
         .dark-preload main,
         .dark-preload section {
-            background-color: #0F1214 !important;
-            color: #ECEFF1 !important;
+            background-color: #0F2B32 !important;
+            color: #F2EEE6 !important;
         }
         .dark-preload .mud-paper,
         .dark-preload .mud-card,
         .dark-preload .mud-table {
-            background-color: #1E2329 !important;
-            color: #ECEFF1 !important;
-            border-color: #37414B !important;
+            background-color: #15363E !important;
+            color: #F2EEE6 !important;
+            border-color: #284951 !important;
         }
         .dark-preload .mud-container {
-            color: #ECEFF1 !important;
+            color: #F2EEE6 !important;
         }
         .dark-preload .mud-breadcrumbs,
         .dark-preload .mud-chip,
         .dark-preload .mud-alert,
         .dark-preload .mud-expansion-panel {
-            background-color: #1E2329 !important;
-            color: #ECEFF1 !important;
+            background-color: #15363E !important;
+            color: #F2EEE6 !important;
         }
         .dark-preload .mud-nav-link,
         .dark-preload .mud-button,
         .dark-preload a {
-            color: #ECEFF1 !important;
+            color: #F2EEE6 !important;
         }
         .dark-preload .mud-input,
         .dark-preload .mud-input-control {
-            color: #ECEFF1 !important;
+            color: #F2EEE6 !important;
         }
     </style>
 </head>
