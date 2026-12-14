@@ -2,9 +2,11 @@ using System.Net;
 using System.Net.Http.Headers;
 using System.Net.Http.Json;
 using System.Text.Json;
+using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 using Microsoft.Extensions.Logging;
 using Skojjt.Core.Authentication;
+using Skojjt.Core.Entities;
 using Skojjt.Core.Interfaces;
 using Skojjt.Core.Services;
 using Skojjt.Core.Utilities;
@@ -79,6 +81,7 @@ public class SensusSyncService : ISensusSyncService
         SensusCredentials credentials,
         int troopId,
         int arrangemangId,
+        bool createMissingSchemas = false,
         CancellationToken ct = default)
     {
         var log = new List<string>();
@@ -117,7 +120,7 @@ public class SensusSyncService : ISensusSyncService
             $"/api/arrangemangs/{arrangemangId}/schema",
             sessionCookies,
             ct);
-        var sensusSchemas = ExtractArray<SensusSchema>(schemasResponse);
+        var sensusSchemas = ParseSchemas(schemasResponse);
 
         _logger.LogInformation("Fetched {DeltagareCount} deltagare and {SchemaCount} schemas from Sensus",
             sensusDeltagare.Count, sensusSchemas.Count);
@@ -198,26 +201,80 @@ public class SensusSyncService : ISensusSyncService
         log.Add($"Matchade {skojjtToSensus.Count} av {troop.TroopPersons.Count} personer");
 
         // 5. Build Sensus schema date index
-        var schemaByDate = new Dictionary<DateOnly, SensusSchema>();
-        foreach (var schema in sensusSchemas)
-        {
-            var date = DateParsing.ParseDateOnly(schema.Datum);
-            if (date.HasValue)
-            {
-                schemaByDate.TryAdd(date.Value, schema);
-            }
-        }
+        var schemaByDate = BuildSchemaDateIndex(sensusSchemas);
 
-        // 6. Sync attendance per date
         var syncedCount = 0;
         var skippedCount = 0;
         var noMatchCount = 0;
         var errorCount = 0;
+        var createdCount = 0;
+        var failedCreates = new HashSet<DateOnly>();
 
+        // 6. Optionally create missing sammankomster in Sensus. Only past meetings with
+        //    attendance are created, so planned meetings don't produce empty schemas.
+        if (createMissingSchemas)
+        {
+            var today = DateOnly.FromDateTime(
+                TimeZoneInfo.ConvertTimeBySystemTimeZoneId(DateTime.UtcNow, "Europe/Stockholm"));
+            var missing = meetings
+                .Where(m => !schemaByDate.ContainsKey(m.MeetingDate)
+                    && m.MeetingDate <= today
+                    && m.Attendances.Count > 0)
+                .ToList();
+
+            SensusArrangemangDetails? arrangemang = null;
+            if (missing.Count > 0)
+            {
+                try
+                {
+                    arrangemang = await SensusGetAsync<SensusArrangemangDetails>(
+                        client, $"/api/arrangemangs/{arrangemangId}", sessionCookies, ct);
+                }
+                catch (Exception ex) when (ex is HttpRequestException or JsonException)
+                {
+                    // Don't let this abort the attendance sync for schemas that already exist
+                    _logger.LogWarning(ex, "Could not fetch Sensus arrangemang {ArrangemangId}", arrangemangId);
+                    log.Add($"✗ Kunde inte hämta arrangemanget från Sensus, inga sammankomster skapas: {ex.Message}");
+                    errorCount++;
+                }
+            }
+
+            if (arrangemang != null)
+            {
+                foreach (var meeting in missing)
+                {
+                    try
+                    {
+                        await SensusCreateSchemaAsync(client, arrangemangId, arrangemang, meeting, sessionCookies, ct);
+                        log.Add($"+ {meeting.MeetingDate:yyyy-MM-dd}: sammankomst skapad i Sensus");
+                        createdCount++;
+                    }
+                    catch (Exception ex) when (ex is HttpRequestException or InvalidOperationException)
+                    {
+                        log.Add($"✗ {meeting.MeetingDate:yyyy-MM-dd}: kunde inte skapa sammankomst: {ex.Message}");
+                        failedCreates.Add(meeting.MeetingDate);
+                        errorCount++;
+                    }
+                }
+
+                if (createdCount > 0)
+                {
+                    // Re-fetch to get the IDs of the created schemas
+                    schemasResponse = await SensusGetAsync<JsonElement>(
+                        client, $"/api/arrangemangs/{arrangemangId}/schema", sessionCookies, ct);
+                    schemaByDate = BuildSchemaDateIndex(ParseSchemas(schemasResponse));
+                }
+            }
+        }
+
+        // 7. Sync attendance per date
         foreach (var meeting in meetings)
         {
             if (!schemaByDate.TryGetValue(meeting.MeetingDate, out var schema))
             {
+                // Failed creations are already logged and counted as errors
+                if (failedCreates.Contains(meeting.MeetingDate)) continue;
+
                 log.Add($"{meeting.MeetingDate:yyyy-MM-dd}: inget matchande Sensus-schema");
                 noMatchCount++;
                 continue;
@@ -267,6 +324,7 @@ public class SensusSyncService : ISensusSyncService
         }
 
         var parts = new List<string>();
+        if (createdCount > 0) parts.Add($"{createdCount} skapade");
         if (syncedCount > 0) parts.Add($"{syncedCount} synkade");
         if (skippedCount > 0) parts.Add($"{skippedCount} hoppade över");
         if (noMatchCount > 0) parts.Add($"{noMatchCount} utan matchande datum");
@@ -275,7 +333,31 @@ public class SensusSyncService : ISensusSyncService
 
         return new SensusSyncResult(
             syncedCount, skippedCount, noMatchCount, errorCount,
-            skojjtToSensus.Count, troop.TroopPersons.Count, log);
+            skojjtToSensus.Count, troop.TroopPersons.Count, log, createdCount);
+    }
+
+    /// <summary>
+    /// Parses the schema list, keeping each schema's original JSON so updates can send
+    /// the complete object back (fields Skojjt doesn't model, like times and leader, are preserved).
+    /// </summary>
+    private static List<SensusSchema> ParseSchemas(JsonElement? response) =>
+        ExtractArray<JsonElement>(response)
+            .Where(e => e.ValueKind == JsonValueKind.Object)
+            .Select(e => e.Deserialize<SensusSchema>(JsonOptions)! with { Raw = e.Clone() })
+            .ToList();
+
+    private static Dictionary<DateOnly, SensusSchema> BuildSchemaDateIndex(List<SensusSchema> schemas)
+    {
+        var schemaByDate = new Dictionary<DateOnly, SensusSchema>();
+        foreach (var schema in schemas)
+        {
+            var date = DateParsing.ParseDateOnly(schema.Datum);
+            if (date.HasValue)
+            {
+                schemaByDate.TryAdd(date.Value, schema);
+            }
+        }
+        return schemaByDate;
     }
 
     // =========================================================================
@@ -378,9 +460,12 @@ public class SensusSyncService : ISensusSyncService
         string sessionCookies,
         CancellationToken ct)
     {
-        // Sensus expects FormData with a "data" field containing JSON
-        var updatedSchema = originalSchema with { Narvaros = narvaros, SigneratAntalStudieTimmar = 1 };
-        var json = JsonSerializer.Serialize(updatedSchema, JsonOptions);
+        // Sensus expects FormData with a "data" field containing JSON. Like the Sensus SPA, send
+        // the complete schema as fetched and only change attendance and study hours.
+        var payload = JsonNode.Parse(originalSchema.Raw.GetRawText())!.AsObject();
+        payload["narvaros"] = new JsonArray(narvaros.Select(id => (JsonNode)id).ToArray());
+        payload["signeratAntalStudieTimmar"] = 1;
+        var json = payload.ToJsonString(JsonOptions);
         _logger.LogDebug("Sensus PUT schema {SchemaId} payload: {Json}", schemaId, json);
 
         using var formContent = new MultipartFormDataContent
@@ -401,6 +486,108 @@ public class SensusSyncService : ISensusSyncService
         var response = await client.SendAsync(request, ct);
         _logger.LogDebug("Sensus PUT schema {SchemaId} → HTTP {StatusCode}", schemaId, (int)response.StatusCode);
         response.EnsureSuccessStatusCode();
+    }
+
+    /// <summary>
+    /// Creates a single sammankomst (schema) in Sensus for a Skojjt meeting,
+    /// mirroring the SPA's "Ny sammankomst" dialog.
+    /// Throws <see cref="InvalidOperationException"/> if Sensus rejects it with validation errors.
+    /// </summary>
+    private async Task SensusCreateSchemaAsync(
+        HttpClient client,
+        int arrangemangId,
+        SensusArrangemangDetails? arrangemang,
+        Meeting meeting,
+        string sessionCookies,
+        CancellationToken ct)
+    {
+        if (arrangemang?.Huvudledare is not { ValueKind: JsonValueKind.Object } ledare)
+        {
+            throw new InvalidOperationException("arrangemanget saknar huvudledare i Sensus");
+        }
+
+        // Sensus rejects 00:00 as "Starttid är obligatoriskt" and requires end after start on the same day
+        var start = meeting.StartTime;
+        if (start == TimeOnly.MinValue)
+        {
+            throw new InvalidOperationException("mötet har starttid 00:00 i Skojjt, vilket Sensus inte godtar. Ändra mötets tid och försök igen.");
+        }
+        var end = start.AddMinutes(Math.Max(meeting.DurationMinutes, 1), out var wrappedDays);
+        if (wrappedDays > 0) end = new TimeOnly(23, 59);
+
+        var payload = new
+        {
+            id = 0,
+            arrangemangID = arrangemangId,
+            ledare,
+            sal = arrangemang.Sal,
+            datum = meeting.MeetingDate.ToString("yyyy-MM-dd"),
+            starttid = start.ToString("HH:mm"),
+            sluttid = end.ToString("HH:mm"),
+            notering = meeting.Name,
+            veckodagar = string.Empty,
+            planeratAntalSammankomster = 1,
+            schemaFrekvens = new { id = 0, namn = "Varje vecka" },
+        };
+        var json = JsonSerializer.Serialize(payload, JsonOptions);
+        _logger.LogDebug("Sensus POST schema payload: {Json}", json);
+
+        using var formContent = new MultipartFormDataContent
+        {
+            { new StringContent(json), "data" }
+        };
+
+        using var request = new HttpRequestMessage(HttpMethod.Post,
+            $"/api/arrangemangs/{arrangemangId}/schemas")
+        {
+            Content = formContent,
+        };
+        if (!string.IsNullOrEmpty(sessionCookies))
+        {
+            request.Headers.Add("Cookie", sessionCookies);
+        }
+
+        var response = await client.SendAsync(request, ct);
+        _logger.LogDebug("Sensus POST schema → HTTP {StatusCode}", (int)response.StatusCode);
+
+        // Sensus reports validation failures as { "errors": [...] }. Read them before checking
+        // the status code so the user sees Sensus's message rather than a bare HTTP status.
+        var body = await response.Content.ReadAsStringAsync(ct);
+        var errors = ExtractErrors(body);
+        if (errors.Count > 0)
+        {
+            throw new InvalidOperationException(string.Join(" ", errors));
+        }
+        response.EnsureSuccessStatusCode();
+    }
+
+    private static List<string> ExtractErrors(string body)
+    {
+        if (string.IsNullOrWhiteSpace(body)) return [];
+        try
+        {
+            using var doc = JsonDocument.Parse(body);
+            if (doc.RootElement.ValueKind != JsonValueKind.Object ||
+                !doc.RootElement.TryGetProperty("errors", out var errors))
+            {
+                return [];
+            }
+
+            return errors.ValueKind switch
+            {
+                JsonValueKind.Array => errors.EnumerateArray()
+                    .Select(e => e.ValueKind == JsonValueKind.String ? e.GetString() : e.ToString())
+                    .Where(e => !string.IsNullOrWhiteSpace(e))
+                    .Select(e => e!)
+                    .ToList(),
+                JsonValueKind.String when !string.IsNullOrWhiteSpace(errors.GetString()) => [errors.GetString()!],
+                _ => [],
+            };
+        }
+        catch (JsonException)
+        {
+            return [];
+        }
     }
 
     // =========================================================================
@@ -457,6 +644,12 @@ public class SensusSyncService : ISensusSyncService
         string? Name,
         int AntalSchema);
 
+    /// <summary>
+    /// Subset of GET /api/arrangemangs/{id} used when creating schemas.
+    /// Leader and venue are kept as raw JSON and sent back unchanged.
+    /// </summary>
+    private record SensusArrangemangDetails(int Id, JsonElement? Huvudledare, JsonElement? Sal);
+
     private record SensusDeltagarePerson(int Id, string? Fornamn, string? Efternamn);
 
     private record SensusDeltagare(int Id, string? Namn, SensusDeltagarePerson? Person);
@@ -471,6 +664,10 @@ public class SensusSyncService : ISensusSyncService
 
         [JsonConverter(typeof(LenientNullableIntConverter))]
         public int? SigneratAntalStudieTimmar { get; init; }
+
+        /// <summary>The schema exactly as returned by Sensus, sent back on update.</summary>
+        [JsonIgnore]
+        public JsonElement Raw { get; init; }
     }
 
     /// <summary>

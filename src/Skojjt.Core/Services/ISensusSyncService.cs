@@ -14,11 +14,14 @@ public interface ISensusSyncService
 
     /// <summary>
     /// Syncs attendance for a troop's meetings to a Sensus arrangemang.
+    /// When <paramref name="createMissingSchemas"/> is true, past meetings with attendance
+    /// that have no matching Sensus sammankomst are created in Sensus first.
     /// </summary>
     Task<SensusSyncResult> SyncAttendanceAsync(
         SensusCredentials credentials,
         int troopId,
         int arrangemangId,
+        bool createMissingSchemas = false,
         CancellationToken ct = default);
 }
 
@@ -36,4 +39,5 @@ public record SensusSyncResult(
     int ErrorCount,
     int MatchedPersons,
     int TotalPersons,
-    List<string> LogMessages);
+    List<string> LogMessages,
+    int CreatedCount = 0);

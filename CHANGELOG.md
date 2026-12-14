@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.5.20] - 2026-12-14
+* Spara i Sensus kan nu skapa sammankomster som saknas i Sensus. Kryssa i "Skapa saknade sammankomster i Sensus" för att möten med närvaro som saknas i Sensus-arrangemanget ska skapas där innan närvaron förs in.
+
+## [2.5.19] - 2026-12-06
+* Uppdaterat temat till Scouterna 2026.
+
 ## [2.5.18] - 2026-11-29
 * Skippa /login sidan för att logga in med scoutid.
 

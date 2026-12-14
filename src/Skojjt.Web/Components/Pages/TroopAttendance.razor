@@ -588,6 +588,11 @@
                     <MudSelectItem Value="a.Id">@a.Name (@a.SchemaCount sammankomster)</MudSelectItem>
                 }
             </MudSelect>
+            <MudCheckBox @bind-Value="_sensusCreateMissing" Color="Color.Primary" Dense="true"
+                         Label="Skapa saknade sammankomster i Sensus" />
+            <MudText Typo="Typo.caption" Class="d-block mb-2">
+                Möten med närvaro som saknas i Sensus skapas som nya sammankomster med samma datum och tid.
+            </MudText>
 
             @if (!string.IsNullOrEmpty(_sensusError))
             {
@@ -599,6 +604,7 @@
             <MudAlert Severity="@(_sensusSyncResult.ErrorCount > 0 ? Severity.Warning : Severity.Success)" Class="mb-4">
                 @{
                     var parts = new List<string>();
+                    if (_sensusSyncResult.CreatedCount > 0) parts.Add($"{_sensusSyncResult.CreatedCount} skapade");
                     if (_sensusSyncResult.SyncedCount > 0) parts.Add($"{_sensusSyncResult.SyncedCount} synkade");
                     if (_sensusSyncResult.SkippedCount > 0) parts.Add($"{_sensusSyncResult.SkippedCount} hoppade över");
                     if (_sensusSyncResult.NoMatchCount > 0) parts.Add($"{_sensusSyncResult.NoMatchCount} utan matchande datum");
@@ -887,6 +893,7 @@
     private string _sensusPassword = string.Empty;
     private List<SensusArrangemangDto>? _sensusArrangemang;
     private int _selectedArrangemangId;
+    private bool _sensusCreateMissing;
     private SensusSyncResult? _sensusSyncResult;
     private bool _sensusSyncing;
     private string? _sensusError;
@@ -1818,7 +1825,7 @@
             var sanitizedUsername = new string(_sensusUsername.Where(char.IsDigit).ToArray());
             var credentials = new SensusCredentials(sanitizedUsername, _sensusPassword);
             _sensusSyncResult = await SensusSyncService.SyncAttendanceAsync(
-                credentials, _troop.Id, _selectedArrangemangId, _cts.Token);
+                credentials, _troop.Id, _selectedArrangemangId, _sensusCreateMissing, _cts.Token);
         }
         catch (Exception ex)
         {
@@ -1835,6 +1842,7 @@
         _showSensusDialog = false;
         _sensusArrangemang = null;
         _selectedArrangemangId = 0;
+        _sensusCreateMissing = false;
         _sensusSyncResult = null;
         _sensusSyncing = false;
         _sensusError = null;

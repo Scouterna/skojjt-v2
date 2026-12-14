@@ -103,12 +103,20 @@ Skojjt kan synka närvarodata direkt till [Sensus e-tjänst](https://e-tjanst.se
 3. Ange ditt **person-/LMA-nummer** (bara siffror) och ditt **lösenord**
 4. Klicka **Logga in** – Skojjt hämtar dina tillgängliga arrangemang från Sensus
 5. Välj det **arrangemang** du vill synka närvaron till
-6. Klicka **Synka närvaro** – Skojjt matchar sammankomster och deltagare och skickar närvaron
+6. Kryssa eventuellt i **Skapa saknade sammankomster i Sensus** (se nedan)
+7. Klicka **Synka närvaro** – Skojjt matchar sammankomster och deltagare och skickar närvaron
+
+### Skapa saknade sammankomster
+
+Sammankomster matchas mot Skojjts möten på datum. Om ett möte saknas i Sensus-arrangemanget hoppas det normalt över. Kryssar du i **Skapa saknade sammankomster i Sensus** skapar Skojjt en ny sammankomst i Sensus med mötets datum, starttid och sluttid, och för sedan in närvaron. Arrangemangets huvudledare sätts som ledare.
+
+Bara möten som redan har varit och som har närvaro skapas. Planerade framtida möten och möten utan närvaro skapas inte. Sensus kan neka nya sammankomster, till exempel efter arrangemangets planerade slutdatum eller för långt bakåt i tiden. Det syns då som fel i loggen.
 
 ### Resultat
 
 Efter synkningen visas en sammanfattning med:
 
+- Antal **skapade** sammankomster (om du valt att skapa saknade)
 - Antal **synkade** sammankomster
 - Antal **överhoppade** (redan fanns i Sensus)
 - Antal **utan matchande datum** i Sensus

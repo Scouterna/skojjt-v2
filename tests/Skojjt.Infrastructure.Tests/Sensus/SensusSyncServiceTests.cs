@@ -519,6 +519,276 @@ public class SensusSyncServiceTests
     }
 
     // =========================================================================
+    // SyncAttendanceAsync — creating missing schemas
+    // =========================================================================
+
+    private const string ArrangemangDetailsJson = """
+        { "id": 100, "huvudledare": { "id": 7001, "namn": "Lena Ledare" }, "sal": null }
+        """;
+
+    private const string SingleDeltagareJson = """
+        {"totalCount":1,"totalPages":1,"result":[{"id":5001,"namn":null,"person":{"id":5001,"fornamn":"Anna","efternamn":"Svensson"}}]}
+        """;
+
+    private Meeting CreateAttendedMeeting(Troop troop, DateOnly date) => new()
+    {
+        Id = 1,
+        TroopId = troop.Id,
+        MeetingDate = date,
+        StartTime = new TimeOnly(18, 30),
+        DurationMinutes = 90,
+        Name = "Möte",
+        Attendances = new List<MeetingAttendance> { new() { MeetingId = 1, PersonId = 1001 } },
+    };
+
+    [TestMethod]
+    public async Task SyncAttendanceAsync_CreateMissing_CreatesSchemaAndSyncsAttendance()
+    {
+        var troop = CreateTestTroop(withMembers: true);
+        SetupTroopAccess(troop);
+
+        var meetingDate = new DateOnly(2026, 3, 1);
+        _mockMeetingRepo.Setup(r => r.GetByTroopWithAttendanceAsync(troop.Id, It.IsAny<CancellationToken>()))
+            .ReturnsAsync(new List<Meeting> { CreateAttendedMeeting(troop, meetingDate) });
+
+        var handler = new MockHttpMessageHandler();
+        handler.SetupLogin(LoginSuccessResponse, LoginSessionCookie);
+        handler.SetupGet("/api/arrangemangs/100/arrdeltagares", SingleDeltagareJson);
+        // First fetch: no schemas. Re-fetch after create: the new schema.
+        handler.SetupGetOnce("/api/arrangemangs/100/schema", "[]");
+        handler.SetupGet("/api/arrangemangs/100/schema",
+            """[{"id":9100,"datum":"2026-03-01","signerad":false,"redigerbar":true,"narvaros":[]}]""");
+        handler.SetupGet("/api/arrangemangs/100", ArrangemangDetailsJson);
+        handler.SetupPost("/api/arrangemangs/100/schemas", HttpStatusCode.OK, """{"id":9100}""");
+        handler.SetupPut("/api/arrangemangs/100/schemas/9100", HttpStatusCode.OK, "{}");
+
+        var service = CreateService(handler);
+
+        var result = await service.SyncAttendanceAsync(
+            TestCredentials, troop.Id, arrangemangId: 100, createMissingSchemas: true);
+
+        Assert.AreEqual(1, result.CreatedCount);
+        Assert.AreEqual(1, result.SyncedCount);
+        Assert.AreEqual(0, result.NoMatchCount);
+        Assert.AreEqual(0, result.ErrorCount);
+
+        var post = handler.SentBodies.Single(b => b.Method == HttpMethod.Post && b.Path == "/api/arrangemangs/100/schemas");
+        Assert.Contains("name=data", post.Body);
+        Assert.Contains("\"id\":0", post.Body);
+        Assert.Contains("\"arrangemangID\":100", post.Body);
+        Assert.Contains("\"datum\":\"2026-03-01\"", post.Body);
+        Assert.Contains("\"starttid\":\"18:30\"", post.Body);
+        Assert.Contains("\"sluttid\":\"20:00\"", post.Body);
+        Assert.Contains("\"ledare\":{\"id\":7001", post.Body);
+    }
+
+    [TestMethod]
+    public async Task SyncAttendanceAsync_CreateMissingDisabled_DoesNotCreate()
+    {
+        var troop = CreateTestTroop(withMembers: true);
+        SetupTroopAccess(troop);
+
+        _mockMeetingRepo.Setup(r => r.GetByTroopWithAttendanceAsync(troop.Id, It.IsAny<CancellationToken>()))
+            .ReturnsAsync(new List<Meeting> { CreateAttendedMeeting(troop, new DateOnly(2026, 3, 1)) });
+
+        var handler = new MockHttpMessageHandler();
+        handler.SetupLogin(LoginSuccessResponse, LoginSessionCookie);
+        handler.SetupGet("/api/arrangemangs/100/arrdeltagares", SingleDeltagareJson);
+        handler.SetupGet("/api/arrangemangs/100/schema", "[]");
+
+        var service = CreateService(handler);
+
+        var result = await service.SyncAttendanceAsync(TestCredentials, troop.Id, arrangemangId: 100);
+
+        Assert.AreEqual(0, result.CreatedCount);
+        Assert.AreEqual(1, result.NoMatchCount);
+        Assert.IsFalse(handler.SentBodies.Any(b => b.Method == HttpMethod.Post && b.Path.Contains("/schemas")));
+    }
+
+    [TestMethod]
+    public async Task SyncAttendanceAsync_CreateMissing_SkipsMeetingsWithoutAttendanceAndFutureMeetings()
+    {
+        var troop = CreateTestTroop(withMembers: true);
+        SetupTroopAccess(troop);
+
+        var noAttendance = CreateAttendedMeeting(troop, new DateOnly(2026, 3, 1));
+        noAttendance.Attendances = [];
+        var future = CreateAttendedMeeting(troop, DateOnly.FromDateTime(DateTime.Now).AddDays(7));
+        _mockMeetingRepo.Setup(r => r.GetByTroopWithAttendanceAsync(troop.Id, It.IsAny<CancellationToken>()))
+            .ReturnsAsync(new List<Meeting> { noAttendance, future });
+
+        var handler = new MockHttpMessageHandler();
+        handler.SetupLogin(LoginSuccessResponse, LoginSessionCookie);
+        handler.SetupGet("/api/arrangemangs/100/arrdeltagares", SingleDeltagareJson);
+        handler.SetupGet("/api/arrangemangs/100/schema", "[]");
+
+        var service = CreateService(handler);
+
+        var result = await service.SyncAttendanceAsync(
+            TestCredentials, troop.Id, arrangemangId: 100, createMissingSchemas: true);
+
+        Assert.AreEqual(0, result.CreatedCount);
+        Assert.AreEqual(2, result.NoMatchCount);
+        Assert.IsFalse(handler.SentBodies.Any(b => b.Method == HttpMethod.Post && b.Path.Contains("/schemas")));
+    }
+
+    [TestMethod]
+    public async Task SyncAttendanceAsync_CreateMissing_SensusValidationError_CountsAsError()
+    {
+        var troop = CreateTestTroop(withMembers: true);
+        SetupTroopAccess(troop);
+
+        _mockMeetingRepo.Setup(r => r.GetByTroopWithAttendanceAsync(troop.Id, It.IsAny<CancellationToken>()))
+            .ReturnsAsync(new List<Meeting> { CreateAttendedMeeting(troop, new DateOnly(2026, 3, 1)) });
+
+        var handler = new MockHttpMessageHandler();
+        handler.SetupLogin(LoginSuccessResponse, LoginSessionCookie);
+        handler.SetupGet("/api/arrangemangs/100/arrdeltagares", SingleDeltagareJson);
+        handler.SetupGet("/api/arrangemangs/100/schema", "[]");
+        handler.SetupGet("/api/arrangemangs/100", ArrangemangDetailsJson);
+        handler.SetupPost("/api/arrangemangs/100/schemas", HttpStatusCode.OK,
+            """{"errors":["Datumet kan inte vara senare än planerat slutdatum."]}""");
+
+        var service = CreateService(handler);
+
+        var result = await service.SyncAttendanceAsync(
+            TestCredentials, troop.Id, arrangemangId: 100, createMissingSchemas: true);
+
+        Assert.AreEqual(0, result.CreatedCount);
+        Assert.AreEqual(1, result.ErrorCount);
+        Assert.AreEqual(0, result.NoMatchCount);
+        Assert.IsTrue(result.LogMessages.Any(m => m.Contains("planerat slutdatum")));
+    }
+
+    [TestMethod]
+    public async Task SyncAttendanceAsync_CreateMissing_ErrorsOnHttp400_ShowsSensusMessage()
+    {
+        var troop = CreateTestTroop(withMembers: true);
+        SetupTroopAccess(troop);
+
+        _mockMeetingRepo.Setup(r => r.GetByTroopWithAttendanceAsync(troop.Id, It.IsAny<CancellationToken>()))
+            .ReturnsAsync(new List<Meeting> { CreateAttendedMeeting(troop, new DateOnly(2026, 3, 1)) });
+
+        var handler = new MockHttpMessageHandler();
+        handler.SetupLogin(LoginSuccessResponse, LoginSessionCookie);
+        handler.SetupGet("/api/arrangemangs/100/arrdeltagares", SingleDeltagareJson);
+        handler.SetupGet("/api/arrangemangs/100/schema", "[]");
+        handler.SetupGet("/api/arrangemangs/100", ArrangemangDetailsJson);
+        handler.SetupPost("/api/arrangemangs/100/schemas", HttpStatusCode.BadRequest,
+            """{"errors":["Ett arrangemang får innehålla max 99 sammankomster."]}""");
+
+        var service = CreateService(handler);
+
+        var result = await service.SyncAttendanceAsync(
+            TestCredentials, troop.Id, arrangemangId: 100, createMissingSchemas: true);
+
+        Assert.AreEqual(1, result.ErrorCount);
+        Assert.IsTrue(result.LogMessages.Any(m => m.Contains("max 99 sammankomster")));
+    }
+
+    [TestMethod]
+    public async Task SyncAttendanceAsync_CreateMissing_MidnightStartTime_FailsWithoutPosting()
+    {
+        var troop = CreateTestTroop(withMembers: true);
+        SetupTroopAccess(troop);
+
+        var meeting = CreateAttendedMeeting(troop, new DateOnly(2026, 3, 1));
+        meeting.StartTime = TimeOnly.MinValue;
+        _mockMeetingRepo.Setup(r => r.GetByTroopWithAttendanceAsync(troop.Id, It.IsAny<CancellationToken>()))
+            .ReturnsAsync(new List<Meeting> { meeting });
+
+        var handler = new MockHttpMessageHandler();
+        handler.SetupLogin(LoginSuccessResponse, LoginSessionCookie);
+        handler.SetupGet("/api/arrangemangs/100/arrdeltagares", SingleDeltagareJson);
+        handler.SetupGet("/api/arrangemangs/100/schema", "[]");
+        handler.SetupGet("/api/arrangemangs/100", ArrangemangDetailsJson);
+
+        var service = CreateService(handler);
+
+        var result = await service.SyncAttendanceAsync(
+            TestCredentials, troop.Id, arrangemangId: 100, createMissingSchemas: true);
+
+        Assert.AreEqual(1, result.ErrorCount);
+        Assert.IsTrue(result.LogMessages.Any(m => m.Contains("starttid 00:00")));
+        Assert.IsFalse(handler.SentBodies.Any(b => b.Method == HttpMethod.Post && b.Path.Contains("/schemas")));
+    }
+
+    [TestMethod]
+    public async Task SyncAttendanceAsync_CreateMissing_ArrangemangFetchFails_StillSyncsExistingSchemas()
+    {
+        var troop = CreateTestTroop(withMembers: true);
+        SetupTroopAccess(troop);
+
+        var existing = CreateAttendedMeeting(troop, new DateOnly(2026, 1, 14));
+        var missing = CreateAttendedMeeting(troop, new DateOnly(2026, 3, 1));
+        _mockMeetingRepo.Setup(r => r.GetByTroopWithAttendanceAsync(troop.Id, It.IsAny<CancellationToken>()))
+            .ReturnsAsync(new List<Meeting> { existing, missing });
+
+        var handler = new MockHttpMessageHandler();
+        handler.SetupLogin(LoginSuccessResponse, LoginSessionCookie);
+        handler.SetupGet("/api/arrangemangs/100/arrdeltagares", SingleDeltagareJson);
+        handler.SetupGet("/api/arrangemangs/100/schema",
+            """[{"id":9001,"datum":"2026-01-14","signerad":false,"redigerbar":true,"narvaros":[]}]""");
+        handler.SetupGet("/api/arrangemangs/100", HttpStatusCode.InternalServerError, "{}");
+        handler.SetupPut("/api/arrangemangs/100/schemas/9001", HttpStatusCode.OK, "{}");
+
+        var service = CreateService(handler);
+
+        var result = await service.SyncAttendanceAsync(
+            TestCredentials, troop.Id, arrangemangId: 100, createMissingSchemas: true);
+
+        Assert.AreEqual(1, result.SyncedCount, "Existing schema should still be synced");
+        Assert.AreEqual(0, result.CreatedCount);
+        Assert.AreEqual(1, result.ErrorCount);
+        Assert.AreEqual(1, result.NoMatchCount);
+        Assert.IsTrue(result.LogMessages.Any(m => m.Contains("Kunde inte hämta arrangemanget")));
+    }
+
+    // =========================================================================
+    // SyncAttendanceAsync — update payload
+    // =========================================================================
+
+    [TestMethod]
+    public async Task SyncAttendanceAsync_PutSendsCompleteSchemaWithUpdatedAttendance()
+    {
+        var troop = CreateTestTroop(withMembers: true);
+        SetupTroopAccess(troop);
+
+        _mockMeetingRepo.Setup(r => r.GetByTroopWithAttendanceAsync(troop.Id, It.IsAny<CancellationToken>()))
+            .ReturnsAsync(new List<Meeting> { CreateAttendedMeeting(troop, new DateOnly(2026, 1, 14)) });
+
+        var schemaJson = """
+            [{
+              "id": 9001, "datum": "2026-01-14", "signerad": false, "redigerbar": true,
+              "starttid": "18:30", "sluttid": "20:00", "notering": "Hajk",
+              "ledare": { "id": 7001, "namn": "Lena Ledare" },
+              "narvaros": [4242], "signeratAntalStudieTimmar": 2.0
+            }]
+            """;
+
+        var handler = new MockHttpMessageHandler();
+        handler.SetupLogin(LoginSuccessResponse, LoginSessionCookie);
+        handler.SetupGet("/api/arrangemangs/100/arrdeltagares", SingleDeltagareJson);
+        handler.SetupGet("/api/arrangemangs/100/schema", schemaJson);
+        handler.SetupPut("/api/arrangemangs/100/schemas/9001", HttpStatusCode.OK, "{}");
+
+        var service = CreateService(handler);
+
+        await service.SyncAttendanceAsync(TestCredentials, troop.Id, arrangemangId: 100);
+
+        var put = handler.SentBodies.Single(b => b.Method == HttpMethod.Put);
+        // Fields Skojjt doesn't model are sent back unchanged
+        Assert.Contains("\"starttid\":\"18:30\"", put.Body);
+        Assert.Contains("\"sluttid\":\"20:00\"", put.Body);
+        Assert.Contains("\"notering\":\"Hajk\"", put.Body);
+        Assert.Contains("\"ledare\":{\"id\":7001", put.Body);
+        // Attendance and study hours are replaced
+        Assert.Contains("\"narvaros\":[5001]", put.Body);
+        Assert.Contains("\"signeratAntalStudieTimmar\":1", put.Body);
+        Assert.DoesNotContain("4242", put.Body);
+    }
+
+    // =========================================================================
     // Helpers
     // =========================================================================
 
@@ -583,6 +853,9 @@ public class SensusSyncServiceTests
 
         public List<HttpRequestMessage> SentRequests { get; } = [];
 
+        /// <summary>Request bodies, captured before the caller disposes the content.</summary>
+        public List<(HttpMethod Method, string Path, string Body)> SentBodies { get; } = [];
+
         public void SetupLogin(string responseBody, params string[] setCookieHeaders)
         {
             _routes.Add(new RouteEntry(HttpMethod.Post, "/api/account/login",
@@ -593,6 +866,13 @@ public class SensusSyncServiceTests
         {
             _routes.Add(new RouteEntry(HttpMethod.Get, pathContains,
                 HttpStatusCode.OK, responseBody, []));
+        }
+
+        /// <summary>Route that answers a single request, then falls through to later routes.</summary>
+        public void SetupGetOnce(string pathContains, string responseBody)
+        {
+            _routes.Add(new RouteEntry(HttpMethod.Get, pathContains,
+                HttpStatusCode.OK, responseBody, [], Once: true));
         }
 
         public void SetupGet(string pathContains, HttpStatusCode statusCode, string responseBody)
@@ -613,17 +893,23 @@ public class SensusSyncServiceTests
                 statusCode, responseBody, []));
         }
 
-        protected override Task<HttpResponseMessage> SendAsync(
+        protected override async Task<HttpResponseMessage> SendAsync(
             HttpRequestMessage request, CancellationToken cancellationToken)
         {
             SentRequests.Add(request);
             var path = request.RequestUri?.PathAndQuery ?? string.Empty;
+            var body = request.Content != null
+                ? await request.Content.ReadAsStringAsync(cancellationToken)
+                : string.Empty;
+            SentBodies.Add((request.Method, path, body));
 
             foreach (var route in _routes)
             {
                 if (request.Method == route.Method &&
                     path.Contains(route.PathContains, StringComparison.OrdinalIgnoreCase))
                 {
+                    if (route.Once) _routes.Remove(route);
+
                     var response = new HttpResponseMessage(route.StatusCode)
                     {
                         Content = new StringContent(route.ResponseBody, Encoding.UTF8, "application/json"),
@@ -632,11 +918,11 @@ public class SensusSyncServiceTests
                     {
                         response.Headers.TryAddWithoutValidation("Set-Cookie", cookie);
                     }
-                    return Task.FromResult(response);
+                    return response;
                 }
             }
 
-            return Task.FromResult(new HttpResponseMessage(HttpStatusCode.NotFound));
+            return new HttpResponseMessage(HttpStatusCode.NotFound);
         }
 
         private sealed record RouteEntry(
@@ -644,6 +930,7 @@ public class SensusSyncServiceTests
             string PathContains,
             HttpStatusCode StatusCode,
             string ResponseBody,
-            string[] SetCookieHeaders);
+            string[] SetCookieHeaders,
+            bool Once = false);
     }
 }
