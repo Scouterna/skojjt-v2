@@ -85,6 +85,7 @@ scoutnet_memberlist_*.json
 datastore_export/
 migrations.sql
 apikeys.txt
+secret/
 
 ## Data exports
 **/*_export/
