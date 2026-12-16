@@ -34,7 +34,7 @@ Närvarodata och märkesframsteg skapas direkt i Skojjt av ledare.
 Åtkomsten till personuppgifter styrs av roller i Scoutnet:
 
 - **Avdelningsledare** ser enbart medlemmar i de avdelningar de är funktionärer på
-- **Medlemsregistrerare** ser alla medlemmar i kåren
+- **Medlemsregistrerare, kårordförande och vice kårordförande** ser alla medlemmar i kåren
 - **Administratörer** har utökad åtkomst men bara när administratörsläget är aktivt
 
 Ingen kan se uppgifter för kårer eller avdelningar de inte har behörighet till. Se [Roller & behörighet](/hjalp/07-roller-behorighet) för mer information.
@@ -62,5 +62,5 @@ Skojjts server och databas driftas i **Sweden Central** (Azure-region i Sverige)
 
 ## Tips för kårer
 
-- **Begränsa behörigheter** – ge bara rollen Medlemsregistrerare till de som behöver det
+- **Begränsa behörigheter** – ge bara rollen Medlemsregistrerare till de som behöver det. Tänk på att även kårordförande och vice kårordförande ser alla medlemmar i kåren
 - **Kontakta Scouterna** vid frågor om den övergripande personuppgiftshanteringen

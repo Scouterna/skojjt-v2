@@ -34,7 +34,7 @@ Skojjt använder **ScoutID** för inloggning – samma inloggning som du använd
 Du måste ha en roll i Scoutnet för att kunna använda Skojjt:
 
 - **Avdelningsledare** – du måste vara tillagd som ledare (funktionär) på en avdelning i Scoutnet. Gå till avdelningen i Scoutnet och fliken **Funktionärer** för att lägga till ledare. Du ser då bara den avdelningen i Skojjt.
-- **Medlemsregistrerare** – rollen "Medlemsregistrerare" i Scoutnet ger dig tillgång till **hela scoutkåren** i Skojjt. Då kan du importera från Scoutnet, hantera alla avdelningar och ändra kårens inställningar.
+- **Medlemsregistrerare, kårordförande eller vice kårordförande** – någon av dessa roller på kårnivå i Scoutnet ger dig tillgång till **hela scoutkåren** i Skojjt. Då kan du importera från Scoutnet, hantera alla avdelningar och ändra kårens inställningar.
 
 ## Lägga till en ny scoutkår
 

@@ -1,5 +1,8 @@
 # Changelog
 
+## [2.5.21] - 2026-12-16
+* Kårordförande och vice kårordförande har nu samma behörighet som medlemsregistrerare och ser alla avdelningar i kåren. Logga ut och in igen för att få den nya behörigheten. Se [Roller & behörighet](/hjalp/07-roller-behorighet).
+
 ## [2.5.20] - 2026-12-14
 * Spara i Sensus kan nu skapa sammankomster som saknas i Sensus. Kryssa i "Skapa saknade sammankomster i Sensus" för att möten med närvaro som saknas i Sensus-arrangemanget ska skapas där innan närvaron förs in.
 

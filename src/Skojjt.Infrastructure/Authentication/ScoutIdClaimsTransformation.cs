@@ -49,6 +49,19 @@ public class ScoutIdClaimsTransformation : IClaimsTransformation
         "member_registrar",
     }.ToFrozenSet(StringComparer.OrdinalIgnoreCase);
 
+    /// <summary>
+    /// Group-level (kår) role keys that grant member-registrar access to the whole group:
+    /// Medlemsregistrerare, Kårordförande (key "leader" at group level) and Vice kårordförande
+    /// (key "vice_leader" at group level). Only applied to <c>group:</c> roles: the same keys on a
+    /// troop mean Avdelningsledare / Vice avdelningsledare and give access to that troop only.
+    /// </summary>
+    private static readonly FrozenSet<string> s_groupWideAccessRoles = new[]
+    {
+        "member_registrar",
+        "leader",
+        "vice_leader",
+    }.ToFrozenSet(StringComparer.OrdinalIgnoreCase);
+
     public ScoutIdClaimsTransformation(
         IDbContextFactory<SkojjtDbContext> contextFactory,
         ILogger<ScoutIdClaimsTransformation> logger,
@@ -211,7 +224,7 @@ public class ScoutIdClaimsTransformation : IClaimsTransformation
                 case "troop" when int.TryParse(role.EntityId, out var troopScoutnetId):
                     if (role.GroupId is int groupId)
                     {
-                        ApplyTroopRole(troopScoutnetId, groupId, role.RoleKey, accessibleGroups, memberRegistrarGroups, accessibleTroops);
+                        ApplyTroopRole(troopScoutnetId, groupId, role.RoleKey, accessibleGroups, accessibleTroops);
                     }
                     else
                     {
@@ -224,7 +237,7 @@ public class ScoutIdClaimsTransformation : IClaimsTransformation
         // Resolve troop-to-group mappings for troop roles without a known group
         if (unresolvedTroopRoles.Count > 0)
         {
-            await ResolveTroopGroupMappingsAsync(unresolvedTroopRoles, accessibleGroups, memberRegistrarGroups, accessibleTroops);
+            await ResolveTroopGroupMappingsAsync(unresolvedTroopRoles, accessibleGroups, accessibleTroops);
         }
 
         // Add basic claims
@@ -255,7 +268,6 @@ public class ScoutIdClaimsTransformation : IClaimsTransformation
     private async Task ResolveTroopGroupMappingsAsync(
         List<(int TroopScoutnetId, string RoleName)> troopRoles,
         HashSet<string> accessibleGroups,
-        HashSet<string> memberRegistrarGroups,
         HashSet<string> accessibleTroops)
     {
         // Find which troop IDs are not yet cached
@@ -297,7 +309,7 @@ public class ScoutIdClaimsTransformation : IClaimsTransformation
         {
             if (s_troopToGroupCache.TryGetValue(troopScoutnetId, out var scoutGroupId))
             {
-                ApplyTroopRole(troopScoutnetId, scoutGroupId, roleName, accessibleGroups, memberRegistrarGroups, accessibleTroops);
+                ApplyTroopRole(troopScoutnetId, scoutGroupId, roleName, accessibleGroups, accessibleTroops);
             }
             else
             {
@@ -355,7 +367,7 @@ public class ScoutIdClaimsTransformation : IClaimsTransformation
             accessibleGroups.Add(groupId);
         }
 
-        if (roleName == "member_registrar")
+        if (s_groupWideAccessRoles.Contains(roleName))
         {
             memberRegistrarGroups.Add(groupId);
         }
@@ -366,13 +378,11 @@ public class ScoutIdClaimsTransformation : IClaimsTransformation
         int scoutGroupId,
         string roleName,
         HashSet<string> accessibleGroups,
-        HashSet<string> memberRegistrarGroups,
         HashSet<string> accessibleTroops)
     {
-        ApplyGroupRole(scoutGroupId.ToString(), roleName, accessibleGroups, memberRegistrarGroups);
-
         if (s_accessGrantingRoles.Contains(roleName))
         {
+            accessibleGroups.Add(scoutGroupId.ToString());
             accessibleTroops.Add(troopScoutnetId.ToString());
             _logger.LogDebug("Mapped troop {TroopScoutnetId} to group {GroupId} for role {Role}", troopScoutnetId, scoutGroupId, roleName);
         }

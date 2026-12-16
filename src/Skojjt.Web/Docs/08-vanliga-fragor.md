@@ -16,7 +16,7 @@ Om du fortfarande inte kan logga in, kontakta din kårs registeransvarig.
 Detta beror troligen på att du inte har någon roll tilldelad i Scoutnet. Du behöver antingen:
 
 - Vara tillagd som **funktionär på en avdelning** – gå till avdelningen i Scoutnet, fliken **Funktionärer**, och lägg till dig själv eller be en administratör göra det.
-- Ha rollen **Medlemsregistrerare** på kårnivå – denna ger tillgång till hela kåren.
+- Ha rollen **Medlemsregistrerare**, **Kårordförande** eller **Vice kårordförande** på kårnivå – dessa ger tillgång till hela kåren.
 
 När rollen är tillagd i Scoutnet, logga ut och in igen i Skojjt.
 
@@ -24,7 +24,7 @@ När rollen är tillagd i Scoutnet, logga ut och in igen i Skojjt.
 
 Du ser bara de avdelningar du är tillagd som **ledare (funktionär)** på i Scoutnet. För att se en avdelning behöver du vara tillagd under fliken **Funktionärer** på den avdelningen i Scoutnet.
 
-Om du har rollen **Medlemsregistrerare** i Scoutnet ser du alla avdelningar i kåren. Kontakta din kårs registeransvarig om du behöver tillgång till fler avdelningar.
+Om du har rollen **Medlemsregistrerare**, **Kårordförande** eller **Vice kårordförande** i kåren i Scoutnet ser du alla avdelningar i kåren. Har du nyss fått rollen behöver du logga ut och in igen i Skojjt. Kontakta din kårs registeransvarig om du behöver tillgång till fler avdelningar.
 
 ## Hur importerar jag medlemmar från Scoutnet?
 

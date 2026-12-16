@@ -207,13 +207,16 @@ Skojjt interprets roles as these `type:id:key` patterns:
 
 Recognized role names (see `ScoutIdClaimsTransformation`):
 
-| Role name | Description |
-|-----------|-------------|
-| `member_registrar` | Medlemsregistrerare — full access to the group, including member management |
-| `leader` | Avdelningsledare |
-| `assistant_leader` | Biträdande/assisterande avdelningsledare |
-| `vice_leader` | Vice avdelningsledare |
-| `other_leader` | Övrig ledare |
+| Role name | On a group (`group:`) | On a troop (`troop:`) |
+|-----------|-----------------------|-----------------------|
+| `member_registrar` | Medlemsregistrerare — full group access | — |
+| `leader` | Kårordförande — full group access | Avdelningsledare |
+| `vice_leader` | Vice kårordförande — full group access | Vice avdelningsledare |
+| `assistant_leader` | Group access, no troops | Biträdande/assisterande avdelningsledare |
+| `other_leader` | Group access, no troops | Övrig ledare |
+
+"Full group access" means the group is added to `scoutid/member_registrar_groups`: every troop in the
+group plus member management. The same key on a troop only gives access to that troop.
 
 ## Application Claims
 
@@ -225,7 +228,7 @@ After claims transformation (`ScoutIdClaimsTransformation`), the following custo
 | `scoutid/display_name` | Display name |
 | `scoutid/accessible_groups` | Comma-separated list of scout group IDs the user can access |
 | `scoutid/accessible_troops` | Comma-separated list of troop Scoutnet IDs the user can access (for troop-level roles) |
-| `scoutid/member_registrar_groups` | Comma-separated list of groups where the user is `member_registrar` |
+| `scoutid/member_registrar_groups` | Comma-separated list of groups where the user is `member_registrar`, or `leader`/`vice_leader` at group level (Kårordförande/Vice kårordförande) |
 | `scoutid/admin` | `"true"` if the user is a ScoutID system administrator |
 
 For troop-level role claims (`troop:<id>:<role>`), the transformation looks up the troop's parent scout group from the database (cached in a static `ConcurrentDictionary`) so that both the group and the troop end up in the accessible-claims lists.

@@ -287,6 +287,71 @@ public class ClaimsTransformationTests
     }
 
     [TestMethod]
+    [DataRow(6, "leader", "Kårordförande")]
+    [DataRow(7, "vice_leader", "Vice kårordförande")]
+    [DataRow(9, "member_registrar", "Medlemsregistrerare")]
+    public async Task TransformAsync_WithGroupWideRole_GrantsMemberRegistrarAccess(int roleId, string roleKey, string roleName)
+    {
+        // Arrange: shape taken from issue #34, a kårordförande who also leads one troop.
+        var transformation = CreateTransformation();
+        var payload = $$"""
+            {
+              "name": "Kim Ordförande",
+              "email": "kim@example.com",
+              "scoutnet_member_no": "3352106",
+              "memberships": {
+                "groups": {
+                  "14890": { "name": "Kåren", "is_primary": true, "roles": [
+                    {"id": 49, "key": "company_signatory", "name": "Firmatecknare"},
+                    {"id": {{roleId}}, "key": "{{roleKey}}", "name": "{{roleName}}"}
+                  ] }
+                },
+                "troops": { "21278": { "groupId": 14890, "roles": [{"id": 3, "key": "other_leader"}] } }
+              }
+            }
+            """;
+        var identity = await ValidateIdTokenAsync(payload);
+
+        // Act
+        var result = (ClaimsIdentity)(await transformation.TransformAsync(new ClaimsPrincipal(identity))).Identity!;
+
+        // Assert
+        var registrarGroups = CommaSet(result, ScoutIdClaimTypes.MemberRegistrarGroups);
+        Assert.IsTrue(registrarGroups.SetEquals(["14890"]), $"Member registrar groups were '{string.Join(",", registrarGroups)}'");
+        Assert.IsTrue(CommaSet(result, ScoutIdClaimTypes.AccessibleGroups).SetEquals(["14890"]));
+        Assert.IsTrue(CommaSet(result, ScoutIdClaimTypes.AccessibleTroops).SetEquals(["21278"]));
+    }
+
+    [TestMethod]
+    [DataRow("leader")]
+    [DataRow("vice_leader")]
+    [DataRow("member_registrar")]
+    public async Task TransformAsync_WithTroopLevelRole_DoesNotGrantGroupWideAccess(string roleKey)
+    {
+        // Arrange: on a troop, leader/vice_leader mean Avdelningsledare/Vice avdelningsledare.
+        var transformation = CreateTransformation();
+        var payload = $$"""
+            {
+              "name": "Kim Ledare",
+              "email": "kim@example.com",
+              "scoutnet_member_no": "3352106",
+              "memberships": {
+                "groups": { "14890": { "name": "Kåren", "is_primary": true, "roles": [] } },
+                "troops": { "21278": { "groupId": 14890, "roles": [{"id": 2, "key": "{{roleKey}}"}] } }
+              }
+            }
+            """;
+        var identity = await ValidateIdTokenAsync(payload);
+
+        // Act
+        var result = (ClaimsIdentity)(await transformation.TransformAsync(new ClaimsPrincipal(identity))).Identity!;
+
+        // Assert
+        Assert.AreEqual("", result.FindFirst(ScoutIdClaimTypes.MemberRegistrarGroups)?.Value);
+        Assert.IsTrue(CommaSet(result, ScoutIdClaimTypes.AccessibleTroops).SetEquals(["21278"]));
+    }
+
+    [TestMethod]
     public async Task TransformAsync_WithKeycloakTokenWithoutMemberNo_FallsBackToSub()
     {
         // Arrange: a client with the "sub member_no" mapper but no profile scope.

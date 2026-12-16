@@ -6,9 +6,15 @@ Behörigheten i Skojjt styrs av dina roller i Scoutnet via ScoutID.
 
 Det finns två nivåer av behörighet i Skojjt:
 
-### Medlemsregistrerare
+### Medlemsregistrerare, kårordförande och vice kårordförande
 
-Rollen **Medlemsregistrerare** i Scoutnet ger **full tillgång** till hela scoutkåren i Skojjt. De kan:
+Följande roller på **kårnivå** i Scoutnet ger **full tillgång** till hela scoutkåren i Skojjt:
+
+- **Medlemsregistrerare**
+- **Kårordförande**
+- **Vice kårordförande**
+
+Med någon av dessa roller kan du:
 
 - Se **alla avdelningar** i kåren
 - **Importera** medlemsdata från Scoutnet
@@ -46,7 +52,9 @@ Roller tilldelas **i Scoutnet**, inte i Skojjt. Så här fungerar det:
 
 ### Tilldela Medlemsregistrerare
 
-Rollen Medlemsregistrerare tilldelas på kårnivå i Scoutnet. Kontakta er kåradministratör för att få denna roll.
+Rollerna Medlemsregistrerare, Kårordförande och Vice kårordförande tilldelas på kårnivå i Scoutnet. Kontakta er kåradministratör för att få någon av dessa roller.
+
+Andra kårroller, till exempel Firmatecknare, Kassör eller Webbansvarig, ger inte tillgång till kårens avdelningar i Skojjt.
 
 > **Tips:** Om du saknar behörighet i Skojjt, kontrollera dina roller i Scoutnet och logga sedan in igen i Skojjt.
 
