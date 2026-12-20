@@ -170,11 +170,12 @@
                                                class="meeting-rotate-link"
                                                title="@($"{meeting.Name} - {meeting.MeetingDate:yyyy-MM-dd}")">
                                                 <span class="meeting-rotate-name @(meeting.IsHike ? "hike" : "")">
-                                                    @TruncateName(meeting.Name)
                                                     @if (meeting.IsHike)
                                                     {
-                                                        <MudIcon Icon="@Icons.Material.Filled.Hiking" Size="Size.Small" />
+                                                        @* Icon first: it sits next to the rotation origin so it can never be clipped by the header edge *@
+                                                        <MudIcon Icon="@Icons.Material.Filled.Hiking" Class="meeting-rotate-icon" />
                                                     }
+                                                    @TruncateName(meeting.Name, meeting.IsHike ? MaxMeetingNameLength - 2 : MaxMeetingNameLength)
                                                 </span>
                                                 <span class="meeting-rotate-date">@meeting.MeetingDate.ToString("yyyy-MM-dd")</span>
                                             </a>
@@ -744,6 +745,7 @@
     .meeting-rotate-link:hover { text-decoration: underline; }
     .meeting-rotate-name { font-weight: 600; font-size: 0.85rem; color: var(--mud-palette-primary); }
     .meeting-rotate-name.hike { color: var(--mud-palette-success); }
+    .meeting-rotate-name .meeting-rotate-icon { font-size: 1.05em; width: 1.05em; height: 1.05em; vertical-align: -0.2em; margin-right: 2px; }
     .meeting-rotate-date { font-size: 0.8rem; color: var(--mud-palette-text-primary); }
     .meeting-menu { display: block; margin: 2px auto 0; }
     .meeting-menu .mud-menu-activator .mud-button-root { padding: 2px !important; min-width: 0 !important; min-height: 0 !important; border-radius: 4px; }
@@ -843,15 +845,15 @@
 @code {
     private const int MaxMeetingNameLength = 12;
 
-    private static string TruncateName(string? name)
+    private static string TruncateName(string? name, int maxLength = MaxMeetingNameLength)
     {
         if (string.IsNullOrEmpty(name))
         {
             return string.Empty;
         }
 
-        return name.Length > MaxMeetingNameLength
-            ? string.Concat(name.AsSpan(0, MaxMeetingNameLength - 1).TrimEnd(), "…")
+        return name.Length > maxLength
+            ? string.Concat(name.AsSpan(0, maxLength - 1).TrimEnd(), "…")
             : name;
     }
 
