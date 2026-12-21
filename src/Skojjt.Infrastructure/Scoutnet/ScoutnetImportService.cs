@@ -176,6 +176,16 @@ public class ScoutnetImportService : IScoutnetImportService
                 .Where(t => t.ScoutGroupId == scoutGroupId && t.SemesterId == semesterId)
                 .ToDictionaryAsync(t => t.ScoutnetId, cancellationToken);
 
+            // Most recent non-empty meeting location per troop from earlier semesters,
+            // carried over to troops created by this import.
+            var previousTroopLocations = (await _context.Troops
+                .Where(t => t.ScoutGroupId == scoutGroupId && t.SemesterId < semesterId && t.DefaultMeetingLocation != null)
+                .Select(t => new { t.ScoutnetId, t.SemesterId, t.DefaultMeetingLocation })
+                .ToListAsync(cancellationToken))
+                .Where(t => !string.IsNullOrWhiteSpace(t.DefaultMeetingLocation))
+                .GroupBy(t => t.ScoutnetId)
+                .ToDictionary(g => g.Key, g => g.MaxBy(t => t.SemesterId)!.DefaultMeetingLocation!.Trim());
+
             var existingTroopPersons = await _context.TroopPersons
                 .Where(tp => tp.Troop.ScoutGroupId == scoutGroupId && tp.Troop.SemesterId == semesterId)
                 .ToListAsync(cancellationToken);
@@ -294,7 +304,8 @@ public class ScoutnetImportService : IScoutnetImportService
                                 ScoutGroupId = scoutGroupId,
                                 SemesterId = semesterId,
                                 Name = unitName,
-                                UnitTypeId = member.GetUnitTypeId()
+                                UnitTypeId = member.GetUnitTypeId(),
+                                DefaultMeetingLocation = previousTroopLocations.GetValueOrDefault(unitId.Value)
                             };
                             troopsToCreate[unitId.Value] = troop;
                             _context.Troops.Add(troop);

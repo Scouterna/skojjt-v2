@@ -43,7 +43,7 @@ public class MeetingConfiguration : IEntityTypeConfiguration<Meeting>
 
 		builder.Property(e => e.Location)
 			.HasColumnName("location")
-			.HasMaxLength(50)
+			.HasMaxLength(Meeting.MaxLocationLength)
 			.IsRequired();
 
 		// Relationships

@@ -349,7 +349,13 @@ public class ReportsController : ControllerBase
             ScoutGroup = scoutGroup,
             Troop = troopWithMembers,
             Semester = semester,
-            DefaultLocation = scoutGroup.DefaultCampLocation ?? "Scouthuset",
+            DefaultLocation = new[]
+                {
+                    troopWithMembers.DefaultMeetingLocation,
+                    scoutGroup.DefaultMeetingLocation,
+                    scoutGroup.DefaultCampLocation,
+                }
+                .FirstOrDefault(l => !string.IsNullOrWhiteSpace(l)) ?? "Scouthuset",
             IncludeHikeMeetings = scoutGroup.AttendanceInclHike,
             TroopPersons = troopWithMembers.TroopPersons
                 .Select(tp => new TroopPersonInfo

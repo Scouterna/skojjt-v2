@@ -61,9 +61,10 @@ public class DakNarvarokort
     public string NarvarokortNummer { get; set; } = string.Empty;
 
     /// <summary>
-    /// Location (lokal).
+    /// Card-level location (lokal). Used as fallback for meetings without their own
+    /// <see cref="DakSammankomst.Lokal"/>.
     /// </summary>
-    public string Lokal { get; set; } = "Scouthuset"; // TODO: Meeting.Location
+    public string Lokal { get; set; } = "Scouthuset";
 
 	/// <summary>
 	/// Name on card (namn på kort) - usually troop name.

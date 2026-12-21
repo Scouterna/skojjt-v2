@@ -417,7 +417,7 @@
             {
                 <MudNumericField @bind-Value="_newHikeDays" Label="Antal dagar" Variant="Variant.Outlined" Min="1" Max="30" />
             }
-            <MudTextField @bind-Value="_newMeetingLocation" Label="Plats" Variant="Variant.Outlined" MaxLength="50" />
+            <MudTextField @bind-Value="_newMeetingLocation" Label="Plats" Variant="Variant.Outlined" MaxLength="Meeting.MaxLocationLength" />
         </MudForm>
     </DialogContent>
     <DialogActions>
@@ -951,6 +951,19 @@
     private TimeSpan? _newMeetingTime = new TimeSpan(18, 30, 0);
     private string? _newMeetingLocation = "";
 
+    // Troop default, falling back to the scout group's. Capped to Meeting.Location's column length.
+    private string? DefaultNewMeetingLocation
+    {
+        get
+        {
+            var location = !string.IsNullOrWhiteSpace(_troop?.DefaultMeetingLocation)
+                ? _troop.DefaultMeetingLocation
+                : _scoutGroup?.DefaultMeetingLocation;
+            location = location?.Trim();
+            return location?.Length > Meeting.MaxLocationLength ? location[..Meeting.MaxLocationLength] : location;
+        }
+    }
+
     private DialogOptions _dialogOptions = new() { MaxWidth = MaxWidth.Small, FullWidth = true };
     private List<BreadcrumbItem> _breadcrumbs = new();
 
@@ -1224,7 +1237,7 @@
                 // Set new-meeting defaults from troop settings
                 _newMeetingDuration = _troop.DefaultDurationMinutes;
                 _newMeetingTime = _troop.DefaultStartTime.ToTimeSpan();
-                _newMeetingLocation = _troop.DefaultMeetingLocation;
+                _newMeetingLocation = DefaultNewMeetingLocation;
 
                 // Load all meetings with attendance in a SINGLE query instead of N+1 queries
                 var meetingsWithAttendance = await MeetingRepository.GetByTroopWithAttendanceAsync(_troop.Id);
@@ -1746,7 +1759,7 @@
                     _newHikeDays = 1;
                     _newMeetingDate = DateTime.Today;
                     _newMeetingTime = _troop?.DefaultStartTime.ToTimeSpan() ?? new TimeSpan(18, 30, 0);
-                    _newMeetingLocation = _troop?.DefaultMeetingLocation;
+                    _newMeetingLocation = DefaultNewMeetingLocation;
                     await LoadData();
                 }
                 catch (Exception ex)

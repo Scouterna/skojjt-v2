@@ -11,7 +11,8 @@ public record MeetingSummaryDto(
     string Name,
     int DurationMinutes,
     bool IsHike,
-    int AttendanceCount
+    int AttendanceCount,
+    string Location = ""
 );
 
 /// <summary>
@@ -26,11 +27,14 @@ public record MeetingDetailDto(
     string Name,
     int DurationMinutes,
     bool IsHike,
-    List<int> AttendingPersonIds
+    List<int> AttendingPersonIds,
+    string Location = ""
 );
 
 /// <summary>
 /// DTO for creating/updating a meeting.
+/// On create, a null or blank <paramref name="Location"/> uses the troop's or scout group's
+/// default meeting location. On update, null keeps the existing value and empty clears it.
 /// </summary>
 public record MeetingUpsertDto(
     int TroopId,
@@ -38,7 +42,8 @@ public record MeetingUpsertDto(
     TimeOnly StartTime,
     string Name,
     int DurationMinutes,
-    bool IsHike
+    bool IsHike,
+    string? Location = null
 );
 
 /// <summary>

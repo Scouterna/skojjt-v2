@@ -216,6 +216,33 @@ public class ScoutnetImportServiceTests : IDisposable
     }
 
     [TestMethod]
+    public async Task ImportFromResponseAsync_CopiesDefaultMeetingLocationFromPreviousSemester()
+    {
+        // Arrange - import into spring, then give one troop a default meeting location
+        var springId = Semester.GenerateId(2025, false);
+        var autumnId = Semester.GenerateId(2025, true);
+        _context.Semesters.Add(new Semester(springId, 2025, false));
+        await _context.SaveChangesAsync();
+
+        var response = ScoutnetTestDataGenerator.CreateMultiTroopResponse(TestScoutGroupId);
+        await _service.ImportFromResponseAsync(TestScoutGroupId, springId, response);
+
+        var springTroops = await _context.Troops.Where(t => t.SemesterId == springId).ToListAsync();
+        Assert.IsGreaterThanOrEqualTo(2, springTroops.Count);
+        springTroops[0].DefaultMeetingLocation = "Scouthuset Syd";
+        await _context.SaveChangesAsync();
+
+        // Act
+        var result = await _service.ImportFromResponseAsync(TestScoutGroupId, autumnId, response);
+
+        // Assert
+        Assert.IsTrue(result.Success);
+        var autumnTroops = await _context.Troops.Where(t => t.SemesterId == autumnId).ToDictionaryAsync(t => t.ScoutnetId);
+        Assert.AreEqual("Scouthuset Syd", autumnTroops[springTroops[0].ScoutnetId].DefaultMeetingLocation);
+        Assert.IsNull(autumnTroops[springTroops[1].ScoutnetId].DefaultMeetingLocation);
+    }
+
+    [TestMethod]
     public async Task ImportFromResponseAsync_HandlesLeaderWithMultipleTroopRoles()
     {
         // Arrange

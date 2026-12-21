@@ -23,6 +23,11 @@ public class Meeting
 
     public bool IsHike { get; set; } = false;
 
+	/// <summary>
+	/// Maximum length of <see cref="Location"/> (database column length).
+	/// </summary>
+	public const int MaxLocationLength = 50;
+
 	public string Location { get; set; } = string.Empty;
 
 	// Navigation properties

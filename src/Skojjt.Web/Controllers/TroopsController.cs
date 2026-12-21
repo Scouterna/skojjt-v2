@@ -88,7 +88,8 @@ public class TroopsController : ControllerBase
                 m.Name,
                 m.DurationMinutes,
                 m.IsHike,
-                m.Attendances.Count
+                m.Attendances.Count,
+                m.Location
             )).ToList()
         ));
     }
