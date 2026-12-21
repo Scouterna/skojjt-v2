@@ -12,20 +12,23 @@
 
 <Router AppAssembly="typeof(Program).Assembly">
     <Found Context="routeData">
-        <AuthorizeRouteView RouteData="routeData" DefaultLayout="typeof(Layout.MainLayout)">
-            <NotAuthorized Context="authContext">
-                @if (authContext.User.Identity?.IsAuthenticated == true)
-                {
-                    @* Signed in but missing permission (e.g. Admin policy). Redirecting to login
-                       here would loop, since ScoutID signs the user straight back in via SSO. *@
-                    <MudAlert Severity="Severity.Error">Du har inte behörighet att visa denna sida.</MudAlert>
-                }
-                else
-                {
-                    <RedirectToLogin />
-                }
-            </NotAuthorized>
-        </AuthorizeRouteView>
+        @* MainLayout uses the route to skip prerendering protected pages *@
+        <CascadingValue Value="routeData">
+            <AuthorizeRouteView RouteData="routeData" DefaultLayout="typeof(Layout.MainLayout)">
+                <NotAuthorized Context="authContext">
+                    @if (authContext.User.Identity?.IsAuthenticated == true)
+                    {
+                        @* Signed in but missing permission (e.g. Admin policy). Redirecting to login
+                           here would loop, since ScoutID signs the user straight back in via SSO. *@
+                        <MudAlert Severity="Severity.Error">Du har inte behörighet att visa denna sida.</MudAlert>
+                    }
+                    else
+                    {
+                        <RedirectToLogin />
+                    }
+                </NotAuthorized>
+            </AuthorizeRouteView>
+        </CascadingValue>
         <FocusOnNavigate RouteData="routeData" Selector="h1" />
     </Found>
 </Router>
