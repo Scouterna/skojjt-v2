@@ -142,4 +142,25 @@ public class AuthControllerAdminModeTests
             setCookie.Contains("secure", StringComparison.OrdinalIgnoreCase),
             "Secure flag should not be set over plain HTTP.");
     }
+
+    [TestMethod]
+    [DataRow(null, "/start")]
+    [DataRow("/", "/start")]
+    [DataRow("https://evil.example.com/", "/start")]
+    [DataRow("/hjalp", "/hjalp")]
+    public void Challenge_WithoutScoutIdConfigured_PassesLandingReturnUrlToLoginPage(string? returnUrl, string expected)
+    {
+        // Arrange: with no ScoutID configuration the challenge redirects to the local login page
+        var httpContext = CreateHttpContext(isAdmin: false);
+        var controller = CreateController(httpContext);
+        controller.Url = new Microsoft.AspNetCore.Mvc.Routing.UrlHelper(new ActionContext(
+            httpContext, new Microsoft.AspNetCore.Routing.RouteData(), new Microsoft.AspNetCore.Mvc.Abstractions.ActionDescriptor()));
+
+        // Act
+        var result = controller.Challenge(returnUrl);
+
+        // Assert
+        Assert.IsInstanceOfType(result, typeof(RedirectResult));
+        Assert.AreEqual($"/login?returnUrl={Uri.EscapeDataString(expected)}", ((RedirectResult)result).Url);
+    }
 }

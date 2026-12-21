@@ -40,6 +40,12 @@ public class AuthController : Controller
             returnUrl = "/";
         }
 
+        // Logging in from the home page lands on /start, which picks the user's group or troop
+        if (returnUrl == "/")
+        {
+            returnUrl = "/start";
+        }
+
         var useSaml = _configuration.GetValue<bool>("ScoutIdSaml:Enabled");
 
         // If neither OIDC nor SAML is configured, redirect to unified login page

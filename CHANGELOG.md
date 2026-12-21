@@ -1,5 +1,8 @@
 # Changelog
 
+## [2.5.22] - 2026-12-21
+* Efter inloggning kommer man direkt rätt. Är du ledare för en avdelning hamnar du på avdelningens närvarosida, och har du behörighet till en scoutkår hamnar du på kårens avdelningar för aktuell termin. Har du behörighet till flera kårer visas startsidan som tidigare. Loggar du in från en specifik sida kommer du tillbaka till den sidan.
+
 ## [2.5.21] - 2026-12-16
 * Kårordförande och vice kårordförande har nu samma behörighet som medlemsregistrerare och ser alla avdelningar i kåren. Logga ut och in igen för att få den nya behörigheten. Se [Roller & behörighet](/hjalp/07-roller-behorighet).
 
