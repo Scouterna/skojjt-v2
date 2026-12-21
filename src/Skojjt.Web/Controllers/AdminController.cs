@@ -17,6 +17,7 @@ namespace Skojjt.Web.Controllers;
 public class AdminController : ControllerBase
 {
     private readonly DataMigrationService _migrationService;
+    private readonly DatabaseStatusService _databaseStatusService;
     private readonly IWebHostEnvironment _environment;
     private readonly ILogger<AdminController> _logger;
 
@@ -27,10 +28,12 @@ public class AdminController : ControllerBase
 
     public AdminController(
         DataMigrationService migrationService,
+        DatabaseStatusService databaseStatusService,
         IWebHostEnvironment environment,
         ILogger<AdminController> logger)
     {
         _migrationService = migrationService;
+        _databaseStatusService = databaseStatusService;
         _environment = environment;
         _logger = logger;
     }
@@ -108,10 +111,25 @@ public class AdminController : ControllerBase
     /// Get migration status and database statistics.
     /// </summary>
     [HttpGet("stats")]
-    public IActionResult GetStats()
+    public async Task<IActionResult> GetStats(CancellationToken cancellationToken)
     {
-        // TODO: Return database statistics
-        return Ok(new { status = "ok" });
+        var db = await _databaseStatusService.GetStatusAsync(cancellationToken);
+        if (!db.CanConnect)
+            return StatusCode(StatusCodes.Status503ServiceUnavailable, new { status = "unavailable" });
+
+        return Ok(new
+        {
+            status = "ok",
+            database = db.Database,
+            serverVersion = db.ServerVersion,
+            migrations = new
+            {
+                applied = db.AppliedMigrations.Count,
+                latestApplied = db.AppliedMigrations.LastOrDefault(),
+                pending = db.PendingMigrations
+            },
+            tableRowCounts = db.TableRowCounts
+        });
     }
 
     /// <summary>

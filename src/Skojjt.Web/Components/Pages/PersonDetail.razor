@@ -210,15 +210,14 @@
                             </div>
                         }
 
-                        @* TODO: fetch this for each ScoutGroupPerson *@
-@*                         @if (!string.IsNullOrEmpty(_person.GroupRoles))
+                        @if (!string.IsNullOrEmpty(_groupRoles))
                         {
                             <div>
                                 <MudText Typo="Typo.caption" Color="Color.Secondary">Roller i kåren</MudText>
-                                <MudText>@_person.GroupRoles</MudText>
+                                <MudText>@_groupRoles</MudText>
                             </div>
                         }
- *@                    </MudStack>
+                    </MudStack>
                 </MudPaper>
             </MudItem>
 
@@ -262,6 +261,7 @@
 
     private ScoutGroup? _scoutGroup;
     private Person? _person;
+    private string? _groupRoles;
     private IReadOnlyList<BadgePersonSummary> _badgeProgress = [];
     private IReadOnlyList<PersonAttendanceSummary> _attendance = [];
     private IReadOnlyList<AttendanceRow> _attendanceRows = [];
@@ -301,6 +301,7 @@
             _hasAccess = false;
             _scoutGroup = null;
             _person = null;
+            _groupRoles = null;
             _badgeProgress = [];
             _attendance = [];
             _attendanceRows = [];
@@ -331,6 +332,8 @@
 
             _hasAccess = true;
             _person = person;
+            // Roles are per scout group; only show those for the group in the URL.
+            _groupRoles = person.ScoutGroupPersons.FirstOrDefault(sgp => sgp.ScoutGroupId == ScoutGroupId)?.GroupRoles;
             _scoutGroup = await ScoutGroupRepository.GetByIdAsync(ScoutGroupId);
 
             if (_scoutGroup != null)

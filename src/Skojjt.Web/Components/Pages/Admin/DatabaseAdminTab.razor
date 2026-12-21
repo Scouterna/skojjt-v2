@@ -1,6 +1,7 @@
 @using Microsoft.EntityFrameworkCore
 @using Skojjt.Infrastructure.Data
 @inject IDbContextFactory<SkojjtDbContext> DbContextFactory
+@inject Skojjt.Infrastructure.Services.DatabaseStatusService DatabaseStatusService
 @inject ISnackbar Snackbar
 
 <MudText Typo="Typo.h6" Class="mb-4">Databas</MudText>
@@ -82,7 +83,7 @@ else
                         {
                             <tr>
                                 <td>@table.Key</td>
-                                <td style="text-align:right">@table.Value.ToString("N0")</td>
+                                <td style="text-align:right">@(table.Value?.ToString("N0") ?? "–")</td>
                             </tr>
                         }
                     </tbody>
@@ -161,7 +162,7 @@ else
     private string? _dataSource;
     private List<string> _appliedMigrations = [];
     private List<string> _pendingMigrations = [];
-    private Dictionary<string, long> _tables = [];
+    private Dictionary<string, long?> _tables = [];
     private bool _applyingMigrations;
 
     private string _sqlQuery = "";
@@ -181,51 +182,17 @@ else
         _loading = true;
         try
         {
-            await using var context = await DbContextFactory.CreateDbContextAsync();
+            var status = await DatabaseStatusService.GetStatusAsync();
 
-            _canConnect = await context.Database.CanConnectAsync();
+            _canConnect = status.CanConnect;
             if (!_canConnect) return;
 
-            var connection = context.Database.GetDbConnection();
-            _database = connection.Database;
-            _dataSource = connection.DataSource;
-
-            _appliedMigrations = (await context.Database.GetAppliedMigrationsAsync()).ToList();
-            _pendingMigrations = (await context.Database.GetPendingMigrationsAsync()).ToList();
-
-            // Table row counts using actual COUNT(*) — pg_stat estimates
-            // (n_live_tup) are stale after migrations or bulk imports
-            _tables = [];
-            await connection.OpenAsync();
-            try
-            {
-                _serverVersion = connection.ServerVersion;
-
-                // Get table names from system catalog
-                var tableNames = new List<(string Schema, string Name)>();
-                using (var cmd = connection.CreateCommand())
-                {
-                    cmd.CommandText = "SELECT schemaname, relname FROM pg_stat_user_tables";
-                    using var reader = await cmd.ExecuteReaderAsync();
-                    while (await reader.ReadAsync())
-                    {
-                        tableNames.Add((reader.GetString(0), reader.GetString(1)));
-                    }
-                }
-
-                // Count each table
-                foreach (var (schema, name) in tableNames)
-                {
-                    using var cmd = connection.CreateCommand();
-                    cmd.CommandText = $"SELECT COUNT(*) FROM \"{schema}\".\"{name}\"";
-                    var count = (long)(await cmd.ExecuteScalarAsync())!;
-                    _tables[$"{schema}.{name}"] = count;
-                }
-            }
-            finally
-            {
-                await connection.CloseAsync();
-            }
+            _database = status.Database;
+            _dataSource = status.DataSource;
+            _serverVersion = status.ServerVersion;
+            _appliedMigrations = status.AppliedMigrations.ToList();
+            _pendingMigrations = status.PendingMigrations.ToList();
+            _tables = status.TableRowCounts.ToDictionary();
         }
         catch (Exception ex)
         {

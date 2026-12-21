@@ -91,7 +91,7 @@ builder.Services.AddRazorComponents()
         options.DisconnectedCircuitRetentionPeriod = TimeSpan.FromMinutes(5);
 
         // Show detailed errors in development for easier debugging.
-        options.DetailedErrors = true; // TODO: set to: builder.Environment.IsDevelopment();
+        options.DetailedErrors = builder.Environment.IsDevelopment();
     });
 
 // Add API controllers
@@ -193,6 +193,7 @@ builder.Services.AddScoped<IBadgeTemplateRepository, BadgeTemplateRepository>();
 
 // Register services
 builder.Services.AddScoped<DataMigrationService>();
+builder.Services.AddScoped<DatabaseStatusService>();
 builder.Services.AddScoped<IAdminService, AdminService>();
 builder.Services.AddScoped<IApiKeyService, ApiKeyService>();
 builder.Services.AddScoped<IBadgeService, BadgeService>();
