@@ -1,5 +1,8 @@
 # Changelog
 
+## [2.5.25] - 2026-12-23
+* Ny logo, vänliga pricken: [vänliga pricken](/img/logo.png)
+
 ## [2.5.24] - 2026-12-23
 * Updaterat LOK-bidrag för alla kommuner med LokBidragCrawler. Se [Kontrollera närvarokort](/dak-analys).
 * Updaterat LokBidragCrawler för att ge bättre resultat.
