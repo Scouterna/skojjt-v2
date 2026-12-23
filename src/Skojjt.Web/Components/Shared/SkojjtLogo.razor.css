@@ -1,0 +1,32 @@
+/* Ljust läge: Scoutblå bokstäver (temats textfärg) och Scoutblå prick med gul bock. */
+.skojjt-logo {
+    display: block;
+    height: auto;
+}
+.skojjt-logo-letters {
+    fill: var(--mud-palette-text-primary, #003946);
+}
+.skojjt-logo-dot-light circle {
+    fill: #003946;
+}
+.skojjt-logo-dot-light path {
+    stroke: #F9C04E;
+}
+.skojjt-logo-dot-dark {
+    display: none;
+    fill: #F9C04E;
+}
+
+/* Mörkt läge: Dis bokstäver (temats textfärg) och gul prick med urstansad bock. dark-preload gäller
+   innan kretsen har läst temat från localStorage (App.razor), så att logotypen inte blinkar. */
+.skojjt-logo--dark .skojjt-logo-dot-light,
+.dark-preload .skojjt-logo-dot-light {
+    display: none;
+}
+.skojjt-logo--dark .skojjt-logo-dot-dark,
+.dark-preload .skojjt-logo-dot-dark {
+    display: inline;
+}
+.dark-preload .skojjt-logo-letters {
+    fill: #F2EEE6;
+}
