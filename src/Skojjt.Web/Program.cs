@@ -1,7 +1,9 @@
 using System.Globalization;
+using System.Reflection;
 using Microsoft.AspNetCore.Authentication;
 using Microsoft.AspNetCore.Authentication.Cookies;
 using Microsoft.AspNetCore.Authentication.OpenIdConnect;
+using Microsoft.AspNetCore.Diagnostics.HealthChecks;
 using Microsoft.AspNetCore.Localization;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Protocols.OpenIdConnect;
@@ -417,28 +419,17 @@ builder.Services.Configure<ForwardedHeadersOptions>(options =>
     options.KnownProxies.Clear();
 });
 
+// Apply pending EF Core migrations in the background so Kestrel starts listening immediately.
+// /healthz stays Unhealthy until they complete (see DatabaseMigrationService).
+builder.Services.AddSingleton<DatabaseMigrationService>();
+builder.Services.AddHostedService(sp => sp.GetRequiredService<DatabaseMigrationService>());
+
 // Add health checks for Azure monitoring
 builder.Services.AddHealthChecks()
-    .AddDbContextCheck<SkojjtDbContext>("database");
+    .AddDbContextCheck<SkojjtDbContext>("database")
+    .AddCheck<DatabaseMigrationHealthCheck>("migrations");
 
 var app = builder.Build();
-
-// Apply pending EF Core migrations on startup
-using (var scope = app.Services.CreateScope())
-{
-    var db = scope.ServiceProvider.GetRequiredService<SkojjtDbContext>();
-    var logger = scope.ServiceProvider.GetRequiredService<ILogger<Program>>();
-    try
-    {
-        logger.LogInformation("Applying pending database migrations...");
-        await db.Database.MigrateAsync();
-        logger.LogInformation("Database migrations applied successfully.");
-    }
-    catch (Exception ex)
-    {
-        logger.LogError(ex, "Failed to apply database migrations. The application will start without migrations.");
-    }
-}
 
 // Log that configuration and DI completed successfully
 app.Logger.LogInformation("Application built successfully. Configuring middleware pipeline...");
@@ -560,8 +551,20 @@ if (app.Environment.IsDevelopment())
     });
 }
 
-// Map health check endpoint (unauthenticated, for Azure monitoring)
-app.MapHealthChecks("/healthz");
+// Map health check endpoint (unauthenticated, for Azure monitoring).
+// The response includes the build version so the deploy workflow can verify that the
+// staging slot runs the new release before swapping it into production.
+var appVersion = typeof(Program).Assembly
+    .GetCustomAttribute<AssemblyInformationalVersionAttribute>()?.InformationalVersion ?? "unknown";
+app.MapHealthChecks("/healthz", new HealthCheckOptions
+{
+    ResponseWriter = (context, report) => context.Response.WriteAsJsonAsync(new
+    {
+        status = report.Status.ToString(),
+        version = appVersion,
+        checks = report.Entries.ToDictionary(e => e.Key, e => e.Value.Status.ToString()),
+    })
+});
 
 // Dynamic sitemap.xml listing only publicly accessible pages (no login required).
 // Helps search engines index the public landing/about/help pages and reduces 404s.
