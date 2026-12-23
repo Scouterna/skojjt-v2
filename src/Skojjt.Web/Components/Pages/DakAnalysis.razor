@@ -8,10 +8,11 @@
 @inject IAktivitetsbidragCatalog AktivitetsbidragCatalog
 @inject ISnackbar Snackbar
 
-<PageTitle>Kontrollera närvarokort - Skojjt</PageTitle>
+<SeoHead Title="Kontrollera närvarokort (DAK-fil) och beräkna aktivitetsbidrag – Skojjt" Path="/dak-analys"
+         Description="Kontrollera en närvarofil (DAK-fil) innan du skickar in den till kommunen och se ungefär hur mycket aktivitetsbidrag den ger. Gratis och utan inloggning – filen sparas inte." />
 
 <MudContainer MaxWidth="MaxWidth.Large" Class="mt-4 mb-8">
-    <MudText Typo="Typo.h4" Class="mb-2">Kontrollera närvarokort</MudText>
+    <MudText Typo="Typo.h4" HtmlTag="h1" Class="mb-2">Kontrollera närvarokort</MudText>
     <MudText Typo="Typo.body1" Class="mb-2">
         Här kan du kontrollera en närvarofil (DAK-fil) innan du skickar in den till kommunen,
         och se ungefär hur mycket aktivitetsbidrag den ger.
@@ -19,7 +20,7 @@
     <MudAlert Severity="Severity.Info" Dense="true" Class="mb-4">
         <MudText Typo="Typo.body2"><b>Så här gör du:</b></MudText>
         <ol class="ml-4">
-            <li>Exportera närvarokortet som DAK-fil (XML) från avdelningens närvarosida i Skojjt.</li>
+            <li>Exportera närvarokortet som DAK-fil (XML) från avdelningens närvarosida i Skojjt, eller en DAK fil från annan källa.</li>
             <li>Välj filen under <b>Fil 1</b>. Filen kontrolleras direkt och eventuella fel visas.</li>
             <li>Kontrollera att rätt kommun är vald under <b>Bidragsinställningar</b> (väljs automatiskt utifrån filen) och tryck på <b>Beräkna bidrag</b>.</li>
             <li>Valfritt: välj en annan fil under <b>Fil 2</b>, till exempel en tidigare inskickad fil, för att se skillnaderna.</li>
@@ -27,6 +28,7 @@
         <MudText Typo="Typo.caption">
             Beloppet är en uppskattning baserad på kommunens regler. Det faktiska bidraget bestäms av kommunen.
             Filen sparas inte i Skojjt.
+            Alla kommuners regler och belopp finns under <MudLink Href="/kommunbidrag" Typo="Typo.caption">Kommunbidrag</MudLink>.
         </MudText>
     </MudAlert>
 
@@ -242,13 +244,20 @@
                     Kommunen saknar kända fasta belopp (@_bidragResult.Summering.Settings.Berakningstyp). Endast reglerna valideras — beloppen nedan är inte det faktiska bidraget.
                 </MudAlert>
             }
-            @if (!string.IsNullOrEmpty(_bidragResult.Summering.Settings.Anmarkning))
+            @if (!string.IsNullOrEmpty(_bidragResult.Summering.Settings.Anmarkning) || _bidragResult.Summering.Settings.KallaUrl is not null)
             {
                 <MudAlert Severity="Severity.Info" Dense="true" Class="mb-2">
                     @_bidragResult.Summering.Settings.Anmarkning
                     @if (!string.IsNullOrEmpty(_bidragResult.Summering.Settings.SystemMottagare))
                     {
                         <text> Mottagande system: @_bidragResult.Summering.Settings.SystemMottagare.</text>
+                    }
+                    @if (_bidragResult.Summering.Settings.KallaUrl is { } kalla)
+                    {
+                        <MudLink Href="@kalla" Target="_blank" rel="noopener noreferrer" Typo="Typo.body2" Class="ml-1">
+                            Läs kommunens regler
+                            <MudIcon Icon="@Icons.Material.Filled.OpenInNew" Size="Size.Small" Style="vertical-align: middle" />
+                        </MudLink>
                     }
                 </MudAlert>
             }
@@ -285,7 +294,7 @@
                         <MudText Typo="Typo.caption">
                             Ledarbidrag = @_bidragResult.Summering.TotaltBeloppLedare.ToString("N2") kr,
                             sammankomstbidrag = @_bidragResult.Summering.TotaltBeloppSammankomster.ToString("N2") kr
-                            (@_bidragResult.Summering.Settings.BeloppPerSammankomst.ToString("N2") kr per godkänd sammankomst)
+                            (@AktivitetsbidragText.SammankomstLang(_bidragResult.Summering.Settings))
                         </MudText>
                     </MudItem>
                 }

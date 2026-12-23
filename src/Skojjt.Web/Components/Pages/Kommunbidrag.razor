@@ -1,0 +1,220 @@
+@page "/kommunbidrag"
+@using Skojjt.Core.Data
+@using Skojjt.Core.Exports.Validation
+@using Skojjt.Core.Interfaces
+@rendermode InteractiveServer
+@inject IAktivitetsbidragCatalog AktivitetsbidragCatalog
+
+<SeoHead Title="Kommunbidrag – aktivitetsbidrag och LOK-stöd i Sveriges kommuner – Skojjt" Path="/kommunbidrag"
+         Description="Översikt över kommunalt aktivitetsbidrag (LOK-stöd) i Sveriges 290 kommuner: belopp per deltagare, ledare och sammankomst, åldersgränser och krav för en godkänd sammankomst." />
+
+<MudContainer MaxWidth="MaxWidth.Large" Class="mt-4 mb-8">
+    <MudText Typo="Typo.h4" HtmlTag="h1" Class="mb-2">Kommunbidrag</MudText>
+    <MudText Typo="Typo.body1" Class="mb-2">
+        Kommunernas regler och belopp för aktivitetsbidrag (LOK-stöd), som Skojjt använder när du
+        <MudLink Href="/dak-analys">kontrollerar ett närvarokort</MudLink>. Klicka på en kommun för att se alla regler.
+    </MudText>
+    <MudAlert Severity="Severity.Info" Dense="true" Class="mb-4">
+        Uppgifterna är till stor del insamlade automatiskt från kommunernas webbplatser och kan vara inaktuella eller feltolkade.
+        Kontrollera alltid mot kommunens egna regler. Kommuner som saknar fasta belopp eller fördelar en pott visas här,
+        men kan inte väljas när du kontrollerar ett närvarokort. "Ej insamlat" betyder att Skojjt inte har några uppgifter om kommunen,
+        inte att kommunen saknar bidrag.
+    </MudAlert>
+
+    @if (_loadError is not null)
+    {
+        <MudAlert Severity="Severity.Error" Class="mb-4">Kunde inte läsa bidragsinställningar: @_loadError</MudAlert>
+    }
+
+    <MudTable T="Rad" Items="@_rader" Filter="Matches" Dense="true" Hover="true" Loading="@_loading"
+              OnRowClick="@(args => Toggle(args.Item))" RowStyleFunc="@((r, _) => r.Settings is null ? string.Empty : "cursor: pointer;")">
+        <ToolBarContent>
+            <MudText Typo="Typo.body2">
+                @_antalKommuner kommuner: @_antalMedBelopp med fasta belopp som kan beräknas, @_antalUtanBelopp utan fasta belopp
+                och @_antalEjInsamlade ej insamlade.
+            </MudText>
+            <MudSpacer />
+            <MudTextField T="string" @bind-Value="_search" Immediate="true" Placeholder="Sök kommun eller kod"
+                          Adornment="Adornment.Start" AdornmentIcon="@Icons.Material.Filled.Search"
+                          Clearable="true" Class="mt-0" Style="max-width: 320px;" />
+        </ToolBarContent>
+        <HeaderContent>
+            <MudTh Style="width: 40px;"></MudTh>
+            <MudTh><MudTableSortLabel T="Rad" InitialDirection="SortDirection.Ascending" SortBy="@(r => r.Kommun)">Kommun</MudTableSortLabel></MudTh>
+            <MudTh><MudTableSortLabel T="Rad" SortBy="@(r => r.Settings?.Ar ?? 0)">År</MudTableSortLabel></MudTh>
+            <MudTh Style="text-align: right;"><MudTableSortLabel T="Rad" SortBy="@(r => r.Settings is { } s ? AktivitetsbidragText.MaxPerDeltagare(s) : -1)">Per deltagare</MudTableSortLabel></MudTh>
+            <MudTh Style="text-align: right;"><MudTableSortLabel T="Rad" SortBy="@(r => r.Settings?.BeloppPerLedare ?? -1)">Per ledare</MudTableSortLabel></MudTh>
+            <MudTh Style="text-align: right;"><MudTableSortLabel T="Rad" SortBy="@(r => r.Settings is { } s ? AktivitetsbidragText.MaxPerSammankomst(s) : -1)">Per sammankomst</MudTableSortLabel></MudTh>
+            <MudTh>Ålder</MudTh>
+        </HeaderContent>
+        <RowTemplate>
+            @if (context.Settings is { } s)
+            {
+                <MudTd>
+                    <MudIcon Icon="@(_expanded.Contains(s.Namn) ? Icons.Material.Filled.ExpandLess : Icons.Material.Filled.ExpandMore)" Size="Size.Small" />
+                </MudTd>
+                <MudTd DataLabel="Kommun">
+                    @context.Kommun
+                    @if (s.Berakningstyp != BidragsBerakningstyp.Fast)
+                    {
+                        <MudTooltip Text="Beloppen är inte fasta, så kommunen kan inte väljas när du kontrollerar ett närvarokort.">
+                            <MudChip T="string" Size="Size.Small" Variant="Variant.Outlined" Class="ml-2">@AktivitetsbidragText.Berakningstyp(s.Berakningstyp)</MudChip>
+                        </MudTooltip>
+                    }
+                </MudTd>
+                <MudTd DataLabel="År">@s.Ar</MudTd>
+                @if (AktivitetsbidragText.HarNagotBelopp(s))
+                {
+                    <MudTd DataLabel="Per deltagare" Style="text-align: right; white-space: nowrap;">@AktivitetsbidragText.DeltagareKort(s)</MudTd>
+                    <MudTd DataLabel="Per ledare" Style="text-align: right; white-space: nowrap;">@AktivitetsbidragText.LedareKort(s)</MudTd>
+                    <MudTd DataLabel="Per sammankomst" Style="text-align: right; white-space: nowrap;">@AktivitetsbidragText.SammankomstKort(s)</MudTd>
+                }
+                else
+                {
+                    <MudTd DataLabel="Belopp" colspan="3" Style="text-align: right;">
+                        <MudChip T="string" Size="Size.Small" Variant="Variant.Outlined" Color="Color.Warning">Belopp saknas</MudChip>
+                    </MudTd>
+                }
+                <MudTd DataLabel="Ålder" Style="white-space: nowrap;">@s.MinAlderDeltagare–@s.MaxAlderDeltagare år</MudTd>
+            }
+            else
+            {
+                <MudTd></MudTd>
+                <MudTd DataLabel="Kommun"><MudText Typo="Typo.body2" Style="color: var(--mud-palette-text-secondary);">@context.Kommun</MudText></MudTd>
+                <MudTd DataLabel="År">–</MudTd>
+                <MudTd DataLabel="Belopp" colspan="3" Style="text-align: right;">
+                    <MudChip T="string" Size="Size.Small" Variant="Variant.Outlined">Ej insamlat</MudChip>
+                </MudTd>
+                <MudTd DataLabel="Ålder">–</MudTd>
+            }
+        </RowTemplate>
+        <ChildRowContent>
+            @if (context.Settings is { } s && _expanded.Contains(s.Namn))
+            {
+                <MudTr>
+                    <td colspan="7" class="pa-4" style="background-color: var(--mud-palette-background-gray);">
+                        <MudGrid Spacing="2">
+                            <MudItem xs="12" md="6">
+                                <MudText Typo="Typo.subtitle2">Belopp</MudText>
+                                @if (AktivitetsbidragText.HarNagotBelopp(s))
+                                {
+                                    <ul class="ml-4">
+                                        @if (AktivitetsbidragText.DeltagareLang(s) is { } deltagare)
+                                        {
+                                            <li><MudText Typo="Typo.body2">@deltagare</MudText></li>
+                                        }
+                                        @if (AktivitetsbidragText.LedareLang(s) is { } ledare)
+                                        {
+                                            <li><MudText Typo="Typo.body2">@ledare</MudText></li>
+                                        }
+                                        @if (s.BeloppPerSammankomst > 0 || s.AldersBeloppPerSammankomst.Count > 0)
+                                        {
+                                            <li><MudText Typo="Typo.body2">@AktivitetsbidragText.SammankomstLang(s)</MudText></li>
+                                        }
+                                    </ul>
+                                }
+                                else
+                                {
+                                    <MudText Typo="Typo.body2">Inga kända fasta belopp. Bidraget kan inte beräknas, och kommunen kan inte väljas när du kontrollerar ett närvarokort.</MudText>
+                                }
+                                <MudText Typo="Typo.body2" Class="mt-1">Beräkning: @AktivitetsbidragText.Berakningstyp(s.Berakningstyp)</MudText>
+                            </MudItem>
+                            <MudItem xs="12" md="6">
+                                <MudText Typo="Typo.subtitle2">Krav för en godkänd sammankomst</MudText>
+                                <ul class="ml-4">
+                                    @foreach (var krav in AktivitetsbidragText.Krav(s))
+                                    {
+                                        <li><MudText Typo="Typo.body2">@krav</MudText></li>
+                                    }
+                                </ul>
+                            </MudItem>
+                            @if (!string.IsNullOrWhiteSpace(s.Anmarkning))
+                            {
+                                <MudItem xs="12">
+                                    <MudText Typo="Typo.subtitle2">Anmärkning</MudText>
+                                    <MudText Typo="Typo.body2">@s.Anmarkning</MudText>
+                                </MudItem>
+                            }
+                            <MudItem xs="12">
+                                <MudText Typo="Typo.body2">
+                                    Kommunkod: @s.KommunId
+                                    @if (!string.IsNullOrWhiteSpace(s.SystemMottagare))
+                                    {
+                                        <text> · Mottagande system: @s.SystemMottagare</text>
+                                    }
+                                    @if (s.KallaUrl is { } kalla)
+                                    {
+                                        <text> · </text>
+                                        <MudLink Href="@kalla" Target="_blank" rel="noopener noreferrer" Typo="Typo.body2">
+                                            Läs kommunens regler
+                                            <MudIcon Icon="@Icons.Material.Filled.OpenInNew" Size="Size.Small" Style="vertical-align: middle" />
+                                        </MudLink>
+                                    }
+                                </MudText>
+                            </MudItem>
+                        </MudGrid>
+                    </td>
+                </MudTr>
+            }
+        </ChildRowContent>
+        <NoRecordsContent>
+            <MudText Typo="Typo.body2">Ingen kommun matchar sökningen.</MudText>
+        </NoRecordsContent>
+    </MudTable>
+</MudContainer>
+
+@code {
+    /// <summary>One row: a catalog entry, or a municipality without one (<see cref="Settings"/> null).</summary>
+    private sealed record Rad(string Kommun, string KommunId, AktivitetsbidragSettings? Settings);
+
+    private IReadOnlyList<Rad> _rader = [];
+    private readonly HashSet<string> _expanded = [];
+    private string? _search;
+    private bool _loading = true;
+    private string? _loadError;
+    private int _antalKommuner;
+    private int _antalMedBelopp;
+    private int _antalUtanBelopp;
+    private int _antalEjInsamlade;
+
+    protected override async Task OnInitializedAsync()
+    {
+        IReadOnlyList<AktivitetsbidragSettings> settings;
+        try
+        {
+            settings = await AktivitetsbidragCatalog.GetAllAsync();
+        }
+        catch (Exception ex)
+        {
+            // Don't let a broken catalog kill the circuit.
+            settings = [];
+            _loadError = ex.Message;
+        }
+
+        var medPost = settings.Select(s => s.KommunId).OfType<string>().ToHashSet();
+        var ejInsamlade = MunicipalityCodes.All.Where(m => !medPost.Contains(m.Code)).ToList();
+        _rader = settings
+            .Select(s => new Rad(AktivitetsbidragText.KommunNamn(s), s.KommunId ?? string.Empty, s))
+            .Concat(ejInsamlade.Select(m => new Rad(m.Name, m.Code, null)))
+            .ToList();
+
+        // Counted per municipality: a municipality can have entries for several years.
+        var medBelopp = settings.Where(s => s.HarKandaBelopp).Select(s => s.KommunId).OfType<string>().ToHashSet();
+        _antalKommuner = MunicipalityCodes.All.Count;
+        _antalMedBelopp = medBelopp.Count;
+        _antalUtanBelopp = medPost.Count(k => !medBelopp.Contains(k));
+        _antalEjInsamlade = ejInsamlade.Count;
+        _loading = false;
+    }
+
+    private bool Matches(Rad r) =>
+        string.IsNullOrWhiteSpace(_search)
+        || r.Kommun.Contains(_search.Trim(), StringComparison.CurrentCultureIgnoreCase)
+        || r.KommunId.StartsWith(_search.Trim(), StringComparison.Ordinal);
+
+    private void Toggle(Rad? r)
+    {
+        if (r?.Settings is { } s && !_expanded.Remove(s.Namn))
+            _expanded.Add(s.Namn);
+    }
+}

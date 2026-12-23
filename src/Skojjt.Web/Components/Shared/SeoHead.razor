@@ -1,0 +1,42 @@
+@* Title, description, canonical URL and social-media tags for a public page.
+   The canonical URL always uses PublicBaseUrl (https://skojjt.scouterna.net), never the request host, so the staging slot
+   and azurewebsites.net hostnames don't compete with the real site in search results. *@
+@inject IConfiguration Configuration
+
+<PageTitle>@Title</PageTitle>
+
+<HeadContent>
+    @if (NoIndex)
+    {
+        <meta name="robots" content="noindex" />
+    }
+    else
+    {
+        <link rel="canonical" href="@CanonicalUrl" />
+        <meta property="og:title" content="@Title" />
+        <meta property="og:url" content="@CanonicalUrl" />
+        <meta name="twitter:title" content="@Title" />
+        @if (!string.IsNullOrWhiteSpace(Description))
+        {
+            <meta name="description" content="@Description" />
+            <meta property="og:description" content="@Description" />
+            <meta name="twitter:description" content="@Description" />
+        }
+    }
+</HeadContent>
+
+@code {
+    /// <summary>Full page title, e.g. "Kommunbidrag – aktivitetsbidrag i Sveriges kommuner | Skojjt".</summary>
+    [Parameter, EditorRequired] public string Title { get; set; } = string.Empty;
+
+    /// <summary>Meta description shown in search results; about 120–160 characters.</summary>
+    [Parameter] public string Description { get; set; } = string.Empty;
+
+    /// <summary>Path of the canonical URL, e.g. "/kommunbidrag".</summary>
+    [Parameter] public string Path { get; set; } = "/";
+
+    /// <summary>Keep the page out of search results (e.g. the login page).</summary>
+    [Parameter] public bool NoIndex { get; set; }
+
+    private string CanonicalUrl => PublicSite.BaseUrl(Configuration) + Path;
+}

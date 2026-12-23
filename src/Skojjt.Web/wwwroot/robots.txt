@@ -1,4 +1,9 @@
 User-agent: *
 Allow: /
+Disallow: /api/
+Disallow: /auth/
+Disallow: /hubs/
+Disallow: /signin-oidc
+Disallow: /signout-callback-oidc
 
 Sitemap: https://skojjt.scouterna.net/sitemap.xml

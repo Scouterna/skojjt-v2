@@ -1,5 +1,10 @@
 # Changelog
 
+## [2.5.24] - 2026-12-23
+* Updaterat LOK-bidrag för alla kommuner med LokBidragCrawler. Se [Kontrollera närvarokort](/dak-analys).
+* Updaterat LokBidragCrawler för att ge bättre resultat.
+* [Ny sida](/kommunbidrag) med lista över alla kommuners LOK-bidrag, insamlat av LokBidragCrawler (Lokal AI: gemma4).
+
 ## [2.5.22] - 2026-12-21
 * Efter inloggning kommer man direkt rätt. Är du ledare för en avdelning hamnar du på avdelningens närvarosida, och har du behörighet till en scoutkår hamnar du på kårens avdelningar för aktuell termin. Har du behörighet till flera kårer visas startsidan som tidigare. Loggar du in från en specifik sida kommer du tillbaka till den sidan.
 

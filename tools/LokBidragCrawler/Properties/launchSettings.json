@@ -1,0 +1,15 @@
+{
+  "profiles": {
+    "LokBidragCrawler": {
+      "commandName": "Project",
+      "commandLineArgs": "--force",
+      "workingDirectory": "C:\\src\\skojjt-v2",
+      "environmentVariables": {
+        "OLLAMA_MODEL": "gemma4",
+        "OLLAMA_HOST": "http://localhost:11434",
+        "OLLAMA_NUM_PARALLEL": "4"
+      },
+      "remoteDebugEnabled": true
+    }
+  }
+}

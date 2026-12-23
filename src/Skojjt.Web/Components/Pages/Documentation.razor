@@ -5,22 +5,11 @@
 @inject DocumentationService DocService
 @inject NavigationManager NavigationManager
 
-<PageTitle>@(_currentTitle ?? "Hjälp") - Skojjt</PageTitle>
-
-<HeadContent>
-    <meta name="robots" content="index,follow" />
-    @if (_metaDescription is not null)
-    {
-        <meta name="description" content="@_metaDescription" />
-    }
-    @if (_canonicalUrl is not null)
-    {
-        <link rel="canonical" href="@_canonicalUrl" />
-    }
-</HeadContent>
+<SeoHead Title="@($"{_currentTitle ?? "Hjälp"} – Skojjt")" Path="@_canonicalPath" Description="@(_metaDescription ?? string.Empty)" />
 
 <MudContainer MaxWidth="MaxWidth.ExtraLarge" Class="mt-4 mb-8">
-    <MudText Typo="Typo.h4" Class="mb-4">
+    @* On a help page the markdown supplies the page's h1; on the index this heading is the h1. *@
+    <MudText Typo="Typo.h4" HtmlTag="@(Slug is null ? "h1" : "div")" Class="mb-4">
         <MudIcon Icon="@Icons.Material.Filled.HelpOutline" Class="mr-2" />
         Hjälp & dokumentation
     </MudText>
@@ -95,7 +84,7 @@
     private string? _htmlContent;
     private string? _currentTitle;
     private string? _metaDescription;
-    private string? _canonicalUrl;
+    private string _canonicalPath = "/hjalp";
 
     protected override void OnInitialized()
     {
@@ -110,14 +99,14 @@
             _currentTitle = _pages.FirstOrDefault(p =>
                 string.Equals(p.Slug, Slug, StringComparison.OrdinalIgnoreCase))?.Title ?? "Hjälp";
             _metaDescription = DocService.GetPageDescription(Slug);
-            _canonicalUrl = NavigationManager.ToAbsoluteUri($"/hjalp/{Slug}").AbsoluteUri;
+            _canonicalPath = $"/hjalp/{Uri.EscapeDataString(Slug)}";
         }
         else
         {
             _htmlContent = null;
             _currentTitle = "Hjälp";
             _metaDescription = "Hjälp och dokumentation för Skojjt – närvarosystemet för scoutkårer. Här hittar du guider om närvarohantering, medlemshantering, DAK-export och mer.";
-            _canonicalUrl = NavigationManager.ToAbsoluteUri("/hjalp").AbsoluteUri;
+            _canonicalPath = "/hjalp";
         }
     }
 }

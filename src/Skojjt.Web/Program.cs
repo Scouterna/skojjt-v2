@@ -474,6 +474,16 @@ if (!string.IsNullOrEmpty(canonicalHostname))
     });
 }
 
+// Keep every host except the public site out of search engines: the staging slot (skojjt-staging.azurewebsites.net,
+// which has its own slot-sticky CanonicalHostname and so is not redirected above) and localhost serve the same pages
+// and would otherwise compete with skojjt.scouterna.net as duplicate content.
+app.Use(async (context, next) =>
+{
+    if (!Skojjt.Web.Components.Shared.PublicSite.IsPublicHost(app.Configuration, context.Request.Host.Host))
+        context.Response.Headers["X-Robots-Tag"] = "noindex, nofollow";
+    await next();
+});
+
 if (!app.Environment.IsDevelopment())
 {
     // Serve a static HTML error page instead of re-executing through the Blazor pipeline.
@@ -568,16 +578,20 @@ app.MapHealthChecks("/healthz", new HealthCheckOptions
 
 // Dynamic sitemap.xml listing only publicly accessible pages (no login required).
 // Helps search engines index the public landing/about/help pages and reduces 404s.
-app.MapGet("/sitemap.xml", (HttpContext ctx, DocumentationService docs) =>
+// URLs always use the public address (as the pages' canonical links do), whichever host serves the sitemap.
+// No <lastmod>: search engines ignore it when it is always today's date.
+app.MapGet("/sitemap.xml", (DocumentationService docs) =>
 {
-    var baseUrl = $"{ctx.Request.Scheme}://{ctx.Request.Host}";
-    var today = DateTime.UtcNow.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
+    var baseUrl = Skojjt.Web.Components.Shared.PublicSite.BaseUrl(app.Configuration);
 
     var urls = new List<string>
     {
         $"{baseUrl}/",
         $"{baseUrl}/about",
         $"{baseUrl}/hjalp",
+        $"{baseUrl}/dak-analys",
+        $"{baseUrl}/kommunbidrag",
+        $"{baseUrl}/marken/karta",
     };
     urls.AddRange(docs.GetPages().Select(p => $"{baseUrl}/hjalp/{Uri.EscapeDataString(p.Slug)}"));
 
@@ -588,7 +602,6 @@ app.MapGet("/sitemap.xml", (HttpContext ctx, DocumentationService docs) =>
     {
         sb.AppendLine("  <url>");
         sb.AppendLine($"    <loc>{System.Net.WebUtility.HtmlEncode(url)}</loc>");
-        sb.AppendLine($"    <lastmod>{today}</lastmod>");
         sb.AppendLine("  </url>");
     }
     sb.AppendLine("</urlset>");

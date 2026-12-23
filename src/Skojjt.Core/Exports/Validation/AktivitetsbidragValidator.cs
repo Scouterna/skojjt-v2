@@ -97,6 +97,7 @@ public static class AktivitetsbidragValidator
         // Count eligible participants
         int flickor = 0, pojkar = 0;
         decimal beloppFlickor = 0m, beloppPojkar = 0m;
+        var aldrar = new List<int>();
         int? maxDeltagare = settings.MaxAntalDeltagare;
         if (settings.MaxDeltagarePerLedare is int perLedare)
         {
@@ -121,7 +122,9 @@ public static class AktivitetsbidragValidator
                 continue;
             }
 
-            var belopp = settings.BeloppFor(person.IsFemale(), person.AgeThisSemester(terminsAr));
+            var alder = person.AgeThisSemester(terminsAr);
+            aldrar.Add(alder);
+            var belopp = settings.BeloppFor(person.IsFemale(), alder);
             if (person.IsFemale())
             {
                 flickor++;
@@ -162,7 +165,7 @@ public static class AktivitetsbidragValidator
             BeloppPojkar = beloppPojkar,
             BeloppLedare = settings.BeloppPerLedare *
                 (settings.MaxAntalLedareMedBidrag is int maxLedare ? Math.Min(maxLedare, qualifiedLeaders) : qualifiedLeaders),
-                            BeloppSammankomst = settings.BeloppPerSammankomst,
+                            BeloppSammankomst = settings.BeloppForSammankomst(aldrar),
         };
     }
 

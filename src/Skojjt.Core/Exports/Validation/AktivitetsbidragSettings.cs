@@ -24,7 +24,7 @@ public record AktivitetsbidragSettings
     }
 
     /// <summary>
-    /// Display name, e.g. "Göteborgs kommun 2026".
+    /// Display name: the municipality's name and the year, e.g. "Göteborg 2026".
     /// </summary>
     public required string Namn { get; init; }
 
@@ -75,6 +75,13 @@ public record AktivitetsbidragSettings
     public decimal BeloppPerSammankomst { get; init; }
 
     /// <summary>
+    /// Optional amounts per qualifying meeting that depend on the age category of the group, e.g. Upplands Väsby
+    /// "68 kr/sammankomst för 7-13 år och 85 kr/sammankomst för 14-20 år". The category that most eligible participants
+    /// belong to decides the amount. Added to <see cref="BeloppPerSammankomst"/>.
+    /// </summary>
+    public IReadOnlyList<AldersBelopp> AldersBeloppPerSammankomst { get; init; } = [];
+
+    /// <summary>
     /// Maximum number of leaders per meeting that generate
     /// </summary>
     public int? MaxAntalLedareMedBidrag { get; init; }
@@ -95,11 +102,25 @@ public record AktivitetsbidragSettings
     public string? Anmarkning { get; init; }
 
     /// <summary>
+    /// Link to the municipality's own description of the grant rules (web page or PDF), so users can verify the values.
+    /// </summary>
+    public string? Kalla { get; init; }
+
+    /// <summary>
+    /// <see cref="Kalla"/> when it is an absolute http(s) URL that is safe to render as a link; otherwise null.
+    /// </summary>
+    public string? KallaUrl =>
+        Uri.TryCreate(Kalla, UriKind.Absolute, out var uri) && (uri.Scheme == Uri.UriSchemeHttps || uri.Scheme == Uri.UriSchemeHttp)
+            ? Kalla
+            : null;
+
+    /// <summary>
     /// True when the settings contain fixed amounts so a grant amount can be calculated.
     /// </summary>
     public bool HarKandaBelopp =>
         Berakningstyp == BidragsBerakningstyp.Fast &&
-        (BeloppPerFlicka > 0 || BeloppPerPojke > 0 || AldersBelopp.Count > 0 || BeloppPerLedare > 0 || BeloppPerSammankomst > 0);
+        (BeloppPerFlicka > 0 || BeloppPerPojke > 0 || AldersBelopp.Count > 0 || BeloppPerLedare > 0 || BeloppPerSammankomst > 0 ||
+         AldersBeloppPerSammankomst.Count > 0);
 
     /// <summary>
     /// Gets the amount for one eligible participant.
@@ -112,6 +133,27 @@ public record AktivitetsbidragSettings
         }
 
         return isFemale ? BeloppPerFlicka : BeloppPerPojke;
+    }
+
+    /// <summary>
+    /// Gets the amount for one qualifying meeting, given the ages of its eligible participants.
+    /// A mixed group belongs to the age category of the majority; on a tie the lower amount is used.
+    /// Participants outside every category count as a category of their own that adds nothing, so a small
+    /// minority inside a category does not decide the amount for a group that is mostly outside all of them.
+    /// </summary>
+    public decimal BeloppForSammankomst(IEnumerable<int> deltagarAldrar)
+    {
+        if (AldersBeloppPerSammankomst.Count == 0)
+            return BeloppPerSammankomst;
+
+        var majoritet = deltagarAldrar
+            .Select(age => AldersBeloppPerSammankomst.FirstOrDefault(b => age >= b.MinAlder && age <= b.MaxAlder))
+            .GroupBy(b => b)
+            .OrderByDescending(g => g.Count())
+            .ThenBy(g => g.Key?.Belopp ?? 0m)
+            .FirstOrDefault()?.Key;
+
+        return BeloppPerSammankomst + (majoritet?.Belopp ?? 0m);
     }
 
     // --- Deltagarkrav ---

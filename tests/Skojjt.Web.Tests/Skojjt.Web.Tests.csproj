@@ -1,4 +1,4 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
@@ -28,6 +28,10 @@
     <ProjectReference Include="..\..\src\Skojjt.Core\Skojjt.Core.csproj" />
     <ProjectReference Include="..\..\src\Skojjt.Infrastructure\Skojjt.Infrastructure.csproj" />
     <ProjectReference Include="..\..\src\Skojjt.Web\Skojjt.Web.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\src\Skojjt.Web\wwwroot\data\aktivitetsbidrag.json" Link="TestData\data\aktivitetsbidrag.json" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 
 </Project>

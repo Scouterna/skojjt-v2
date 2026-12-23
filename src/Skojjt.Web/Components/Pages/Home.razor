@@ -3,12 +3,8 @@
 @inject IJSRuntime JSRuntime
 @inject NavigationManager NavigationManager
 
-<PageTitle>Skojjt - Hem</PageTitle>
-
-<HeadContent>
-    <meta name="description" content="Skojjt är ett närvarosystem för svenska scoutkårer. Registrera närvaro, hantera medlemmar och märken samt exportera aktivitetsbidrag (DAK). Se hjälpsidorna för att komma igång." />
-    <link rel="canonical" href="https://skojjt.scouterna.net/" />
-</HeadContent>
+<SeoHead Title="Skojjt – närvarosystem för scoutkårer" Path="/"
+         Description="Skojjt är ett närvarosystem för svenska scoutkårer. Registrera närvaro, hantera medlemmar och märken samt exportera aktivitetsbidrag (DAK). Se hjälpsidorna för att komma igång." />
 
 <MudContainer MaxWidth="MaxWidth.Medium" Class="mt-8">
     <MudPaper Elevation="3" Class="pa-8">
@@ -16,7 +12,7 @@
             <MudImage Src="@Assets["img/logo.webp"]" Alt="Skojjt Logo" Width="200" />
         </div>
 
-        <MudText Typo="Typo.h4" Align="Align.Center" Class="mb-6">
+        <MudText Typo="Typo.h4" HtmlTag="h1" Align="Align.Center" Class="mb-6">
             Välkommen till Skojjt
         </MudText>
 

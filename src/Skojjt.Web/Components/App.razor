@@ -22,13 +22,10 @@
     <meta name="apple-mobile-web-app-title" content="Skojjt" />
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
 
-    <!-- Open Graph / Facebook (site-wide defaults; pages can override via HeadContent) -->
+    <!-- Open Graph / Facebook: site-wide tags. Title, description and URL come from each public page's SeoHead. -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Skojjt" />
     <meta property="og:locale" content="sv_SE" />
-    <meta property="og:title" content="Skojjt - Närvarosystem för scouter" />
-    <meta property="og:description" content="Skojjt är ett närvarosystem för svenska scoutkårer. Hantera närvaro, medlemmar, märken och exportera aktivitetsbidrag (DAK)." />
-    <meta property="og:url" content="https://skojjt.scouterna.net/" />
     <meta property="og:image" content="https://skojjt.scouterna.net/img/icon-512x512.png" />
     <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="512" />
@@ -37,9 +34,20 @@
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Skojjt - Närvarosystem för scouter" />
-    <meta name="twitter:description" content="Skojjt är ett närvarosystem för svenska scoutkårer. Hantera närvaro, medlemmar, märken och exportera aktivitetsbidrag (DAK)." />
     <meta name="twitter:image" content="https://skojjt.scouterna.net/img/icon-512x512.png" />
+
+    <!-- Structured data: tells search engines the site's name, so a search for "Skojjt" shows it as the site name. -->
+    <script type="application/ld+json">
+        {
+            "@@context": "https://schema.org",
+            "@@type": "WebSite",
+            "name": "Skojjt",
+            "alternateName": "Skojjt – närvarosystem för scoutkårer",
+            "url": "https://skojjt.scouterna.net/",
+            "inLanguage": "sv-SE",
+            "description": "Skojjt är ett närvarosystem för svenska scoutkårer. Registrera närvaro, hantera medlemmar och märken samt exportera och kontrollera aktivitetsbidrag (DAK)."
+        }
+    </script>
 
     <HeadOutlet @rendermode="InteractiveServer" />
     <script>
