@@ -1,150 +1,99 @@
 using ClosedXML.Excel;
+using Skojjt.Core.Entities;
 using Skojjt.Core.Exports;
 
 namespace Skojjt.Infrastructure.Exports;
 
 /// <summary>
-/// Exports attendance data to Excel format (Gothenburg format).
-/// Based on the narvarokort.xlsx template format.
+/// Fyller i det klassiska närvarokortet för gruppaktiviteter (Exports/Templates/narvarokort.xlsx, från Skojjt v1).
+/// Kortet har samma uppställning som de närvarokort många kommuner använder för lokalt aktivitetsstöd:
+/// sammankomster som kolumner, deltagare och ledare som rader, och formler som summerar deltagartillfällen 7–25 år per kön.
 /// </summary>
 public class ExcelGothenburgExporter : IAttendanceExporter
 {
+    private const string Template = "narvarokort.xlsx";
+    private const int FirstPersonRow = 13;
+    private const int MaxPersons = 64;          // rad 13–76
+    private const int FirstMeetingColumn = 11;  // K
+    private const int MaxMeetings = 36;         // K–AT
+
     public string ExporterId => "excel-gbg";
-    public string DisplayName => "Excel (Göteborg)";
+    public string DisplayName => "Närvarokort (Excel)";
 
     public Task<ExportResult> ExportAsync(AttendanceReportData data, CancellationToken cancellationToken = default)
     {
-        using var workbook = new XLWorkbook();
-        var worksheet = workbook.Worksheets.Add("Närvarokort");
+        var meetings = AttendanceCardTemplate.SelectMeetings(data);
+        var persons = AttendanceCardTemplate.SelectPersons(data, meetings);
+        var pages = AttendanceCardTemplate.Paginate(meetings, persons, MaxMeetings, MaxPersons);
 
-        BuildWorksheet(worksheet, data);
-
-        using var stream = new MemoryStream();
-        workbook.SaveAs(stream);
-        var bytes = stream.ToArray();
-        var fileName = $"{data.Troop.Name}-{data.Semester.DisplayName}.xlsx";
+        using var workbook = AttendanceCardTemplate.Load(Template);
+        var sheets = AttendanceCardTemplate.CreateSheets(workbook, pages.Count);
+        for (var i = 0; i < pages.Count; i++)
+            FillSheet(sheets[i], data, pages[i], AttendanceCardTemplate.CardNumber(data, i + 1, pages.Count));
 
         return Task.FromResult(new ExportResult(
-            bytes, 
-            fileName, 
-            "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"));
+            AttendanceCardTemplate.Save(workbook),
+            AttendanceCardTemplate.FileName(data),
+            AttendanceCardTemplate.ContentType));
     }
 
-    private static void BuildWorksheet(IXLWorksheet ws, AttendanceReportData data)
+    private static void FillSheet(IXLWorksheet ws, AttendanceReportData data, CardPage page, string cardNumber)
     {
-        const int startRowPersons = 13;
-        const int firstMeetingColumn = 11;
+        ws.Cell("E1").Value = cardNumber;
+        ws.Cell("I1").Value = data.Semester.Year;   // Formlerna räknar ålder som I1 minus födelseår.
+        ws.Cell("C2").Value = data.ScoutGroup.Name;
+        ws.Cell("C3").Value = $"Scouting, {data.Troop.Name}";
+        ws.Cell("C4").Value = data.DefaultLocation;
+        ws.Cell(data.Semester.IsAutumn ? "C7" : "C6").Value = "X";
 
-        // Header information
-        ws.Cell("A1").Value = "Närvarokort Nr:";
-        ws.Cell("E1").Value = GetUniqueId(data.Troop);
-        ws.Cell("H1").Value = "År:";
-        ws.Cell("I1").Value = data.Semester.Year;
-
-        ws.Cell("A2").Value = "Grupp/Avdelning:";
-        ws.Cell("D2").Value = data.Troop.Name;
-
-        ws.Cell("A3").Value = "Huvudsaklig verksamhet:";
-        ws.Cell("D3").Value = "Scouting";
-
-        ws.Cell("A4").Value = "Lokal:";
-        ws.Cell("D4").Value = data.DefaultLocation;
-
-        // Semester selection (VT/HT)
-        ws.Cell("A6").Value = "VT";
-        ws.Cell("A7").Value = "HT";
-        if (data.Semester.IsAutumn)
-            ws.Cell("C7").Value = "X";
-        else
-            ws.Cell("C6").Value = "X";
-
-        // Column headers for persons
-        ws.Cell("B12").Value = "Namn";
-        ws.Cell("H12").Value = "K/M";
-        ws.Cell("I12").Value = "Postnr";
-        ws.Cell("J12").Value = "Föd.datum";
-
-        // Time labels
-        ws.Cell("A7").Value = "Starttid";
-        ws.Cell("A9").Value = "Sluttid";
-        ws.Cell("A10").Value = "Månad";
-        ws.Cell("A11").Value = "Dag";
-
-        // Separate participants and leaders
-        var participants = data.TroopPersons.Where(tp => !tp.IsLeader).ToList();
-        var leaders = data.TroopPersons.Where(tp => tp.IsLeader).ToList();
-        var personsDict = data.TroopPersons.ToDictionary(tp => tp.Person.Id);
-
-        // Filter meetings based on IncludeHikeMeetings setting
-        var meetings = data.Meetings
-            .Where(m => data.IncludeHikeMeetings || !m.Meeting.IsHike)
-            .ToList();
-
-        // Write meeting headers
-        for (int i = 0; i < meetings.Count; i++)
+        for (var i = 0; i < page.Meetings.Count; i++)
         {
-            var meeting = meetings[i].Meeting;
-            var col = firstMeetingColumn + i;
-
-            ws.Cell(2, col).Value = meeting.Name;
+            var meeting = page.Meetings[i].Meeting;
+            var col = FirstMeetingColumn + i;
+            ws.Cell(2, col).Value = meeting.Name;   // K2:K6 osv. är sammanslagna och skrivs lodrätt.
             ws.Cell(7, col).Value = meeting.StartTime.Hour;
-            ws.Cell(9, col).Value = meeting.StartTime.AddMinutes(meeting.DurationMinutes).Hour;
+            ws.Cell(9, col).Value = AttendanceCardTemplate.EndHour(meeting);
             ws.Cell(10, col).Value = meeting.MeetingDate.Month;
             ws.Cell(11, col).Value = meeting.MeetingDate.Day;
         }
 
-        // Write participants
-        for (int i = 0; i < participants.Count; i++)
+        for (var i = 0; i < page.Persons.Count; i++)
         {
-            var tp = participants[i];
+            var tp = page.Persons[i];
             var person = tp.Person;
+            var row = FirstPersonRow + i;
 
-			var row = startRowPersons + i;
-
-            ws.Cell(row, 2).Value = $"{person.FirstName} {person.LastName}";
-			ws.Cell(row, 8).Value = person.PersonalNumber is null ? '?' : person.PersonalNumber.IsFemale ? 'K' : 'M';
-            ws.Cell(row, 9).Value = person.ZipCode ?? "";
-            ws.Cell(row, 10).Value = person.PersonalNumber is null ? "?" : person.PersonalNumber.BirthDayString;
-
-			// Mark attendance for each meeting
-			for (int j = 0; j < meetings.Count; j++)
+            if (tp.IsLeader)
             {
-                if (meetings[j].AttendingPersonIds.Contains(person.Id))
-                {
-                    ws.Cell(row, firstMeetingColumn + j).Value = 1;
-                }
+                ws.Cell(row, 2).Value = "Ledare:";
+                ws.Cell(row, 3).Value = person.FullName;
+            }
+            else
+            {
+                ws.Cell(row, 2).Value = person.FullName;
+            }
+
+            // Formlerna i AU/AV jämför med "M" och "K".
+            ws.Cell(row, 8).Value = Gender(person);
+            ws.Cell(row, 9).Value = person.ZipCode ?? string.Empty;
+            // Födelsedata som ÅÅÅÅMMDD; formlerna tar de fyra första tecknen som födelseår.
+            ws.Cell(row, 10).Value = BirthDate(person);
+
+            for (var j = 0; j < page.Meetings.Count; j++)
+            {
+                if (page.Meetings[j].AttendingPersonIds.Contains(person.Id))
+                    ws.Cell(row, FirstMeetingColumn + j).Value = 1;
             }
         }
-
-        // Write leaders
-        for (int i = 0; i < leaders.Count; i++)
-        {
-            var tp = leaders[i];
-            var person = tp.Person;
-            var row = startRowPersons + participants.Count + i;
-
-            ws.Cell(row, 2).Value = "Ledare:";
-            ws.Cell(row, 3).Value = $"{person.FirstName} {person.LastName}";
-            ws.Cell(row, 8).Value = person.PersonalNumber is null ? "K" : person.PersonalNumber.IsFemale ? "K" : "M";
-            ws.Cell(row, 9).Value = person.ZipCode ?? "";
-            ws.Cell(row, 10).Value = person.PersonalNumber is null ? "?" : person.PersonalNumber.BirthDayString;
-
-			// Mark attendance for each meeting
-			for (int j = 0; j < meetings.Count; j++)
-            {
-                if (meetings[j].AttendingPersonIds.Contains(person.Id))
-                {
-                    ws.Cell(row, firstMeetingColumn + j).Value = 1;
-                }
-            }
-        }
-
-        // Auto-fit columns
-        ws.Columns().AdjustToContents();
     }
 
-    private static string GetUniqueId(Core.Entities.Troop troop)
+    private static string Gender(Person person) => person.PersonalNumber switch
     {
-        return $"{troop.ScoutnetId}-{troop.SemesterId}";
-    }
+        null => string.Empty,
+        { IsFemale: true } => "K",
+        _ => "M",
+    };
+
+    private static string BirthDate(Person person) =>
+        (person.PersonalNumber?.BirthDay ?? person.BirthDate)?.ToString("yyyyMMdd") ?? string.Empty;
 }

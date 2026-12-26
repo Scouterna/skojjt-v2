@@ -41,4 +41,9 @@
     <ProjectReference Include="..\Skojjt.Core\Skojjt.Core.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <!-- Närvarokortsmallar från Skojjt v1, fylls i av ExcelGothenburgExporter och ExcelStockholmExporter. -->
+    <EmbeddedResource Include="Exports\Templates\*.xlsx" LogicalName="Skojjt.Infrastructure.Exports.Templates.%(Filename)%(Extension)" />
+  </ItemGroup>
+
 </Project>

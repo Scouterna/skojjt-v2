@@ -97,7 +97,8 @@ public class ReportsController : ControllerBase
     }
 
     /// <summary>
-    /// Export attendance data in Excel format (Gothenburg).
+    /// Export attendance data as the classic attendance card for group activities (narvarokort.xlsx template),
+    /// the layout many municipalities use for lokalt aktivitetsstöd.
     /// </summary>
     /// <param name="scoutnetId">Scoutnet troop ID</param>
     /// <param name="semesterId">Semester ID</param>
@@ -112,7 +113,7 @@ public class ReportsController : ControllerBase
     }
 
     /// <summary>
-    /// Export attendance data in Excel format (Stockholm).
+    /// Export attendance data as Stockholm's attendance card (narvarokort_sthlm.xlsx or narvarokort_sthlm_big.xlsx template).
     /// </summary>
     /// <param name="scoutnetId">Scoutnet troop ID</param>
     /// <param name="semesterId">Semester ID</param>
