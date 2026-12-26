@@ -215,12 +215,19 @@
         if (string.IsNullOrWhiteSpace(_searchString))
             return true;
 
-        var search = _searchString.ToLower();
-        return person.FirstName.ToLower().Contains(search) ||
-               person.LastName.ToLower().Contains(search) ||
-               (person.Email?.ToLower().Contains(search) ?? false) ||
-               (person.Phone?.Contains(search) ?? false) ||
-               (person.Mobile?.Contains(search) ?? false);
+        // Every word must match some field, so "Förnamn Efternamn" works in any order
+        return _searchString
+            .Split((char[]?)null, StringSplitOptions.RemoveEmptyEntries)
+            .All(term => MatchesTerm(person, term));
+    }
+
+    private static bool MatchesTerm(Person person, string term)
+    {
+        return person.FirstName.Contains(term, StringComparison.CurrentCultureIgnoreCase) ||
+               person.LastName.Contains(term, StringComparison.CurrentCultureIgnoreCase) ||
+               (person.Email?.Contains(term, StringComparison.CurrentCultureIgnoreCase) ?? false) ||
+               (person.Phone?.Contains(term) ?? false) ||
+               (person.Mobile?.Contains(term) ?? false);
     }
 
     private async Task ExportToCsv()
