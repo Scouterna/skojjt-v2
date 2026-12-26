@@ -1,11 +1,12 @@
 ## Ljungby
 
 Webbplats: http://www.ljungby.se/  
-Insamlat: 2026-12-23, 12 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [Bidrag och stöd | Ljungby kommun](https://www.ljungby.se/uppleva-och-gora/foreningar-foreningsliv/bidrag-och-stod) (poäng 118)
-- [Ljungby kommun - Stöd till föreningar och arrangemang](https://fri.ljungby.se/bidrag/default.aspx) (poäng 115)
+- [Bidrag och stöd | Ljungby kommun](https://www.ljungby.se/uppleva-och-gora/foreningar-foreningsliv/bidrag-och-stod?open.12_3ea48b7318e65ad1c7135498=true) (poäng 118)
+- [Bidrag och stöd | Ljungby kommun](https://www.ljungby.se/uppleva-och-gora/foreningar-foreningsliv/bidrag-och-stod?) (poäng 118)
 
 ### Lokalt aktivitetsstöd (LOK-stöd)
 
@@ -14,11 +15,9 @@ Källor:
 *   **Belopp per deltagare/sammankomst:** Uppgift saknas.
 *   **Belopp per ledare:** Uppgift saknas.
 *   **Grundbidrag:** Uppgift saknas.
-*   **Åldersgränser:** 6-25 år.
+*   **Åldersgränser:** 6-25 år (för medlemmar och sammankomster).
 *   **Krav på sammankomst:** Minst 15 sammankomster.
 *   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:**
-    *   För föregående hösttermin: Senast 25 februari.
-    *   För föregående vårtermin: Senast 25 augusti.
+*   **Ansökningsperioder:** Sista ansökningsdatum 25 februari för föregående hösttermin och 25 augusti för föregående vårtermin.
 *   **Redovisningssystem:** Uppgift saknas.
 *   **Sista ansökningsdag:** 25 februari (för hösttermin) och 25 augusti (för vårtermin).

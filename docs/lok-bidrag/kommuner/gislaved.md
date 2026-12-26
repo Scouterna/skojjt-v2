@@ -1,7 +1,7 @@
 ## Gislaved
 
 Webbplats: http://www.gislaved.se/  
-Insamlat: 2026-12-23, 25 sidor besökta
+Insamlat: 2026-12-24, 25 sidor besökta
 
 Källor:
 - [Föreningsbidrag, fritid- och kulturföreningar | Gislaveds kommun](https://www.gislaved.se/uppleva-och-gora/foreningsliv/foreningsbidrag-fritid--och-kulturforeningar) (poäng 206)
@@ -11,15 +11,16 @@ Källor:
 
 *   **Belopp per deltagare/sammankomst:** Storleken på bidraget bestäms på grundval av kommunens totalbelopp och antalet deltagaraktiviteter.
 *   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Inte direkt specificerat för aktivitetsbidraget, men det krävs Grundbidrag/Startbidrag för att få söka.
+*   **Grundbidrag:** Inte direkt specificerat för aktivitetsbidraget, men bidraget kan endast sökas av föreningar som beviljats bidrag för Grundbidrag/Startbidrag.
 *   **Åldersgränser:** 7 – 25 år (räknas det år man fyller).
 *   **Krav på sammankomst:**
-    *   Minst antal deltagare: minst 3 deltagare i åldern 7 – 25 år.
-    *   Minsta längd: minst 45 minuter.
-    *   Krav: Sammanhanget ska vara ledarledd, planerat, och innehålla gemensam samling och avslutning.
+    *   Minst 3 deltagare i åldern 7 – 25 år.
+    *   Sammankomsten ska vara ledarledd.
+    *   Sammankomsten ska pågå minst 45 minuter.
+    *   Aktiviteten ska vara planerad, ledarledd och innehålla gemensam samling och avslutning.
 *   **Antal ledare:** Uppgift saknas.
 *   **Ansökningsperioder:**
-    *   För perioden 1 januari – 30 juni: senast 25 augusti.
-    *   För perioden 1 juli – 31 december: senast 25 februari.
+    *   För perioden 1 januari – 30 juni: Senast 25 augusti.
+    *   För perioden 1 juli – 31 december: Senast 25 februari.
 *   **Redovisningssystem:** Föreningsportalen (IT system).
 *   **Sista ansökningsdag:** 25 februari (för perioden 1 juli – 31 december) och 25 augusti (för perioden 1 januari – 30 juni).

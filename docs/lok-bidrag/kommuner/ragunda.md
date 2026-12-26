@@ -1,7 +1,7 @@
 ## Ragunda
 
 Webbplats: http://www.ragunda.se/  
-Insamlat: 2026-12-23, 54 sidor besökta
+Insamlat: 2026-12-24, 103 sidor besökta
 
 Källor:
 - [Föreningsstöd och lotterier - Ragunda kommun](https://www.ragunda.se/upplevaochgora/foreningsstodochlotterier.763.html) (poäng 113)
@@ -9,28 +9,32 @@ Källor:
 
 ### LOK - Lokalt kommunalt aktivitetsstöd
 
-*   **Belopp per deltagare/sammankomst:** Stöd kan fås per sammankomst och per deltagare. (Inga specifika belopp angivna)
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Uppgift saknas
-*   **Åldersgränser:** 7–25 år
-*   **Krav på sammankomst:** Måste vara ledarledd och pågå i minst 45 minuter.
-*   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** Två gånger per år.
+*   **Belopp per deltagare/sammankomst:** Stöd kan fås per sammankomst och per deltagare. (Inga specifika belopp angivna).
+*   **Belopp per ledare:** Uppgift saknas.
+*   **Grundbidrag:** Uppgift saknas.
+*   **Åldersgränser:** 7–25 år.
+*   **Krav på sammankomst:**
+    *   Minsta längd: Minst 45 minuter.
+    *   Min/max antal deltagare: Uppgift saknas.
+*   **Antal ledare:** Uppgift saknas.
+*   **Ansökningsperioder:** Kan sökas två gånger per år.
     *   Första ansökan: Senast 1 mars (rapporterar för perioden 1 juli till 31 december).
     *   Andra ansökan: Senast 1 september (rapporterar för perioden 1 januari till 30 juni).
-*   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** 1 mars och 1 september
+*   **Redovisningssystem:** Uppgift saknas.
+*   **Sista ansökningsdag:** 1 mars och 1 september.
 
 ### Lokalt kommunalt aktivitetsstöd till pensionärs- och funktionsrättsföreningar
 
-*   **Belopp per deltagare/sammankomst:** Stöd kan fås per sammankomst och per deltagare. (Inga specifika belopp angivna)
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Uppgift saknas
+*   **Belopp per deltagare/sammankomst:** Stöd kan fås per sammankomst och per deltagare. (Inga specifika belopp angivna).
+*   **Belopp per ledare:** Uppgift saknas.
+*   **Grundbidrag:** Uppgift saknas.
 *   **Åldersgränser:** Stödet riktar sig till pensionärs- och funktionsrättsföreningar.
-*   **Krav på sammankomst:** Måste vara ledarledd och pågå i minst 45 minuter.
-*   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** Två gånger per år.
+*   **Krav på sammankomst:**
+    *   Minsta längd: Minst 45 minuter.
+    *   Min/max antal deltagare: Uppgift saknas.
+*   **Antal ledare:** Uppgift saknas.
+*   **Ansökningsperioder:** Kan sökas två gånger per år.
     *   Första ansökan: Senast 1 mars (rapporterar för perioden 1 juli till 31 december).
     *   Andra ansökan: Senast 1 september (rapporterar för perioden 1 januari till 30 juni).
-*   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** 1 mars och 1 september
+*   **Redovisningssystem:** Uppgift saknas.
+*   **Sista ansökningsdag:** 1 mars och 1 september.

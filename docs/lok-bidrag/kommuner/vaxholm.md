@@ -1,7 +1,7 @@
 ## Vaxholm
 
 Webbplats: http://www.vaxholm.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [Riktlinjer för bidragsgivning TFK 2025-66.048.pdf, sidan 5](https://www.vaxholm.se/download/18.66feee0c199c8d6f1fc22a73/1760425802936/Riktlinjer%20f%C3%B6r%20bidragsgivning%20TFK%202025-66.048.pdf#page=5) (poäng 90)
@@ -10,36 +10,40 @@ Källor:
 
 ### Aktivitetsbidrag
 
-**Bidragsstruktur**
-*   **Fast del:** Utgör ett grundbidrag per sammankomst.
-*   **Rörlig del:** Utgör en deltagarpeng per sammankomst.
-*   Beloppen fastställs årligen av nämnden för Teknik, Fritid och Kultur.
+**Belopp per deltagare/sammankomst:**
+*   **Fast del (grundbidrag):** Belopp fastställs årligen av nämnden för Teknik, Fritid och Kultur.
+*   **Rörlig del (deltagarpeng):** Belopp fastställs årligen av nämnden för Teknik, Fritid och Kultur.
+*   *Belopp per ålder och kön:* Uppgift saknas.
 
-**Krav på deltagare/sammankomst**
-*   **Minsta antal deltagare:** Sammankomsten ska ha minst fem (5) deltagare utöver ledaren.
-*   **Minsta antal deltagare (total):** Minst 6 deltagare (5 + 1 ledare).
-*   **Minsta varaktighet:** Minst sextio (60) minuter.
-*   **Åldersgränser (bidragsberättigad medlem):** Barn och ungdomar mellan 7 – 20 år.
-*   **Ledarkrav:** Ledaren ska vara utsedd av föreningen samt vara lägst 13 år.
-*   **Antal ledare:** Minst en ledare.
-*   **Antal sammankomster (min):** Föreningen ska redovisa minst tio (10) sammankomster för de bidragsberättigade medlemmarna under ansökningsperioden.
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas (Belopp fastställs årligen).
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Fast del utgör ett grundbidrag per sammankomst.
-*   **Belopp per deltagare/sammankomst (per ålder och kön):** Uppgift saknas.
+**Belopp per ledare:**
+*   Uppgift saknas.
 
-**Ansökningsprocess och tidsramar**
-*   **Ansökningsperioder:**
-    *   **Vårtermin:**
-        *   Aktivitetsredovisningen ska vara registrerad i kommunens boknings- och bidragssystem/Riksidrottsförbundet senast 25 augusti samma år.
-        *   Ansökan ska göras senast 30 augusti samma år.
-    *   **Hösttermin:**
-        *   Aktivitetsredovisningen ska vara registrerad i kommunens boknings- och bidragssystem/Riksidrottsförbundet senast 25 februari efterföljande år.
-        *   Ansökan ska göras senast 28 februari efterföljande år.
-*   **Ansökningskrav:**
-    *   Bidraget utbetalas två gånger per år för vår- och hösttermin.
-    *   Ansökan ska vara komplett och inkomma i tid.
-*   **Redovisningssystem:**
-    *   Närvarorapportering ska ske i kommunens boknings- och bidragssystem alternativt via Riksidrottsförbundets system.
-    *   Bidraget söks digitalt via kommunens boknings- och bidragssystem.
-*   **Sista ansökningsdag:** Varierar beroende på termin (se ovan).
+**Grundbidrag:**
+*   Bidraget består av en fast del (grundbidrag per sammankomst) och en rörlig del (deltagarpeng per sammankomst).
+
+**Åldersgränser:**
+*   **Bidragsberättigad medlem:** Måste tillhöra den prioriterade målgruppen barn och ungdomar mellan 7 – 20 år.
+*   **Ledare:** Ska vara lägst 13 år.
+
+**Krav på sammankomst:**
+*   **Varaktighet:** Minst sextio (60) minuter.
+*   **Deltagare:** Ska vara ledarledd och ha minst fem (5) deltagare utöver ledaren.
+*   **Antal ledare:** Minst en ledare (ska vara utsedd av föreningen).
+*   **Antal sammankomster (redovisning):** Föreningen ska redovisa minst tio (10) sammankomster för de bidragsberättigade medlemmarna under ansökningsperioden.
+*   **Bidrag per dag/grupp:** Bidrag beviljas endast en gång per dag och grupp.
+
+**Ansökningsperioder:**
+*   **Vårtermin:**
+    *   Aktivitetsredovisningen ska vara registrerad senast 25 augusti samma år.
+    *   Ansökan ska göras senast 30 augusti samma år.
+*   **Hösttermin:**
+    *   Aktivitetsredovisningen ska vara registrerad senast 25 februari efterföljande år.
+    *   Ansökan ska göras senast 28 februari efterföljande år.
+
+**Redovisningssystem:**
+*   Närvarorapportering ska ske i kommunens boknings- och bidragssystem alternativt via Riksidrottsförbundets system.
+*   Ansökan sker i kommunens boknings- och bidragssystem.
+
+**Sista ansökningsdag:**
+*   **Vårtermin:** Senast 30 augusti samma år.
+*   **Hösttermin:** Senast 28 februari efterföljande år.

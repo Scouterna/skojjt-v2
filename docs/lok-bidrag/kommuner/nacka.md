@@ -1,30 +1,50 @@
 ## Nacka
 
 Webbplats: http://www.nacka.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 24 sidor besökta
 
 Källor:
 - [Aktivitetsbidrag | Nacka kommun](https://www.nacka.se/uppleva--gora/idrottsanlaggningar/boka-anlaggning/bokningochbidrag/aktivitetsbidrag/) (poäng 105)
-- [Bilda en ny förening | Nacka kommun](https://www.nacka.se/uppleva--gora/foreningar/starta-en-ny-forening/) (poäng 85)
+- [riktlinjer-for-foreningsbidrag.pdf, sidan 5](https://www.nacka.se/48e389/globalassets/kommun-politik/dokument/styrdokument/riktlinjer/riktlinjer-for-foreningsbidrag.pdf#page=5) (poäng 100)
 - [Föreningsbidrag för idrott och fritid för barn och ungdomar | Nacka kommun](https://www.nacka.se/uppleva--gora/foreningar/foreningsbidrag/bidrag-for-fritidsverksamhet/) (poäng 80)
 
-### Aktivitetsbidrag (LOK-stöd)
+### Aktivitetsbidrag
 
-*   **Belopp per deltagare/sammankomst:** Beläggningen beräknas utifrån inrapporterad närvaro för deltagare 7-20 år. Exakta belopp per deltagare/sammankomst, per ålder och kön, uppgift saknas.
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas.
-*   **Åldersgränser:** Barn och ungdomar 7–20 år. Bidraget kan även gälla för personer med funktionsnedsättning.
-*   **Krav på sammankomst:**
-    *   Minst 15 godkända aktiviteter under ett år.
-    *   Föreningen måste genomföra minst 15 godkända aktiviteter under ett år.
-    *   Minst 15 bidragsberättigade sammankomster per verksamhetsår (vid krav för att vara bidragsberättigad förening).
-*   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:**
-    *   **För perioden juli-december föregående år:** Ansökan senast 25 februari.
-    *   **För perioden januari-juni innevarande år:** Ansökan senast 25 augusti.
-*   **Redovisningssystem:**
-    *   **Föreningar med RF-anslutning:** Ansökan görs via IdrottOnline (kräver att skapa en kommunfil).
-    *   **Föreningar utan RF-anslutning:** Närvarorapportering och ansökan sker i Rbok.
-*   **Sista ansökningsdag:**
-    *   25 februari (för perioden juli-december föregående år).
-    *   25 augusti (för perioden januari-juni innevarande år).
+**Belopp per deltagare/sammankomst:**
+*   Deltagare 7–11 år: 7 kronor per närvaromarkering
+*   Deltagare 12–16 år: 10 kronor per närvaromarkering
+*   Deltagare 17–20 år: 12 kronor per närvaromarkering
+*   Deltagare med funktionsnedsättning oavsett ålder: 12 kronor per närvaromarkering
+
+**Belopp per ledare:**
+*   Ledare: 12 kronor per aktivitetstillfälle
+
+**Grundbidrag:**
+*   Uppgift saknas
+
+**Åldersgränser:**
+*   Deltagare: 7–20 år
+*   Gruppledare: Ska ha fyllt 13 år
+
+**Krav på sammankomst:**
+*   Minst 3 och max 30 deltagare (mellan 7–20 år)
+*   Aktiviteten ska pågå i minst 45 minuter
+
+**Antal ledare:**
+*   Generellt: 1 ledare per aktivitetstillfälle.
+*   Undantag: Vid aktiviteter med fler än 15 deltagare eller för personer med funktionsnedsättning kan ersättning utgå för två ledare.
+
+**Ansökningsperioder:**
+*   Ansökan 1: 25 februari (för aktiviteter genomförda perioden juli-december föregående år).
+*   Ansökan 2: 25 augusti (för aktiviteter genomförda perioden januari-juni innevarande år).
+
+**Redovisningssystem:**
+*   Kan hanteras via:
+    *   Rbok (kommunens boknings- och bidragssystem).
+    *   Idrott Online (RF) (kräver att man skapar en kommunfil).
+    *   DAK-fil (kan exporteras/tas ut från föreningssystem).
+    *   Direktintegration från föreningssystem (t.ex. Sport Admin, Zoezi, Gym Control).
+
+**Sista ansökningsdag:**
+*   För perioden juli-december föregående år: 25 februari.
+*   För perioden januari-juni innevarande år: 25 augusti.

@@ -1,25 +1,35 @@
 ## Mönsterås
 
 Webbplats: http://www.monsteras.se/  
-Insamlat: 2026-12-23, 6 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [Stöd till fritidsföreningar - Mönsterås kommun](https://www.monsteras.se/uppleva-och-gora/foreningar-foreningsliv/foreningsbidrag-stod/stod-till-fritidsforeningar/) (poäng 216)
 - [Föreningsbidrag, stöd - Mönsterås kommun](https://www.monsteras.se/uppleva-och-gora/foreningar-foreningsliv/foreningsbidrag-stod/) (poäng 161)
+- [Lokalt aktivitetsstöd (LOK-stöd) - Mönsterås kommun](https://minasidor.monsteras.se/oversikt/overview/376) (poäng 120)
 
 ### Lokalt aktivitetsstöd (LOK-stöd)
 
-*   **Belopp per deltagare/sammankomst:** Fast belopp per godkänd sammankomst för åldersgrupperna 7-25 år, samt ett belopp per deltagare i sammankomst, utöver ledaren.
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas.
-*   **Åldersgränser:** Bidrag kan utgå för åldersgruppen 7-25 år. För funktionshinderverksamhet finns ingen åldersgräns.
+*   **Belopp per deltagare/sammankomst:**
+    *   Uppgift saknas (Betalas ut per träff och deltagare, men specifika belopp per ålder/kön saknas).
+*   **Belopp per ledare:**
+    *   Uppgift saknas.
+*   **Grundbidrag:**
+    *   Uppgift saknas.
+*   **Åldersgränser:**
+    *   För sammankomst: 7–25 år (för deltagare).
+    *   För funktionshinderverksamhet: Ingen åldersgräns.
 *   **Krav på sammankomst:**
-    *   Minimiantal deltagare: minst tre (3) deltagare (utöver ledaren).
-    *   Maximiantal deltagare: Uppgift saknas.
-    *   Minsta längd: minst en (1) timme.
-*   **Antal ledare:** Uppgift saknas.
+    *   Minst: 3 deltagare utöver ledaren.
+    *   Mäx: 30 deltagare utöver ledaren.
+    *   Minsta längd: Uppgift saknas (Men det nämns att det ska vara minst en (1) timme i en annan del av texten).
+*   **Antal ledare:**
+    *   Uppgift saknas.
 *   **Ansökningsperioder:**
-    *   Vårsäsong (1 januari – 30 juni): 25 augusti.
-    *   Höstsäsong (1 juli – 31 december): 25 februari.
-*   **Redovisningssystem:** Närvarokort ska föras av samtliga föreningar och erhålls utan kostnad via Kultur- och fritidskontoret.
-*   **Sista ansökningsdag:** 25 augusti (för vårsäsong) och 25 februari (för höstsäsong).
+    *   Vårsäsong: Senast den 15 augusti.
+    *   Höstsäsong: Senast den 25 februari.
+*   **Redovisningssystem:**
+    *   Närvarokort ska skickas in tillsammans med ansökan.
+*   **Sista ansökningsdag:**
+    *   Vårsäsong: 15 augusti.
+    *   Höstsäsong: 25 februari.

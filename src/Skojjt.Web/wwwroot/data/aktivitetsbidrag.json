@@ -44,6 +44,43 @@
       "kalla": "https://www.alvesta.se/uppleva-och-gora/foreningar-och-foreningsliv/foreningsstod-och-externa-bidrag/"
     },
     {
+      "namn": "Askersund 2026",
+      "kommunId": "1882",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "beloppPerSammankomst": 50.0,
+      "minAlderDeltagare": 7,
+      "maxAlderDeltagare": 25,
+      "minAntalDeltagare": 3,
+      "minSammankomstMinuter": 45,
+      "aldersBelopp": [
+        {
+          "minAlder": 13,
+          "maxAlder": 21,
+          "belopp": 3.0
+        }
+      ],
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Antaget, saknas i underlaget: 7–25 år för det generella bidraget, minst 3 deltagare, minst 45 minuter. Generellt aktivitetsbidrag: 50 kr/sammankomst. För medlemmar 13–21 år: 3 kr extra/deltagartillfälle. Grundbidrag: Generellt 40 kr/medlem, 13–21 år: 50 kr/medlem. Belopp per deltagare/sammankomst är inte belopp per deltagare.",
+      "kalla": "https://www.askersund.se/download/18.38363f0d1987361787e33ba/1754567718512/Bidragsbelopp%20-%20Bidrag%20och%20st%C3%B6d%20till%20civilsamh%C3%A4llet%20rev.%202025-06-12_.pdf#page=1"
+    },
+    {
+      "namn": "Bengtsfors 2026",
+      "kommunId": "1460",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "beloppPerSammankomst": 55.0,
+      "minAlderDeltagare": 5,
+      "maxAlderDeltagare": 25,
+      "minAntalDeltagare": 3,
+      "minSammankomstMinuter": 60,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Beloppet är 55 kr per sammankomst för barn och ungdomar i åldersgruppen 5-25 år. Sammankomsten måste vara minst 60 minuter och innehålla gemensam samling och avslutning.",
+      "kalla": "https://www.bengtsfors.se/uppleva-och-gora/foreningar-och-foreningsliv/bidrag"
+    },
+    {
       "namn": "Berg 2026",
       "kommunId": "2326",
       "ar": 2026,
@@ -75,6 +112,22 @@
       "anmarkning": "Insamlat automatiskt (lok-bidrag.md). Åldersgränser och sammankomstkrav ej verifierade.",
       "systemMottagare": "Smartbook",
       "kalla": "https://www.bjuv.se/kultur-och-fritid/foreningar/stod-till-foreningar/skolidrottsforening.html"
+    },
+    {
+      "namn": "Boden 2026",
+      "kommunId": "2582",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 5.0,
+      "beloppPerPojke": 5.0,
+      "minAlderDeltagare": 7,
+      "maxAlderDeltagare": 25,
+      "minAlderLedare": 13,
+      "minAntalDeltagare": 3,
+      "minSammankomstMinuter": 60,
+      "maxAntalDeltagare": 30,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Stödet gäller för ungdomar 7–25 år. Beloppet per deltagare är 5 kr. Krav: Minst 3 deltagare, minst 60 minuter, ledarledd start/slut. Max 30 deltagare/tillfälle och dygn. Ledare ska vara 13+ år, med minst en ansvarig 18+ år.",
+      "kalla": "https://boden.se/download/18.3f55a43d19b2bd455d06f8af/1767950472232/Regler%20och%20riktlinjer%20fo%CC%88r%20fo%CC%88reningsto%CC%88d%20och%20stipendier%202026.pdf#page=24"
     },
     {
       "namn": "Bollnäs 2026",
@@ -110,6 +163,23 @@
       "anmarkning": "Insamlat automatiskt (lok-bidrag.md). 25 kr/grupp tillkommer. Max 20 deltagare ger bidrag.",
       "systemMottagare": "Smartbook",
       "kalla": "https://www.boras.se/kommunochpolitik/bidragansokompengar/pengarforforeningar/aktivitetsstodforforeningar.4.7965cac6188477a181e79600.html"
+    },
+    {
+      "namn": "Botkyrka 2026",
+      "kommunId": "0127",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 4,
+      "maxAlderDeltagare": 20,
+      "minAlderLedare": 13,
+      "minAntalDeltagare": 3,
+      "minAntalLedare": 1,
+      "minSammankomstMinuter": 60,
+      "maxAntalDeltagare": 30,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Krav: Minst 60 minuter, gemensam samling och avslutning. För skolidrottsföreningar: efter kl. 17.00. Ansvarig ledare ska vara utsedd av föreningen. Ansökningsperioder: Två gånger per år. Sista ansökningsdag: 25 februari (för 1/7–31/12) eller 25 augusti (för 1/1–30/6).",
+      "kalla": "https://www.botkyrka.se/download/18.19ee726a174ba2ded9a22f1/1601030825812/Regler%20f%C3%B6r%20f%C3%B6reningsbidrag.pdf#page=12"
     },
     {
       "namn": "Boxholm 2026",
@@ -155,6 +225,49 @@
       "minAlderDeltagare": 7,
       "anmarkning": "Automatiskt insamlat 2026-12-22 av LokBidragCrawler – verifiera mot kommunens webbplats. Antaget, saknas i underlaget: minsta ålder 7 år. Bidraget är 20 kr per deltagartillfälle för åldrar 0-25 och 65+. Minst 3 deltagare och 1 ledare krävs. Aktiviteten ska vara minst 60 minuter.",
       "kalla": "https://www.bracke.se/download/18.2bed32d019a7ba0d7043996d/1764670320893/Program%20f%C3%B6r%20bidrag%20till%20f%C3%B6reningslivet.pdf#page=5"
+    },
+    {
+      "namn": "Burlöv 2026",
+      "kommunId": "1231",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "maxAlderDeltagare": 20,
+      "minAlderLedare": 13,
+      "minAntalDeltagare": 3,
+      "minSammankomstMinuter": 60,
+      "minAlderDeltagare": 7,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Antaget, saknas i underlaget: minsta ålder 7 år. För personer 0–20 år ska syftet med aktiviteten redovisas. Minst tre deltagare utöver ledare/tränare. Minst 60 minuter. Upp till tre ledare får räknas med. Ansökningsperiod: 1 januari till 31 december. Sista ansökningsdag: senast den 25 februari varje år.",
+      "kalla": "https://burlov.se/download/18.4fca773018e5a91a6b5111e2/1711098659868/Allm%C3%A4nna%20best%C3%A4mmelser%20f%C3%B6r%20st%C3%B6d%20till%20f%C3%B6reningar%20och%20medborgarinitiativ%20inom%20Kultur%20och%20fritid%202021-12-08.pdf#page=4"
+    },
+    {
+      "namn": "Dals-Ed 2026",
+      "kommunId": "1438",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 5,
+      "maxAlderDeltagare": 20,
+      "minAntalDeltagare": 3,
+      "minSammankomstMinuter": 45,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Antaget, saknas i underlaget: minst 45 minuter. Bidrag utgår endast en gång/dag för grupp oavsett antalet deltagare och aktivitetens längd. Ansökningsperioder: senast 25 augusti och senast 25 februari.",
+      "kalla": "https://www.dalsed.se/media/stin5xls/blankettaktivitetsstod.pdf#page=1"
+    },
+    {
+      "namn": "Danderyd 2026",
+      "kommunId": "0162",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 6,
+      "maxAlderDeltagare": 25,
+      "minAntalDeltagare": 3,
+      "minSammankomstMinuter": 45,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. För barn- och ungdomsföreningar gäller krav på minst 3 bidragsberättigade medlemmar i åldern 6–25 år och minst 45 min sammankomst. Det finns en prioriterad åldersgrupp 13–16 år. Belopp per deltagare/sammankomst saknas.",
+      "kalla": "https://www.danderyd.se/uppleva-och-gora/foreningar-och-foreningsliv/stod-och-bidrag/"
     },
     {
       "namn": "Dorotea 2026",
@@ -248,6 +361,23 @@
       "anmarkning": "Fast belopp (ca 12 kr) — exakt belopp saknas."
     },
     {
+      "namn": "Eslöv 2026",
+      "kommunId": "1285",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "maxDeltagarePerLedare": 20,
+      "minAlderDeltagare": 6,
+      "maxAlderDeltagare": 25,
+      "minAlderLedare": 13,
+      "minAntalDeltagare": 3,
+      "minAntalLedare": 1,
+      "minSammankomstMinuter": 45,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Stödet är baserat på aktiviteter för deltagare 6-25 år. Det finns skillnader i belopp per aktivitetstillfälle beroende på åldersgrupp (6-20 år vs 21-25 år/65+). Stöd ges för högst 3 aktiviteter/vecka för 6-9 år, och högst 5 aktiviteter/vecka för 10-25 år. Ett fast belopp utgår per ledarledd gruppaktivitet.",
+      "kalla": "https://eslov.se/wp-content/uploads/reviderade-riktlinjer-for-stod-till-kultur-och-foreningslivet-i-eslovs-kommun-att-galla-fran-1-juli-2026.pdf#page=8"
+    },
+    {
       "namn": "Essunga 2026",
       "kommunId": "1445",
       "ar": 2026,
@@ -302,6 +432,20 @@
       ],
       "anmarkning": "Automatiskt insamlat 2026-12-22 av LokBidragCrawler – verifiera mot kommunens webbplats. Beloppet per deltagare (7-20 år) är max 10 kr. Detta belopp är rörligt och regleras mot bidragets totala budget. För funktionsnedsättning är maxbeloppet 15 kr, men detta gäller inte för denna kategori.",
       "kalla": "https://kommun.falkenberg.se/media/evolution/4ce8393f-fcbc-4585-a2a0-55a2de007de6/778de996-5236-4f72-94cb-13d2c2b2270d.pdf#page=19"
+    },
+    {
+      "namn": "Falköping 2026",
+      "kommunId": "1499",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 6,
+      "maxAlderDeltagare": 25,
+      "minAntalDeltagare": 3,
+      "minSammankomstMinuter": 45,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Antaget, saknas i underlaget: minst 45 minuter. Stödet ges i två delar: ett belopp per ledarledd aktivitet (ledarstöd) och ett belopp per deltagare (deltagarstöd). Föreningar erhåller fullt aktivitetsstöd upp till 50 000 kronor per år. För den del av aktivitetsstödet som överstiger 50 000 kronor utgår ersättning med 50 procent av ordinarie nivå. Bidragsberättigade målgrupper: Barn och unga mellan 6–25 år.",
+      "kalla": "https://www.falkoping.se/uppleva--gora/foreningar/foreningsbidrag"
     },
     {
       "namn": "Falun 2026",
@@ -395,6 +539,21 @@
       "maxAlderDeltagare": 25,
       "anmarkning": "Automatiskt insamlat 2026-12-22 av LokBidragCrawler – verifiera mot kommunens webbplats. Antaget, saknas i underlaget: minsta ålder 7 år, högsta ålder 25 år. Bidraget är 25 kr per sammankomst och per deltagare för barn/ungdomar till 20 år och äldre från 65 år. För funktionshindrade är det 25 kr per deltagare. Kräver minst 5 deltagare, minst 60 minuter och en ansvarig ledare.",
       "kalla": "https://fargelanda.se/media/b11lt4vc/bidragsregler-for-foreningar-i-fargelanda-kommun-2023.pdf#page=4"
+    },
+    {
+      "namn": "Gislaved 2026",
+      "kommunId": "0662",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 7,
+      "maxAlderDeltagare": 25,
+      "minAntalDeltagare": 3,
+      "minSammankomstMinuter": 45,
+      "systemMottagare": "Föreningsportalen",
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Belopp bestäms utifrån kommunens totalbelopp och antalet deltagaraktiviteter. Bidrag kan endast sökas av föreningar som beviljats Grundbidrag/Startbidrag. Kräver planerad, ledarledd aktivitet med gemensam samling och avslutning.",
+      "kalla": "https://www.gislaved.se/uppleva-och-gora/foreningsliv/foreningsbidrag-fritid--och-kulturforeningar"
     },
     {
       "namn": "Gnesta 2026",
@@ -511,6 +670,21 @@
       "kalla": "https://habokommun.se/download/18.59a6f7dc19d858d361e5cf7/1792153269444/Fritids-%20och%20kulturn%C3%A4mnden%20protokoll%202023-04-18.pdf#page=7"
     },
     {
+      "namn": "Hagfors 2026",
+      "kommunId": "1783",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "beloppPerSammankomst": 25.0,
+      "minAlderDeltagare": 5,
+      "maxAlderDeltagare": 25,
+      "minAntalDeltagare": 5,
+      "minSammankomstMinuter": 45,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Antaget, saknas i underlaget: minst 45 minuter. LOK-stöd gäller för sammankomster med minst 5 deltagare i åldern 5–25 år. Beloppet är högst 25 kr/tillfälle.",
+      "kalla": "https://www.hagfors.se/uppleva-och-gora/idrott-motion-och-friluftsliv/foreningsbidrag-och-stod"
+    },
+    {
       "namn": "Hallsberg 2026",
       "kommunId": "1861",
       "ar": 2026,
@@ -543,6 +717,39 @@
       "anmarkning": "Rörlig pott.",
       "beloppPerSammankomst": 34.0,
       "kalla": "https://www.halmstad.se/upplevaochgora/foreningarochforeningsliv/bidragochstodtillforeningar/aktivitetsbidrag.n1350.html"
+    },
+    {
+      "namn": "Hammarö 2026",
+      "kommunId": "1761",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 7,
+      "maxAlderDeltagare": 25,
+      "minAlderLedare": 13,
+      "minAntalDeltagare": 3,
+      "minSammankomstMinuter": 60,
+      "maxAntalDeltagare": 30,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Belopp per deltagartillfälle fastställs årligen av bidragshandläggande nämnd. Grundbidrag saknas. Ledare ska vara lägst 13 år. Minst 3 deltagare utöver ledare. Minst 1 timme. Max 30 deltagare.",
+      "kalla": "https://hammaro.se/uppleva-och-gora/foreningar-foreningsliv/bidrag-stod-och-stipendier"
+    },
+    {
+      "namn": "Haninge 2026",
+      "kommunId": "0136",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 7,
+      "maxAlderDeltagare": 20,
+      "minAlderLedare": 13,
+      "minAntalDeltagare": 3,
+      "minAntalLedare": 1,
+      "minSammankomstMinuter": 45,
+      "systemMottagare": "Rbok",
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Bidragsberättigade deltagare är medlemmar som fyller minst 7 år och högst 20 år. Medlemmar med funktionsnedsättning är bidragsberättigade oavsett ålder. Minst 3 deltagare utöver ledaren krävs. Ledaren måste vara närvarande under hela aktiviteten.",
+      "kalla": "https://www.haninge.se/uppleva-och-gora/foreningar/foreningsbidrag/idrott-och-ovrigabidrag-kultur-fritid/"
     },
     {
       "namn": "Haparanda 2026",
@@ -594,6 +801,22 @@
       "anmarkning": "Rörlig pott.",
       "beloppPerSammankomst": 30.0,
       "kalla": "https://media.helsingborg.se/uploads/networks/1/2019/01/bestammelser-och-information-om-foreningsbidrag-2026_1a.pdf#page=7"
+    },
+    {
+      "namn": "Herrljunga 2026",
+      "kommunId": "1466",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 7,
+      "maxAlderDeltagare": 25,
+      "minAlderLedare": 13,
+      "minAntalDeltagare": 3,
+      "minSammankomstMinuter": 60,
+      "maxAntalDeltagare": 30,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Stödet utgår för sammankomster och deltagartillfällen i föreningens regi. Minst 70% av verksamheten ska vara knuten till föreningens godkända verksamhet. Stödberättigade deltagare är personer 7-25 år. Ledare ska vara lägst 13 år.",
+      "kalla": "https://www.herrljunga.se/uppleva-och-gora/foreningsliv-stod-och-bidrag-till-civilsamhallet/stod-och-bidrag/aktivitetsstod"
     },
     {
       "namn": "Hjo 2026",
@@ -769,6 +992,23 @@
       "minSammankomstMinuter": 60,
       "anmarkning": "Insamlat automatiskt (lok-bidrag.md).",
       "kalla": "https://harnosand.se/e-tjanster-och-blanketter/kultur-och-fritid/foreningsbidrag/aktivitetsbidrag-till-foreningar.html"
+    },
+    {
+      "namn": "Hässleholm 2026",
+      "kommunId": "1293",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 7,
+      "maxAlderDeltagare": 20,
+      "minAlderLedare": 13,
+      "minAntalDeltagare": 3,
+      "minAntalLedare": 1,
+      "minSammankomstMinuter": 60,
+      "maxAntalDeltagare": 30,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Bidraget beräknas baserat på antalet godkända deltagartillfällen föregående år. Det finns ingen specificerad beloppsberäkning per sammankomst eller deltagare i texten, utan det är ett takbelopp baserat på totala deltagartillfällen.",
+      "kalla": "https://www.hassleholm.se/download/18.4a95204f19a7180d0601ed2/1762854437865/Regler%20och%20riktlinjer%20f%C3%B6r%20st%C3%B6d%202026.pdf#page=7"
     },
     {
       "namn": "Höganäs 2026",
@@ -950,6 +1190,20 @@
       "kalla": "https://www.karlsborg.se/globalassets/documents/politiskt-beslutade-styrdokument/kultur-och-fritid/regler-foreningsbidrag.pdf#page=7"
     },
     {
+      "namn": "Karlshamn 2026",
+      "kommunId": "1082",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 12.0,
+      "beloppPerPojke": 12.0,
+      "minAlderDeltagare": 6,
+      "maxAlderDeltagare": 20,
+      "minAntalDeltagare": 3,
+      "minSammankomstMinuter": 45,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Antaget, saknas i underlaget: minst 45 minuter. Bidraget höjs till 12 kr per person och aktivitetstillfälle. Krav: Minst 3 bidragsberättigade deltagare vid varje tillfälle. Deltagaren måste delta minst fyra gånger per bidragsperiod. Bidraget gäller för 6–20 år (enligt PDF). Fast bidrag/grundbidrag saknas.",
+      "kalla": "https://www.karlshamn.se/nyhetsarkiv/foreningsbidraget-hojs-for-forsta-gangen-pa-flera-ar/"
+    },
+    {
       "namn": "Karlskrona 2026",
       "kommunId": "1080",
       "ar": 2026,
@@ -1013,6 +1267,21 @@
       "kalla": "https://kil.se/uppleva-och-gora/foreningar-foreningsliv/bidrag-och-stod"
     },
     {
+      "namn": "Kinda 2026",
+      "kommunId": "0513",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 7,
+      "maxAlderDeltagare": 25,
+      "minAlderLedare": 13,
+      "minAntalDeltagare": 3,
+      "minSammankomstMinuter": 60,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Bidraget utgår baserat på en beräkningsgrund kopplad till föreningens totala aktivitet. Närvarokort ska föras vid varje sammankomst.",
+      "kalla": "https://www.kinda.se/download/18.77c157c918529d015948b96c/1671783597669/Regler%20och%20riktlinjer%20f%C3%B6r%20f%C3%B6reningsbidrag%20-%20rev%20SBN%202022-11-29.pdf#page=8"
+    },
+    {
       "namn": "Kiruna 2026",
       "kommunId": "2584",
       "ar": 2026,
@@ -1042,6 +1311,23 @@
       "minAntalDeltagare": 3,
       "minSammankomstMinuter": 45,
       "kalla": "https://e-tjanster.kramfors.se/oversikt/overview/138"
+    },
+    {
+      "namn": "Kristianstad 2026",
+      "kommunId": "1290",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "maxDeltagarePerLedare": 30,
+      "minAlderDeltagare": 7,
+      "maxAlderDeltagare": 20,
+      "minAlderLedare": 13,
+      "minAntalDeltagare": 3,
+      "minSammankomstMinuter": 60,
+      "systemMottagare": "Rbok",
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Beloppet beror på den årligen beslutade budgeten för bidragsformen. Bidrag ges för varje deltagartillfälle som föreningen registrerar på det digitala närvarokortet. För sammanhängande aktiviteter (hajker och läger): 1–6 timmar = 1 deltagartillfälle/person. 6–24 timmar = 2 deltagartillfällen/person. Bidrag ges till en och samma förening endast en gång per dag och deltagare.",
+      "kalla": "https://www.kristianstad.se/upplevaochgora/bidrag.5404.html"
     },
     {
       "namn": "Kristinehamn 2027",
@@ -1106,6 +1392,22 @@
       "kalla": "http://www.kristinehamn.se/kultur-och-fritid/foreningar-och-studieforbund/bidrag-for-ideella-foreningar/"
     },
     {
+      "namn": "Krokom 2026",
+      "kommunId": "2309",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 7,
+      "maxAlderDeltagare": 25,
+      "minAlderLedare": 13,
+      "minAntalDeltagare": 3,
+      "minSammankomstMinuter": 60,
+      "maxAntalDeltagare": 20,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Bidrag utgår per deltagartillfälle. Grundbidrag utgår 1 gång/dag och grupp. Kräver minst 3 deltagare och minst 60 minuter. Ledaren måste fylla minst 13 år.",
+      "kalla": "https://www.krokom.se/kultur-och-fritid/idrott-och-motion/stod-och-bidrag/stod-och-bidrag-till-foreningar.html"
+    },
+    {
       "namn": "Kumla 2026",
       "kommunId": "1881",
       "ar": 2026,
@@ -1154,6 +1456,23 @@
       "anmarkning": "Automatiskt insamlat 2026-12-22 av LokBidragCrawler – verifiera mot kommunens webbplats. Bidrag ges för varje godkänt deltagartillfälle som registreras på närvarokortet. Funktionsnedsättning ger dubbelt bidrag per deltagaraktivitet. Ledare räknas som deltagare.",
       "kalla": "https://www.kavlinge.se/uppleva-och-gora/foreningar/soka-foreningsbidrag/bidragsbestammelser",
       "maxDeltagarePerLedare": 30
+    },
+    {
+      "namn": "Laholm 2026",
+      "kommunId": "1381",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 7,
+      "maxAlderDeltagare": 25,
+      "minAlderLedare": 13,
+      "minAntalDeltagare": 3,
+      "minAntalLedare": 1,
+      "minSammankomstMinuter": 45,
+      "maxAntalDeltagare": 30,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Bidragets storlek per deltagare beslutas årligen av kultur- och folkhälsonämnden. Gäller för personer 7–25 år. Kräver minst 1 ledare (minst 13 år) och minst 3 deltagare. Max 30 deltagare. För personer ≥ 65 år krävs särskilt bidrag och anslutning till Riksidrottsförbundet.",
+      "kalla": "https://laholm.se/download/18.4325347919d9a4b4c3b83edb/1777459680138/LFS%207.8%20(2).pdf#page=3"
     },
     {
       "namn": "Landskrona 2026",
@@ -1297,6 +1616,24 @@
       "kalla": "https://lillaedet.se/download/18.7e68bb2a19afce95ea32a4a/1765386561028/F%C3%B6reningsbidrag%20-%20Reviderade%20best%C3%A4mmelser%20%20nov25.pdf#page=6"
     },
     {
+      "namn": "Lindesberg 2026",
+      "kommunId": "1885",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 3,
+      "maxAlderDeltagare": 20,
+      "minAlderLedare": 15,
+      "minAntalDeltagare": 3,
+      "minAntalLedare": 1,
+      "minSammankomstMinuter": 60,
+      "maxAntalDeltagare": 30,
+      "systemMottagare": "ApN",
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Bidraget baseras på ledarledda sammankomster och deltagartillfällen. Målgruppen är 3–20 år. Max antal sammankomster per år varierar efter ålder: 3–6 år (max 40), 7–12 år (max 80), 13–16 år (max 120), 17–20 år (max 160). Minst 1 ledare (minst 15 år) krävs. Närvaron måste registreras.",
+      "kalla": "https://www.lindesberg.se/download/18.4089c5481870839f4e9b55d/1679648136904/Regler%20och%20villkor%20f%C3%B6r%20f%C3%B6reningsbidrag.pdf#page=9"
+    },
+    {
       "namn": "Linköping 2026",
       "kommunId": "0580",
       "ar": 2026,
@@ -1373,6 +1710,20 @@
       "kalla": "https://lund.se/uppleva-och-gora/foreningslotsen/forenings--och-projektbidrag/stod-till-verksamhet-for-barn-och-unga"
     },
     {
+      "namn": "Lysekil 2026",
+      "kommunId": "1484",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 7,
+      "maxAlderDeltagare": 25,
+      "minAntalDeltagare": 3,
+      "minSammankomstMinuter": 45,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Antaget, saknas i underlaget: minst 45 minuter. Bidrag utgår beräknat på antal bidragsberättigade sammankomster och närvaro och följer på Riksidrottsförbundets riktlinjer för LOK-stöd. Krav: Minst 15 sammankomster/år och minst 1 bidragsberättigad sammankomst (minst 1 timme, minst 3 personer, ålder 7-25 år). För bidragsberättigande krävs minst 10 medlemmar (7-25 år) och att föreningen är öppen för alla kommuninvånare.",
+      "kalla": "https://lysekil.se/download/18.4238e10118c6050f88aaf2fe/1773999849216/Regler%20f%C3%B6r%20f%C3%B6reningsst%C3%B6d%20i%20Lysekils%20kommun.pdf#page=7"
+    },
+    {
       "namn": "Malmö 2026",
       "kommunId": "1280",
       "ar": 2026,
@@ -1411,6 +1762,22 @@
       "anmarkning": "Automatiskt insamlat 2026-12-22 av LokBidragCrawler – verifiera mot kommunens webbplats. Antaget, saknas i underlaget: minst 3 deltagare, minst 45 minuter. Beloppet 8 kr/deltagare gäller för aktivitet. 11 kr/deltagare + 55 kr/sammankomst gäller för deltagare i behov av extra hjälp/ledare etc. Kräver minst 5 medlemmar i åldern 5-20 år.",
       "minAntalLedare": 1,
       "kalla": "http://www.mala.se/media/3tgngq5a/2026-regler-for-bidrag-till-foreningar-och-studieforbund.pdf#page=5"
+    },
+    {
+      "namn": "Mariestad 2026",
+      "kommunId": "1493",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 6,
+      "maxAlderDeltagare": 25,
+      "minAntalDeltagare": 3,
+      "minAntalLedare": 1,
+      "minSammankomstMinuter": 60,
+      "systemMottagare": "Rbok",
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Bidraget syftar till att stödja föreningars verksamhet för barn och unga i åldern 6–25 år. Aktiviteten måste vara ledarledd och pågå i minst 60 minuter. Minst tre deltagare krävs. Föreningen måste ha genomfört minst 15 bidragsberättigade sammankomster föregående kalenderår.",
+      "kalla": "https://mariestad.se/download/18.4c63de6f18c8ad0610eacc7/1797932609220/Regelverk%20f%C3%B6r%20kommunalt%20bidrag,%20lotterier%20och%20stipendier.pdf#page=11"
     },
     {
       "namn": "Mark 2026",
@@ -1506,6 +1873,22 @@
       "kalla": "https://www.motala.se/uppleva-och-gora/foreningar-och-foreningsbidrag/foreningsbidrag-till-barn-och-ungdomsforeningar/"
     },
     {
+      "namn": "Mullsjö 2026",
+      "kommunId": "0642",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 5.0,
+      "beloppPerPojke": 5.0,
+      "beloppPerSammankomst": 23.0,
+      "minAlderDeltagare": 7,
+      "maxAlderDeltagare": 20,
+      "minAlderLedare": 13,
+      "minAntalDeltagare": 3,
+      "minSammankomstMinuter": 60,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler, kontrollerat 2026-12-26 mot Bidragsnormer för föreningar (sidan 5, verksamhetsbidrag) och bilagan Föreningsstöd – Bidragsbelopp: 23 kr per sammankomst plus 5 kr per deltagartillfälle. OBS! Bilagan med beloppen är från 2019 och kan vara inaktuell. Minst 3 deltagare 7–20 år, minst 60 minuter, ledare minst 13 år. Minst 15 aktiviteter per år och minst 10 medlemmar 7–20 år.",
+      "kalla": "https://www.mullsjo.se/download/18.93f508818e5a765bd516c2f/1711537373728/Bidragsnormer%20f%C3%B6r%20f%C3%B6reningar.pdf#page=5"
+    },
+    {
       "namn": "Munkedal 2026",
       "kommunId": "1430",
       "ar": 2026,
@@ -1536,6 +1919,36 @@
       "kalla": "https://www.munkfors.se/wp-content/uploads/2026/05/riktlinjer-foreningsbidrag-munkfors-kommun.pdf#page=7"
     },
     {
+      "namn": "Mölndal 2026",
+      "kommunId": "1481",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 7,
+      "maxAlderDeltagare": 20,
+      "minSammankomstMinuter": 45,
+      "systemMottagare": "ApN",
+      "minAntalDeltagare": 3,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Antaget, saknas i underlaget: minst 3 deltagare. Aktivitetsbidrag: Beloppet utgår som ett belopp per godkänd aktivitet och deltagare beroende på medlemmens ålder. Föreningen måste uppvisa minst 8 aktiviteter per kalenderhalvår. För Medlemsbidrag: Beloppet utgår som ett fast belopp för varje aktiv medlem i åldern 7–20 år. För Lokalbidrag: Grundstöd.",
+      "kalla": "https://www.molndal.se/uppleva-och-gora/foreningar-och-foreningsliv/foreningsbidrag-och-stipendier/stod-till-barn--och-ungdomsverksamhet"
+    },
+    {
+      "namn": "Mönsterås 2026",
+      "kommunId": "0861",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 7,
+      "maxAlderDeltagare": 25,
+      "minAntalDeltagare": 3,
+      "maxAntalDeltagare": 30,
+      "minSammankomstMinuter": 45,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Antaget, saknas i underlaget: minst 45 minuter. Stödet gäller för deltagare i åldern 7–25 år. Krav på sammankomst: Minst 3 deltagare utöver ledaren och max 30 deltagare utöver ledaren. Redovisning sker via närvarokort.",
+      "kalla": "https://www.monsteras.se/uppleva-och-gora/foreningar-foreningsliv/foreningsbidrag-stod/stod-till-fritidsforeningar/"
+    },
+    {
       "namn": "Mörbylånga 2026",
       "kommunId": "0840",
       "ar": 2026,
@@ -1551,6 +1964,41 @@
       "minSammankomstMinuter": 60,
       "anmarkning": "Kommunalt aktivitetsstöd för 5–25 år betalas per gruppaktivitet: 55 kr/aktivitetstillfälle oavsett antal deltagare (bilaga 1, gällande från 2025-06-01; beloppen prövas årligen i budgeten). Extra stöd på 10% (max 5 000 kr/år) för Säker & Trygg förening. Verksamhet för personer med funktionsvariation får 100 kr/aktivitetstillfälle. Kontrollerat mot bidragsreglerna 2026-12-23.",
       "kalla": "https://www.morbylanga.se/wp-content/uploads/2023/05/bidragsregler-for-kultur-och-fritidsforeningar-1.pdf#page=5"
+    },
+    {
+      "namn": "Nacka 2026",
+      "kommunId": "0182",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "beloppPerLedare": 12.0,
+      "minAlderDeltagare": 7,
+      "maxAlderDeltagare": 20,
+      "minAlderLedare": 13,
+      "minAntalDeltagare": 3,
+      "minAntalLedare": 1,
+      "minSammankomstMinuter": 45,
+      "maxAntalDeltagare": 30,
+      "aldersBelopp": [
+        {
+          "minAlder": 7,
+          "maxAlder": 11,
+          "belopp": 7.0
+        },
+        {
+          "minAlder": 12,
+          "maxAlder": 16,
+          "belopp": 10.0
+        },
+        {
+          "minAlder": 17,
+          "maxAlder": 20,
+          "belopp": 12.0
+        }
+      ],
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler, kontrollerat mot Nackas riktlinjer för föreningsbidrag 2026-12-26. Per närvaromarkering: 7 kr för 7–11 år, 10 kr för 12–16 år, 12 kr för 17–20 år och 12 kr för deltagare med funktionsnedsättning oavsett ålder. Ledare 12 kr, en ledare per aktivitetstillfälle (två vid fler än 15 deltagare). Max 30 deltagare per ledare. Minst 15 godkända aktiviteter per år.",
+      "kalla": "https://www.nacka.se/48e389/globalassets/kommun-politik/dokument/styrdokument/riktlinjer/riktlinjer-for-foreningsbidrag.pdf#page=5"
     },
     {
       "namn": "Nora 2026",
@@ -1600,6 +2048,52 @@
       "kalla": "https://www.nordmaling.se/download/18.475be63c1797613112672f/1622459342978/Regler%20f%C3%B6r%20f%C3%B6reningsst%C3%B6d%2016.pdf#page=9"
     },
     {
+      "namn": "Norrköping 2026",
+      "kommunId": "0581",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 7,
+      "maxAlderDeltagare": 20,
+      "minAntalDeltagare": 3,
+      "minSammankomstMinuter": 45,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. För ungdomsstöd (7-20 år): Minst 20 dokumenterade sammankomster och minst 8 tillfällen under minst 8 veckor. För generellt medlemsbidrag: Minst 20 gruppaktiviteter, varav varje ska ha minst 3 deltagare och pågå i minst 45 minuter. Ledarutbildningsbidrag: 200 kr/deltagare/kurs (högst redovisad kostnad). Utvecklingsbidrag: Inriktat på 10-20 år i projektform.",
+      "kalla": "https://norrkoping.se/download/18.5ff942e1184b3f255e231379/1489736968993/bidragsregler-kulturofritid.pdf#page=8"
+    },
+    {
+      "namn": "Norsjö 2026",
+      "kommunId": "2417",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "beloppPerSammankomst": 50.0,
+      "minAlderDeltagare": 6,
+      "maxAlderDeltagare": 25,
+      "minAntalDeltagare": 5,
+      "minSammankomstMinuter": 60,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler, kontrollerat mot Norsjös bidragsnormer 2027–2030 med bilaga 2 2026-12-26. 50 kr/sammankomst för barn och unga 6–25 år (bilaga 2). Aktiviteten ska vara planerad och ledarledd. Bidraget utgår en gång per dag och grupp oavsett längd, och grupper får inte delas för att få mer bidrag. Beviljas inom ramen för budgetmedel. Utbetalas en gång per år i efterskott.",
+      "kalla": "https://norsjo.se/wp-content/uploads/2026/12/-219-bilaga-2-bidragsnormer-fordelning-av-bidrag.pdf#page=2"
+    },
+    {
+      "namn": "Nybro 2026",
+      "kommunId": "0881",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 7,
+      "maxAlderDeltagare": 25,
+      "minAlderLedare": 13,
+      "minAntalDeltagare": 3,
+      "minAntalLedare": 1,
+      "minSammankomstMinuter": 60,
+      "systemMottagare": "Interbook GO",
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Bidraget utgår med en summa per stödberättigad aktivitet. Krav: Minst 10 godkända sammankomster per period. Aktiviteten ska ha gemensam samling och avslutning.",
+      "kalla": "https://nybro.se/uppleva-gora/foreningsverksamhet/foreningsbidrag/lokalt-aktivitetsbidrag/"
+    },
+    {
       "namn": "Nykvarn 2026",
       "kommunId": "0140",
       "ar": 2026,
@@ -1614,6 +2108,37 @@
       "minAlderDeltagare": 7,
       "anmarkning": "Automatiskt insamlat 2026-12-22 av LokBidragCrawler – verifiera mot kommunens webbplats. Antaget, saknas i underlaget: minsta ålder 7 år. Aktivitetsbidrag: 8 kr per deltagare/aktivitetstillfälle. Ledarstöd: 10 kr per ledarledd gruppaktivitet. Deltagare: 0-25 år (eller över 65 år/funktionsnedsättning). Ledare: ska fylla 13 år. Minst 3 deltagare utöver ledaren. Minst 45 minuter. Minst 10 aktiviteter/period. Ansökan 2 gånger/år.",
       "kalla": "https://nykvarn.se/download/18.11e02f1019adda4ef713f86/1764688177888/8.%20Revidering%20av%20riktlinjer%20f%C3%B6r%20f%C3%B6reningsbidrag.pdf#page=14"
+    },
+    {
+      "namn": "Nynäshamn 2026",
+      "kommunId": "0192",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 6,
+      "maxAlderDeltagare": 20,
+      "minAlderLedare": 15,
+      "minAntalDeltagare": 3,
+      "minSammankomstMinuter": 60,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Stödet utgår från antal deltagare. Belopp per deltagare/sammankomst saknas. Kräver minst 3 deltagare i åldern 6–20 år, minst 60 minuter, och en gemensam samling/avslutning. Ledaren ska vara över 15 år.",
+      "kalla": "https://nynashamn.se/download/18.2cb62a9619b081ae16b2a5c8/1765973350558/Riktlinjer%20f%C3%B6r%20st%C3%B6d%20till%20kultur%20och%20fritidsverksamheter%20i%20Nyn%C3%A4shamns%20kommun.pdf#page=9"
+    },
+    {
+      "namn": "Nässjö 2026",
+      "kommunId": "0682",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "maxAntalLedareMedBidrag": 2,
+      "minAlderDeltagare": 7,
+      "maxAlderDeltagare": 25,
+      "minAlderLedare": 13,
+      "minAntalDeltagare": 3,
+      "minSammankomstMinuter": 60,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Bidraget är rörligt och poängbaserat. Poängvärden: 3 poäng för deltagartillfällen 13-20 år (inkl. funktionsnedsatta), 1 poäng för deltagartillfällen 7-12 år, 21-25 år och ledartillfällen. 1 poäng för sammankomster. Bidrag utgår endast för deltagare 7-25 år och ledaren. Föreningen måste ha genomfört minst 15 sammankomster.",
+      "kalla": "https://nassjo.se/download/18.68f76f00163d8f4d6ebae36/1528703626538/N%C3%A4ssj%C3%B6_kommun_f%C3%B6reningsbidrag_2018.pdf#page=7"
     },
     {
       "namn": "Ockelbo 2026",
@@ -1657,6 +2182,37 @@
       ],
       "anmarkning": "Automatiskt insamlat 2026-12-22 av LokBidragCrawler – verifiera mot kommunens webbplats. Beloppet per deltagare/tillfälle beror på åldersgruppen. Lägsta beloppet (5 kr) anges för åldersgruppen 7-12 år, och beloppsberoendet för 13-20 år (9,50 kr) anges i aldersBelopp.",
       "kalla": "https://olofstrom.se/download/18.6f9b6b2617714873b451893/1618321647604/Bidragsregler%202020-12-10.pdf#page=9"
+    },
+    {
+      "namn": "Orust 2026",
+      "kommunId": "1421",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 7,
+      "maxAlderDeltagare": 25,
+      "minAntalDeltagare": 3,
+      "minAntalLedare": 1,
+      "minSammankomstMinuter": 45,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Stödet avser aktiviteter för barn och unga i åldersgruppen 7–25 år. Minst 3 deltagare (utöver ledaren) krävs. Sammankomsten ska vara minst 45 minuter. Stöd beviljas inte till entrébelagda tävlingar eller kommersiella arrangemang.",
+      "kalla": "https://www.orust.se/download/18.3b6a0a6619c933b3ffc64c5b/1774270338236/F%C3%B6reningsst%C3%B6d%20till%20ideella%20f%C3%B6reningar%20-%20regler.pdf#page=8"
+    },
+    {
+      "namn": "Oskarshamn 2026",
+      "kommunId": "0882",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 7,
+      "maxAlderDeltagare": 25,
+      "minAlderLedare": 13,
+      "minAntalDeltagare": 3,
+      "minSammankomstMinuter": 60,
+      "maxAntalDeltagare": 30,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Stödet grundar sig på deltagartillfällen. Aktiviteten måste vara ledarledd. Minsta längd på sammankomst är 60 min. Minst 3 deltagare (max 30). Redovisning senast 1 mars.",
+      "kalla": "https://www.oskarshamn.se/kommun-och-politik/politik-och-forvaltning/forfattningssamling-och-styrande-dokument/bidragsbestammelser-for-kultur--och-fritidsforeningar-i-oskarshamns-kommun/"
     },
     {
       "namn": "Ovanåker 2026",
@@ -1711,6 +2267,20 @@
       "kalla": "https://www.pitea.se/invanare/fritid-kultur/foreningar/foreningsstod/aktivitetsstod/"
     },
     {
+      "namn": "Ragunda 2026",
+      "kommunId": "2303",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 7,
+      "maxAlderDeltagare": 25,
+      "minSammankomstMinuter": 45,
+      "minAntalDeltagare": 3,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Antaget, saknas i underlaget: minst 3 deltagare. Stödet kan fås per sammankomst och per deltagare. Kan sökas två gånger per år (senast 1 mars för 1 juli-31 dec, och senast 1 september för 1 jan-30 jun).",
+      "kalla": "https://www.ragunda.se/upplevaochgora/foreningsstodochlotterier.763.html"
+    },
+    {
       "namn": "Robertsfors 2026",
       "kommunId": "2409",
       "ar": 2026,
@@ -1725,6 +2295,35 @@
       "anmarkning": "Automatiskt insamlat 2026-12-22 av LokBidragCrawler – verifiera mot kommunens webbplats. Stödet är för ungdomsverksamhet. Minst 5 deltagare (inkl. ledare) krävs. Aktiviteten måste vara ledarledd och minst en timme lång. Beloppet per aktivitet är minst 30 kr.",
       "kalla": "https://www.robertsfors.se/upplevaochgora/foreningslivochforeningar/foreningsbidrag/bidragforaktiviteterocharrangemang/lokstod.1150.html",
       "minAntalLedare": 1
+    },
+    {
+      "namn": "Salem 2026",
+      "kommunId": "0128",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 9.0,
+      "beloppPerPojke": 9.0,
+      "minAlderDeltagare": 5,
+      "maxAlderDeltagare": 20,
+      "minSammankomstMinuter": 45,
+      "minAntalDeltagare": 3,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler, kontrollerat 2026-12-26 mot Föreningsbidrag regler (avsnitt 4.1 Aktivitetsbidrag: belopp per deltagare vid bidragsberättigad sammankomst). Beloppet 9 kr per aktivitet och deltagare 5–20 år står i kultur- och fritidsnämndens handlingar 2024-10-10 (budget) och kan ha ändrats. Antaget, saknas i underlaget: minst 3 deltagare. Ett deltagartillfälle per person, dag och förening.",
+      "kalla": "https://salem.se/download/18.74e34ace19545e0fec2daf7/1741691695262/F%C3%B6reningsbidrag%20regler%20-%20Kultur-%20och%20fritidsf%C3%B6reningar.pdf"
+    },
+    {
+      "namn": "Sjöbo 2026",
+      "kommunId": "1265",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 3,
+      "maxAlderDeltagare": 65,
+      "minAlderLedare": 13,
+      "minAntalDeltagare": 3,
+      "minSammankomstMinuter": 45,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Stödet gäller för åldrar 3–25 år, +65 år och personer med funktionsnedsättning. Belopp per deltagare: 4,50 kr för 3–6 år, 6 kr för 7–20 år, 4,50 kr för 21–25 år, 6 kr för +65 år, och 12 kr för personer med funktionsnedsättning. Beloppet är per deltagartillfälle.",
+      "kalla": "https://www.sjobo.se/download/18.316b12881a0fb6784a6811/1791177100622/Regler%20f%C3%B6r%20f%C3%B6reningsst%C3%B6d.pdf#page=6"
     },
     {
       "namn": "Skara 2026",
@@ -1819,6 +2418,22 @@
       "kalla": "https://www.sollentuna.se/globalassets/uppleva-och-gora/foreningsliv/bidragsblanketter/blanketter-fritid/bidrag-till-foreningar-som-bedriver-verksamhet-for-personer-med-funktionsnedsattning.pdf#page=2"
     },
     {
+      "namn": "Solna 2026",
+      "kommunId": "0184",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 7,
+      "maxAlderDeltagare": 20,
+      "minAntalDeltagare": 3,
+      "maxAntalDeltagare": 30,
+      "systemMottagare": "Interbook Go",
+      "minSammankomstMinuter": 45,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Antaget, saknas i underlaget: minst 45 minuter. Bidrag utgår per deltagare/sammankomst, men exakta belopp saknas. För idrottsföreningar: IdrottOnline (och sedan filimport till IBGO). För övriga föreningar: Närvaro GO (och sedan signering i IBGO). Minst 3 deltagare, max 30 deltagare. Ledaren får endast leda en grupp per sammankomst.",
+      "kalla": "https://www.solna.se/uppleva--gora/kultur--och-foreningsstod/forenings--och-bidragsregler"
+    },
+    {
       "namn": "Sorsele 2026",
       "kommunId": "2422",
       "ar": 2026,
@@ -1885,6 +2500,24 @@
       ],
       "anmarkning": "Automatiskt insamlat 2026-12-22 av LokBidragCrawler – verifiera mot kommunens webbplats. Beloppet per deltagare varierar beroende på åldersgrupp (4-6 år: 6 kr, 7-12 år: 8 kr, 13-19 år: 10 kr, 20-25 år: 4 kr). Beloppet är per deltagare, inte per sammankomst.",
       "kalla": "https://staffanstorp.se/app/uploads/2025/09/kultur-och-foreningsnamndens-bidrag-stod-och-stipendier-2023.pdf#page=5"
+    },
+    {
+      "namn": "Stenungsund 2026",
+      "kommunId": "1415",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "maxDeltagarePerLedare": 20,
+      "minAlderDeltagare": 7,
+      "maxAlderDeltagare": 20,
+      "minAlderLedare": 13,
+      "minAntalDeltagare": 3,
+      "minAntalLedare": 1,
+      "minSammankomstMinuter": 45,
+      "systemMottagare": "Rbok",
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Stödet baseras på medeltal av antal kr per deltagartillfälle från sammanställningen i avsnitt 4.1.1 för övriga föreningar. För idrottsföreningar (7–20 år) baseras det på närvarostatistik för deltagare i åldern 7–25 år. Stöd ges för högst 20 deltagare per närvarande ledare.",
+      "kalla": "https://www.stenungsund.se/download/18.3ee1479219207b67ae6261c3/1726751265548/Riktlinjer%20f%C3%B6r%20bidrag%20till%20ungdoms-%20%20pension%C3%A4rs-%20och%20funktionsr%C3%A4ttsf%C3%B6reningar%20(fr%C3%A5n%20och%20med%202025-01-01).pdf#page=9"
     },
     {
       "namn": "Stockholm 2026",
@@ -1979,6 +2612,20 @@
       "kalla": "https://www.stromsund.se/download/18.3e0c944b19b48f0fe6720ea9/1773909967354/Best%C3%A4mmelser%20f%C3%B6r%20f%C3%B6reningsbidrag.pdf#page=2"
     },
     {
+      "namn": "Sundbyberg 2026",
+      "kommunId": "0183",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 7,
+      "maxAlderDeltagare": 20,
+      "minAntalDeltagare": 3,
+      "minSammankomstMinuter": 45,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Aktivitetsbidraget per deltagare och sammankomst fastställs varje år i budget. För 7–12 år: max 2 sammankomster/vecka. För övriga bidragsberättigade: max 3 sammankomster/vecka. Aktiviteten ska vara ledarledd med minst 3 deltagare utöver ledaren och pågå minst 45 minuter. Föreningen ska genomföra minst 10 sammankomster.",
+      "kalla": "https://www.sundbyberg.se/download/18.524ceef019ed44a7dc31d721/1785482260791/Kultur-%20och%20fritidsn%C3%A4mndens%20riktlinjer%20f%C3%B6r%20f%C3%B6reningsbidrag.pdf#page=7"
+    },
+    {
       "namn": "Sundsvall 2026",
       "kommunId": "2281",
       "ar": 2026,
@@ -2008,6 +2655,20 @@
       "minSammankomstMinuter": 45,
       "anmarkning": "Automatiskt insamlat 2026-12-22 av LokBidragCrawler – verifiera mot kommunens webbplats. Beloppet 20 kr per berättigad sammankomst gäller för vanliga ideella barn- och ungdomsföreningar (6–25 år). Reducerade belopp gäller vid specifika ansökningsperioder.",
       "kalla": "https://www.sunne.se/kommun/uppleva-och-gora/foreningar-foreningsliv/bidrag-stod-och-stipendier/"
+    },
+    {
+      "namn": "Surahammar 2026",
+      "kommunId": "1907",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 7,
+      "maxAlderDeltagare": 20,
+      "minAntalDeltagare": 3,
+      "minSammankomstMinuter": 45,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Bidraget utgör 45 % av beslutad budgetram för föreningsstöd till idrottsföreningar. Storleken är proportionell mot LOK-stödet för föregående år. Deltagare måste ha betalt medlemsavgift.",
+      "kalla": "https://surahammar.se/download/18.38bd8d3f18e5f95d6e07bd2/1712138584951/Riktlinje%20och%20f%C3%B6rdelningsmodell%20f%C3%B6r%20f%C3%B6reningsst%C3%B6d%20till%20idrottsf%C3%B6reningar.pdf#page=9"
     },
     {
       "namn": "Svalöv 2026",
@@ -2061,6 +2722,36 @@
       "kalla": "https://e-tjanster.svenljunga.se/oversikt/overview/148"
     },
     {
+      "namn": "Säffle 2026",
+      "kommunId": "1785",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 7,
+      "maxAlderDeltagare": 25,
+      "minSammankomstMinuter": 60,
+      "minAntalDeltagare": 3,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Antaget, saknas i underlaget: minst 3 deltagare. Grundbidrag per deltagare: X kr. Ledare får ett grundbidrag. Ytterligare ledarstöd vid 2+ ledare. Bidrag gäller för deltagare 7-25 år. För seniorer 65+ gäller också grundbidrag. Om åldersgrupper inte redoviseras räknas alla som 26-64 år och är inte bidragsberättigade. Måste hålla minst 10 deltagartillfällen/år. Bidraget är per deltagare, inte per sammankomst.",
+      "kalla": "https://saffle.se/download/18.1ba065bf18d827a0bece9d9/1740055349810/Blankett%20-%20Ans%C3%B6kan%20om%20allm%C3%A4nt%20verksamhetsbidrag%20med%20n%C3%A4rvarokort#page=2"
+    },
+    {
+      "namn": "Säter 2026",
+      "kommunId": "2082",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "maxAlderDeltagare": 25,
+      "minAlderLedare": 13,
+      "minAntalDeltagare": 3,
+      "minSammankomstMinuter": 60,
+      "maxAntalDeltagare": 30,
+      "minAlderDeltagare": 7,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Antaget, saknas i underlaget: minsta ålder 7 år. Bidrag utgår för maximalt 30 deltagare per sammankomst. Minst 3 bidragsberättigade deltagare utöver ledare. För 0–7 år krävs minst 40 minuter. Ledare ska vara utsedd av föreningen.",
+      "kalla": "https://sater.se/kommun-demokrati/planer-taxor-och-styrdokument/regler-och-foreskrifter/regler-for-foreningsbidrag/"
+    },
+    {
       "namn": "Sävsjö 2026",
       "kommunId": "0684",
       "ar": 2026,
@@ -2074,6 +2765,34 @@
       "minSammankomstMinuter": 45,
       "anmarkning": "Automatiskt insamlat 2026-10-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Stödet är baserat på antal aktiviteter per idrott och kalendervecka. För 6-9 år: max 3 aktiviteter/vecka. För 10-25 år: upp till 5 aktiviteter/vecka. Ledare 13-25 år: upp till 5 aktiviteter/vecka. Minst 5 deltagare krävs. Sammankomsten måste vara ledarledd och minst 45 minuter.",
       "kalla": "https://www.savsjo.se/kultur-och-fritid/foreningar-och-bidrag/foreningsbidrag.html"
+    },
+    {
+      "namn": "Söderhamn 2026",
+      "kommunId": "2182",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 7,
+      "maxAlderDeltagare": 25,
+      "minAntalDeltagare": 3,
+      "minSammankomstMinuter": 60,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Bidragsreglemente (remissversion 2021), sidan 6: aktivitetsstöd till fritidsföreningar enligt samma principer som RF:s LOK-stöd; minst 3 deltagare och minst 60 minuter är RF:s regler. Föreningen ska ha minst 15 medlemmar 7–25 år (ingen övre gräns vid funktionsnedsättning). Ansökan 25 februari för föregående år.",
+      "kalla": "https://www.soderhamn.se/download/18.55d9c7b51786aa845851d71/1617194380256/Bidragsreglemente_allm%C3%A4n_remiss%202021.pdf#page=6"
+    },
+    {
+      "namn": "Söderköping 2026",
+      "kommunId": "0582",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 7,
+      "maxAlderDeltagare": 25,
+      "minAntalDeltagare": 3,
+      "minSammankomstMinuter": 45,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Beloppet fastställs årligen av Kommunstyrelsen, gäller per sammankomst. Sammankomsten ska vara ledarledd gruppaktivitet. Redoviseras på numrerade närvarokort.",
+      "kalla": "https://www.soderkoping.se/kultur-fritid/foreningsliv/foreningsbidrag/"
     },
     {
       "namn": "Södertälje 2026",
@@ -2245,6 +2964,35 @@
       "maxAntalDeltagare": 30
     },
     {
+      "namn": "Tierp 2026",
+      "kommunId": "0360",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 4,
+      "maxAlderDeltagare": 25,
+      "minAntalDeltagare": 3,
+      "minAntalLedare": 1,
+      "minSammankomstMinuter": 45,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Gäller barn och unga 4–25 år. Kräver minst 3 deltagare och minst 45 minuters aktivitet. Minst 1 ledare krävs.",
+      "kalla": "https://www.tierp.se/tierp.se/kultur-fritid-och-friluftsliv/foreningar-och-studieforbund/foreningsbidrag.html"
+    },
+    {
+      "namn": "Timrå 2026",
+      "kommunId": "2262",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 6,
+      "maxAlderDeltagare": 25,
+      "minAntalDeltagare": 5,
+      "minSammankomstMinuter": 60,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Aktivitetsbidrag (Lokalt Aktivitetsstöd) baseras på antal sammankomster: 10-750 sammankomster = 750 kr; 751-1500 sammankomster = 1500 kr; 1501-2500 sammankomster = 2500 kr. Kräver minst 10 bidragsberättigade sammankomster och minst 5 deltagare i åldern 6–25 år per sammankomst.",
+      "kalla": "https://www.timra.se/download/18.ceb3dd19e4c5973bdca5/1781816088526/Riktlinjer%20f%C3%B6r%20f%C3%B6reningsbidrag,%202026-07-01.pdf#page=3"
+    },
+    {
       "namn": "Tjörn 2026",
       "kommunId": "1419",
       "ar": 2026,
@@ -2300,6 +3048,22 @@
       "kalla": "https://tomelilla.se/upplevaochgora/foreningsliv/stodtillforeningar/verksamhetsstodforforeningar.1093.html"
     },
     {
+      "namn": "Torsby 2026",
+      "kommunId": "1737",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 6,
+      "maxAlderDeltagare": 25,
+      "minAlderLedare": 13,
+      "minAntalDeltagare": 5,
+      "minAntalLedare": 1,
+      "minSammankomstMinuter": 60,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Stödet gäller för ungdomsverksamhet (6-25 år). För 5-10 deltagare krävs 1 ledare, för större grupper krävs 2 ledare. Bidraget är inte specificerat i belopp per deltagare/sammankomst/ledare.",
+      "kalla": "https://torsby.se/upplevagora/stodochhjalptillforeningar/foreningsbidragstodochstipendierforforeningar/aktivitetsbidragforforeningarlokaltaktivitetsstod.4.7143cdc21924bc27be5117b.html"
+    },
+    {
       "namn": "Torsås 2026",
       "kommunId": "0834",
       "ar": 2026,
@@ -2333,6 +3097,20 @@
       "kalla": "https://tranas.se/uppleva-och-gora/foreningar-och-studieforbund/foreningsbidrag/aktivitetsstod/"
     },
     {
+      "namn": "Trollhättan 2026",
+      "kommunId": "1488",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 7,
+      "maxAlderDeltagare": 25,
+      "minAntalDeltagare": 3,
+      "minSammankomstMinuter": 60,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Bidraget beräknas på högst 3 ledarledda aktiviteter i veckan i högst 40 veckor under ett år. Föreningen måste ha minst 10 medlemmar i åldrarna 7 – 25 år. En aktivitet kräver minst 3 deltagare i åldern 7-25 år som deltagit i en aktivitet minst 60 minuter.",
+      "kalla": "https://www.trollhattan.se/startsida/uppleva-och-gora/foreningar-foreningsliv/bidrag-stod-och-elitsponsring/riktlinjer-foreningsbidrag/"
+    },
+    {
       "namn": "Trosa 2026",
       "kommunId": "0488",
       "ar": 2026,
@@ -2347,6 +3125,23 @@
       "minSammankomstMinuter": 60,
       "anmarkning": "Automatiskt insamlat 2026-12-22 av LokBidragCrawler – verifiera mot kommunens webbplats. Regler för vanliga ideella barn- och ungdomsföreningar (Idrottsföreningar).",
       "kalla": "https://www.trosa.se/app/uploads/2023/12/regler-for-foreningsbidrag-2024-2027-1.pdf#page=6"
+    },
+    {
+      "namn": "Tyresö 2026",
+      "kommunId": "0138",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 7,
+      "maxAlderDeltagare": 20,
+      "minAlderLedare": 13,
+      "minAntalDeltagare": 3,
+      "minAntalLedare": 1,
+      "minSammankomstMinuter": 60,
+      "systemMottagare": "Rbok",
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Bidraget utgörs av ett fastställt belopp per deltagare som medverkar i sammankomster. Kräver minst 3 deltagare (utöver ledaren) och minst 60 minuter. Ledaren måste vara minst 13 år. Rapportering sker via anvisat system (Rbok eller import).",
+      "kalla": "https://www.tyreso.se/uppleva--gora/forening/foreningsbidrag-och-stipendier/lokalt-aktivitetsstod-lok.html"
     },
     {
       "namn": "Täby 2026",
@@ -2456,6 +3251,22 @@
       "kalla": "https://www.upplandsvasby.se/download/18.33aa8b691a1ce404e3510fdf/1795081042722/Kultur-%20och%20fritidsn%C3%A4mndens%20bidragsregler.pdf#page=9"
     },
     {
+      "namn": "Upplands-Bro 2026",
+      "kommunId": "0139",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 3,
+      "maxAlderDeltagare": 25,
+      "minAlderLedare": 13,
+      "minAntalDeltagare": 3,
+      "minSammankomstMinuter": 60,
+      "systemMottagare": "APN – Aktivitetskort på nätet",
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Gäller för barn- och ungdomsföreningar (inte funktionshinder- eller pensionärsföreningar). Ledare/tränare i åldern 13–25 får bidrag. Krav: Ska innehålla en gemensam samling och avslutning. Ansökningsperioder: senast 25 februari och 25 augusti.",
+      "kalla": "https://www.upplands-bro.se/uppleva-och-gora/foreningar-och-foreningsliv/bidrag-och-stod-till-foreningar.html"
+    },
+    {
       "namn": "Uppsala 2026",
       "kommunId": "0380",
       "ar": 2026,
@@ -2473,6 +3284,56 @@
       "systemMottagare": "Interbook / ApN",
       "anmarkning": "Poängbaserad pott: 1p (<3 tim), 3p för långmöten/hajk (>180 min). Fast ledarstöd 60 kr tillkommer.",
       "kalla": "https://www.uppsala.se/contentassets/708a92848561493eb5f04c680487fdb7/kriterier-for-idrotts--och-fritidsnamndens-foreningsbidrag.pdf#page=6"
+    },
+    {
+      "namn": "Uppvidinge 2026",
+      "kommunId": "0760",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "maxDeltagarePerLedare": 3,
+      "minAlderDeltagare": 5,
+      "maxAlderDeltagare": 25,
+      "minAntalDeltagare": 3,
+      "minSammankomstMinuter": 45,
+      "maxAntalDeltagare": 20,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Stödet gäller för ungdomsverksamhet för 5-25 år. Stöd för 5-9 år: upp till 3 tillfällen/idrott/vecka. Stöd för 10-25 år: upp till 5 tillfällen/idrott/vecka. Krav: Minst 3 och max 20 deltagare per ledare och aktivitet. Minst 45 minuter. Ansökningsperioder: Senast 25 februari och 25 augusti.",
+      "kalla": "https://www.uppvidinge.se/download/18.c0eac2618f99a9c82734a08/1717481604164/Riktlinjer%20och%20regler%20f%C3%B6r%20f%C3%B6reningsbidrag.pdf#page=7"
+    },
+    {
+      "namn": "Vadstena 2026",
+      "kommunId": "0584",
+      "ar": 2026,
+      "berakningstyp": "Pott",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "maxDeltagarePerLedare": 20,
+      "minAlderDeltagare": 7,
+      "maxAlderDeltagare": 25,
+      "minAlderLedare": 13,
+      "minAntalDeltagare": 3,
+      "minSammankomstMinuter": 60,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Bidraget utgörs av en fast budgeterad summa som fördelas jämnt mellan de föreningar som sökt och uppfyller villkoren. Minst 3 deltagare (7-25 år) utöver ledaren. Ledaren ska vara minst 13 år. Minst 60 minuter.",
+      "kalla": "https://www.vadstena.se/wp-content/uploads/2026/08/riktlinje-for-bidrag-till-ideburen-och-ideell-sektor-reviderad-2025.pdf#page=10"
+    },
+    {
+      "namn": "Vaggeryd 2026",
+      "kommunId": "0665",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "beloppPerSammankomst": 40.0,
+      "minAlderDeltagare": 6,
+      "maxAlderDeltagare": 25,
+      "minAlderLedare": 13,
+      "minAntalDeltagare": 3,
+      "minAntalLedare": 1,
+      "minSammankomstMinuter": 60,
+      "maxAntalDeltagare": 30,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler, kontrollerat 2026-12-26 mot kommunens sidor om föreningsbidrag: \"Bidraget är för närvarande 40 kronor per sammankomst\" (sidan Föreningsbidrag). Regler på sidan Kommunalt lokalt aktivitetsstöd: 6–25 år (idrott 7–25), 3–30 deltagare, minst 60 minuter, ledare minst 13 år, gemensam samling och avslutning. Ansökan i Rbok 25 februari och 25 augusti.",
+      "kalla": "https://www.vaggeryd.se/uppleva-och-gora/foreningar-foreningsliv/foreningsbidrag/kommunalt-lokalt-aktivitetsstod.html"
     },
     {
       "namn": "Valdemarsvik 2026",
@@ -2528,6 +3389,23 @@
       "kalla": "https://varberg.se/uppleva-och-gora/stod-bidrag-och-stipendier/foreningsbidrag-inom-idrotts--och-fritidsomradet/foreningsbidrag-for-verksamhet-inom-idrotts--och-fritidsomradet"
     },
     {
+      "namn": "Vaxholm 2026",
+      "kommunId": "0187",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 7,
+      "maxAlderDeltagare": 20,
+      "minAlderLedare": 13,
+      "minAntalDeltagare": 5,
+      "minAntalLedare": 1,
+      "minSammankomstMinuter": 60,
+      "systemMottagare": "kommunens boknings- och bidragssystem alternativt via Riksidrottsförbundets system",
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Bidraget består av en fast del (grundbidrag per sammankomst) och en rörlig del (deltagarpeng per sammankomst). Belopp fastställs årligen av nämnden för Teknik, Fritid och Kultur. Bidrag beviljas endast en gång per dag och grupp. Föreningen ska redovisa minst tio sammankomster.",
+      "kalla": "https://www.vaxholm.se/download/18.66feee0c199c8d6f1fc22a73/1760425802936/Riktlinjer%20f%C3%B6r%20bidragsgivning%20TFK%202025-66.048.pdf#page=5"
+    },
+    {
       "namn": "Vetlanda 2026",
       "kommunId": "0685",
       "ar": 2026,
@@ -2541,6 +3419,36 @@
       "minSammankomstMinuter": 60,
       "anmarkning": "Automatiskt insamlat 2026-12-22 av LokBidragCrawler – verifiera mot kommunens webbplats. Stöd för aktiviteter för åldersgruppen 7–25 år. Beloppet per sammankomst är 43,60 kr. Kräver minst 3 deltagare och minst 60 minuter. Beloppet är per sammankomst, inte per deltagare.",
       "kalla": "https://www.vetlanda.se/download/18.7150ddee18e85ff00c5356b/1768904071819/Bidragsbest%C3%A4mmelser,%20policy.pdf#page=4"
+    },
+    {
+      "namn": "Vilhelmina 2026",
+      "kommunId": "2462",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "beloppPerSammankomst": 50.0,
+      "minAlderDeltagare": 7,
+      "maxAlderDeltagare": 25,
+      "minAntalDeltagare": 3,
+      "minSammankomstMinuter": 45,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler, kontrollerat mot e-tjänsten Ansökan om kommunalt lokalt aktivitetsstöd 2026-12-26. 50 kr per sammankomst, så länge kommunstyrelsens ram inte överskrids. 7–25 år räknat på födelseår; personer med funktionsvariation även över 25 år. Antaget, saknas i underlaget (även närvarokort och blankett): minst 3 deltagare, minst 45 minuter.",
+      "kalla": "https://sjalvservice.vilhelmina.se/oversikt/overview/286"
+    },
+    {
+      "namn": "Vimmerby 2026",
+      "kommunId": "0884",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "beloppPerSammankomst": 53.0,
+      "minAlderDeltagare": 7,
+      "maxAlderDeltagare": 25,
+      "minAntalDeltagare": 3,
+      "minSammankomstMinuter": 60,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler, kontrollerat 2026-12-26 mot Summor och insatspunkter 2026 (sidan 3): lokalt aktivitetsstöd 53 kr/sammankomst. Regler i Regler för stöd till föreningar och studieförbund, reviderat 2025-11-17, sidan 11. Stödet utgår en gång per dag, per deltagare och grupp. Aktiviteter ska vara ledarledda.",
+      "kalla": "https://www.vimmerby.se/download/18.5c8f2aab19ad870bb4667fe/1764843312203/Summor%20och%20insatspunkter%202026%20-%20f%C3%B6r%20st%C3%B6d%20till%20f%C3%B6reningar%20och%20studief%C3%B6rbund.pdf#page=3"
     },
     {
       "namn": "Vindeln 2026",
@@ -2575,6 +3483,21 @@
       "kalla": "https://www.vargarda.se/fritid-natur-och-kultur/foreningar-och-foreningsliv/foreningsbidrag.html"
     },
     {
+      "namn": "Vänersborg 2026",
+      "kommunId": "1487",
+      "ar": 2026,
+      "berakningstyp": "Pott",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 6,
+      "maxAlderDeltagare": 20,
+      "minAntalDeltagare": 3,
+      "minSammankomstMinuter": 60,
+      "maxAntalDeltagare": 30,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler, kontrollerat 2026-12-26 mot Riktlinje för föreningsbidrag inom kultur och fritid 2025-05-20, avsnitt 2.2 Aktivitetsbidrag. Bidragets storlek utgår från avsatt budget (pott), inga fasta belopp. Aktiva medlemmar 6–20 år bosatta i kommunen, 3–30 deltagare, ledarledd, minst 60 minuter, en gång per dag och grupp.",
+      "kalla": "https://vanersborg.se/download/18.34bcaa9c1a0d7c6965e6c3/1790327786149/Riktlinje%20f%C3%B6r%20f%C3%B6reningsbidrag%20inom%20kultur-%20och%20fritid.pdf#page=13"
+    },
+    {
       "namn": "Vännäs 2026",
       "kommunId": "2460",
       "ar": 2026,
@@ -2590,6 +3513,20 @@
       "minSammankomstMinuter": 45,
       "anmarkning": "Automatiskt insamlat 2026-10-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Bidraget gäller för barn och unga 7-25 år. Måste vara ledarledda, minst 3 deltagare och minst 45 minuter.",
       "kalla": "https://www.vannas.se/kultur-och-fritid/foreningsliv-och-foreningar/stod-bidrag-och-stipendium/sammankomstbidrag"
+    },
+    {
+      "namn": "Värmdö 2026",
+      "kommunId": "0120",
+      "ar": 2026,
+      "berakningstyp": "Fast",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 7,
+      "maxAlderDeltagare": 19,
+      "minAntalDeltagare": 3,
+      "minSammankomstMinuter": 60,
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Belopp saknas i underlaget och behöver fyllas i. Kultur- och fritidsnämndens riktlinjer, sidan 8: aktivitetsbidraget gäller endast idrottsföreningars barn- och ungdomsverksamhet; andra barn- och ungdomsföreningar har grundbidrag (sidan 10). Betalande medlemmar 7–19 år folkbokförda i Värmdö, minst 3 deltagare plus ledare, minst 60 minuter, gemensam samling och avslutning, en gång per dag och grupp.",
+      "kalla": "https://www.varmdo.se/download/18.787c0ce019b2c05262e1294/1768378508335/Kultur%20och%20fritidsna%CC%88mndens%20riktlinjer%20fo%CC%88reningsbidrag.PDF#page=8"
     },
     {
       "namn": "Västerås 2026",
@@ -2829,6 +3766,22 @@
       "anmarkning": "Pott baserad på deltagartimmar.",
       "beloppPerSammankomst": 10.0,
       "kalla": "https://www.orebro.se/download/18.50f18a8318c3e022b48157/1701847885485/Villkor%20-%20Verksamhetsbidrag%20f%C3%B6r%20idrottsf%C3%B6reningar.pdf#page=1"
+    },
+    {
+      "namn": "Örkelljunga 2026",
+      "kommunId": "1257",
+      "ar": 2026,
+      "berakningstyp": "Pott",
+      "beloppPerFlicka": 0,
+      "beloppPerPojke": 0,
+      "minAlderDeltagare": 1,
+      "maxAlderDeltagare": 19,
+      "minAntalDeltagare": 5,
+      "minAntalLedare": 1,
+      "minSammankomstMinuter": 45,
+      "systemMottagare": "Digitalt närvarokort",
+      "anmarkning": "Automatiskt insamlat 2026-12-24 av LokBidragCrawler – verifiera mot kommunens webbplats. Regler för föreningsstöd 2025, sidan 4: stödets storlek bestäms av antalet sammankomster i förhållande till ett årligt budgetbelopp (pott); 70 % till barn och unga. Minst 10 sammankomster per år (5 per period), digitalt närvarokort. Krav på sammankomst enligt kommunens definitioner: minst 5 medlemmar, minst 45 minuter, ledd av en föreningsledare.",
+      "kalla": "https://www.orkelljunga.se/download/18.1526584f195b2462c74fed1/1743407684358/Regler%20f%C3%B6r%20f%C3%B6reningsst%C3%B6d%202025.pdf#page=4"
     },
     {
       "namn": "Östersund 2026",

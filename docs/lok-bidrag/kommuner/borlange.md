@@ -1,44 +1,48 @@
 ## Borlänge
 
 Webbplats: http://www.borlange.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [Bidragskriterier omsorgsnämnden - föreningsbidrag (2021).pdf, sidan 2](https://www.borlange.se/download/18.7f7dcf6017a7843e37d2a7c6/1629271774002/Bidragskriterier%20omsorgsn%C3%A4mnden%20-%20f%C3%B6reningsbidrag%20(2021).pdf#page=2) (poäng 90)
 
 ### Aktivitetsbidrag
 
-*   **Belopp per deltagare/sammankomst:** Bidraget grundar sig på ett vägningstal baserat på antalet sammankomster.
-    *   Antal sammankomster 1-10: Vägningstal 5
-    *   Antal sammankomster 11-20: Vägningstal 15
-    *   Antal sammankomster 21-30: Vägningstal 25
-    *   Antal sammankomster 31-40: Vägningstal 35
-    *   Antal sammankomster 41-50: Vägningstal 45
-    *   Antal sammankomster 51-60: Vägningstal 55
-    *   Antal sammankomster 61-70: Vägningstal 65
-    *   Antal sammankomster 71-80: Vägningstal 75
-    *   Antal sammankomster 81-90: Vägningstal 85
-    *   Antal sammankomster 91-100: Vägningstal 95
-    *   Antal sammankomster 101-105: Vägningstal 105
-*   **Belopp per ledare:** 2000 kr/frivilligombud (för väntjänstbidrag).
+*   **Grund för bidrag:** Aktiviteten grundar sig på antalet sammankomster per kriterium.
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas (Bidraget beräknas utifrån grundbelopp * vägningstal baserat på antal sammankomster).
+*   **Belopp per ledare:** Uppgift saknas.
 *   **Grundbidrag:** Grundbelopp * vägningstal (för antal sammankomster).
-*   **Åldersgränser:** Uppgift saknas (men väntjänstbidrag är för föreningar med målgruppen äldre).
+*   **Åldersgränser:** Uppgift saknas.
 *   **Krav på sammankomst:**
-    *   Minsta antal deltagare: Uppgift saknas.
-    *   Minsta längd: Uppgift saknas.
-    *   Maximala antal deltagare: Uppgift saknas.
-*   **Antal ledare:** Uppgift saknas (men väntjänstbidrag baseras på antal frivilligombud).
+    *   **Min/max antal deltagare:** Uppgift saknas.
+    *   **Minsta längd:** Uppgift saknas.
+    *   **Antal ledare:** Uppgift saknas.
 *   **Ansökningsperioder:** Uppgift saknas.
 *   **Redovisningssystem:** Kommunen tillhandahåller ett dokument för redovisning av aktiviteter och sammankomster.
 *   **Sista ansökningsdag:** Uppgift saknas.
 
-***
+**Detaljerad information om aktivitetsbidraget:**
 
-### Övriga bidrag (för kontext)
+*   **Kriterier:** Bidrag utdelas per kriterium. De finns följande kriterier:
+    *   **Kriterium 1 (Möten och sammankomster utifrån föreningens målsättning):** Aktiviteter huvudsakligen avsedda för föreningens medlemmar (t.ex. social gemenskap, fritidsverksamheter, föreläsningar, fortbildning, utflykter).
+    *   **Kriterium 2 (Externa aktiviteter och informationsspridning):** Aktiviteter avsedda för allmänheten (t.ex. social gemenskap, fritidsverksamheter, föreläsningar, utflykter, information, utbildning, remissinstans).
+    *   **Kriterium 3 (Uppsökande arbete):** Aktiviteter som möjliggör enskilda stöd (t.ex. kontaktpersoner för specifika funktionsnedsättningar, besök på sjukhus/boenden).
+    *   **Kriterium 4 (Folkhälsa):** Aktiviteter på området folkhälsa som riktar sig till medlemmar och/eller allmänheten.
+*   **Beräkning:** Bidraget utbetalas utifrån grundbelopp * vägningstal (baserat på antal sammankomster).
+*   **Vägningstal för sammankomster:**
+    *   1-10 sammankomster: 5
+    *   11-20 sammankomster: 15
+    *   21-30 sammankomster: 25
+    *   31-40 sammankomster: 35
+    *   41-50 sammankomster: 45
+    *   51-60 sammankomster: 55
+    *   61-70 sammankomster: 65
+    *   71-80 sammankomster: 75
+    *   81-90 sammankomster: 85
+    *   91-100 sammankomster: 95
+    *   101-105 sammankomster: Uppgift saknas.
 
-*   **Verksamhetsbidrag:** Grundbelopp * vägningstal (för antal medlemmar).
-*   **Administrationsbidrag:** Grundbelopp * vägningstal (för antal medlemmar).
-*   **Väntjänstbidrag:** Grundbelopp * vägningstal (för antal sammankomster).
-*   **Hyresbidrag:**
-    *   Handikappföreningar: Max 90 %, dock högst 500 000 kr.
-    *   Pensionärsföreningar: Max 60 %.
+**Väntjänstbidrag (för äldre):**
+
+*   **Grund:** Bidrag fås utifrån antal frivilligombud.
+*   **Belopp:** 2000 kr/frivilligombud.

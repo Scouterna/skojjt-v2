@@ -16,6 +16,7 @@ using UglyToad.PdfPig.DocumentLayoutAnalysis.TextExtractor;
 //
 // Användning:
 //   dotnet run --project tools/LokBidragCrawler -- [--out docs/lok-bidrag] [--only Jönköping,Göteborg] [--force] [--parallel 6] [--no-cache]
+//   dotnet run --project tools/LokBidragCrawler -- --missing --scout --without-amounts   (kommuner som saknas i katalogen och har scoutkår)
 //
 // AI (valfritt, OpenAI-kompatibelt chat completions-API):
 //   AI_API_KEY / OPENAI_API_KEY  - API-nyckel (krävs för AI-sammanfattning)
@@ -61,9 +62,35 @@ if (options.CatalogOnly)
 Directory.CreateDirectory(options.KommunDir);
 var kommuner = await SkrList.FetchAsync(http);
 Console.WriteLine($"Hittade {kommuner.Count} kommuner hos SKR.");
+var allaKommuner = kommuner;
 
 if (options.Only.Count > 0)
     kommuner = kommuner.Where(k => options.Only.Contains(k.Namn, StringComparer.OrdinalIgnoreCase)).ToList();
+
+if (options.Missing)
+{
+    var inCatalog = Catalog.ReadCodes(options.CatalogPath);
+    kommuner = kommuner.Where(k => Catalog.FindCode(k.Namn) is not { } kod || !inCatalog.Contains(kod)).ToList();
+    Console.WriteLine($"{kommuner.Count} kommuner saknas i katalogen.");
+}
+
+if (options.ScoutOnly)
+{
+    // Matchningen behöver alla kommuner, så att t.ex. "stromsunds-kommun" inte tolkas som en annan kommun.
+    var karer = await ScoutList.FetchAsync(http, allaKommuner, CancellationToken.None);
+    var utanKar = kommuner.Where(k => !karer.ContainsKey(k.Namn)).Select(k => k.Namn).ToList();
+    // Flest kårer först, så att de viktigaste kommunerna blir klara först.
+    kommuner = kommuner.Where(k => karer.ContainsKey(k.Namn)).OrderByDescending(k => karer[k.Namn]).ToList();
+    Console.WriteLine($"{kommuner.Count} kommuner med scoutkår ({kommuner.Sum(k => karer[k.Namn])} kårer)."
+        + (utanKar.Count > 0 ? $" Utan kår: {string.Join(", ", utanKar)}." : string.Empty));
+}
+
+// Katalogsteget tolkar då bara de utvalda kommunerna.
+if (options.Missing || options.ScoutOnly)
+{
+    foreach (var k in kommuner)
+        options.Only.Add(k.Namn);
+}
 
 // Crawling och AI körs som två separata steg så att väntan på AI inte blockerar hämtningen av sidor.
 var done = 0;
@@ -75,7 +102,7 @@ var crawling = Task.Run(async () =>
     {
         await Parallel.ForEachAsync(kommuner, new ParallelOptions { MaxDegreeOfParallelism = options.Parallel }, async (kommun, ct) =>
         {
-            if (!options.Force && File.Exists(KommunFile(kommun)) && !NeedsRetry(KommunFile(kommun)))
+            if (!options.Force && !options.Missing && File.Exists(KommunFile(kommun)) && !NeedsRetry(KommunFile(kommun)))
             {
                 Interlocked.Increment(ref done);
                 return;
@@ -83,7 +110,7 @@ var crawling = Task.Run(async () =>
 
             try
             {
-                await crawled.Writer.WriteAsync((kommun, await Crawler.FindAsync(http, kommun, ct)), ct);
+                await crawled.Writer.WriteAsync((kommun, await Crawler.FindAsync(http, kommun, options.MaxPages, ct)), ct);
             }
             catch (Exception ex) when (!ct.IsCancellationRequested)
             {
@@ -202,7 +229,9 @@ internal static partial class PlainText
     private static partial Regex TextCommand();
 }
 
-internal sealed record PageHit(string Url, string Title, string Text, int Score);
+// HasAmounts: sidan anger belopp i kronor ihop med deltagare/sammankomst/ledare. Många kommuner har reglerna på en sida
+// och beloppen i ett separat beslut eller en bilaga, och utan belopp kan katalogen inte räkna bidraget.
+internal sealed record PageHit(string Url, string Title, string Text, int Score, bool HasAmounts);
 
 internal sealed record CrawlResult(IReadOnlyList<PageHit> Hits, int PagesVisited);
 
@@ -223,6 +252,13 @@ internal sealed class Options
     public bool SkipCatalog { get; private set; }
     public bool CatalogOnly { get; private set; }
     public bool NoCache { get; private set; }
+    public bool Missing { get; private set; }
+    public bool ScoutOnly { get; private set; }
+    public bool WithoutAmounts { get; private set; }
+
+    // Kommuner som saknas har oftast redan sökts igenom en gång utan träff, så de får en större sidbudget.
+    public int MaxPages => _maxPages ?? (Missing ? 150 : 60);
+    private int? _maxPages;
     public string CacheDir => Path.Combine(OutDir, ".ai-cache");
     public string CatalogPath { get; private set; } = Path.Combine(RepoRoot, "src", "Skojjt.Web", "wwwroot", "data", "aktivitetsbidrag.json");
 
@@ -248,6 +284,10 @@ internal sealed class Options
                 case "--skip-catalog": o.SkipCatalog = true; break;
                 case "--catalog-only": o.CatalogOnly = true; break;
                 case "--no-cache": o.NoCache = true; break;
+                case "--missing": o.Missing = true; break;
+                case "--scout": o.ScoutOnly = true; break;
+                case "--without-amounts": o.WithoutAmounts = true; break;
+                case "--max-pages": o._maxPages = int.Parse(args[++i]); break;
                 case "--catalog": o.CatalogPath = args[++i]; break;
                 case "--parallel": o.Parallel = int.Parse(args[++i]); break;
                 case "--ai-parallel": o.AiParallel = int.Parse(args[++i]); break;
@@ -327,16 +367,26 @@ internal static class SkrList
 
 internal static class Crawler
 {
-    private const int MaxPages = 60;
-    private const int SitemapPages = 40;
-
-    // Ord i länktext/URL som leder mot föreningsbidrag.
+    // Ord i länktext/URL som leder mot föreningsbidrag. URL:er saknar ofta å, ä och ö (t.ex. /lokalt-aktivitetsstod).
+    // Beloppen står ofta i ett eget dokument, t.ex. "Bidragsbelopp 2026" eller "Bidragsbestämmelser".
     private static readonly (string Word, int Weight)[] LinkWords =
     [
-        ("aktivitetsbidrag", 60), ("aktivitetsstöd", 60), ("lok-stöd", 60), ("lokstöd", 60), ("lok", 25),
+        ("aktivitetsbidrag", 60), ("aktivitetsstöd", 60), ("aktivitetsstod", 60), ("lok-stöd", 60), ("lok-stod", 60),
+        ("lokstöd", 60), ("lokstod", 60), ("lok", 25),
         ("föreningsbidrag", 35), ("foreningsbidrag", 35), ("föreningsstöd", 35), ("foreningsstod", 35),
-        ("bidrag", 20), ("stöd", 8), ("förening", 15), ("forening", 15), ("fritid", 10), ("idrott", 6),
+        ("bidragsbelopp", 30), ("bidragsnivå", 30), ("bidragsniva", 30), ("bidragsregler", 30),
+        ("bidragsbestämmelser", 30), ("bidragsbestammelser", 30), ("belopp", 15), ("bestämmelser", 10), ("bestammelser", 10),
+        ("riktlinjer", 10), ("regelverk", 10),
+        ("bidrag", 20), ("stöd", 8), ("stod", 4), ("förening", 15), ("forening", 15), ("fritid", 10), ("idrott", 6),
     ];
+
+    // "9 kr per deltagartillfälle", "75 kronor/sammankomst", och i tabeller omvänt: "Deltagartillfälle 7-20 år 9 kr".
+    private static readonly Regex AmountNearActivity = new(
+        @"\d+(?:[,.]\d+)?\s*(?:kr\b|kronor|:-)[^\n]{0,40}(?:deltagar|sammankomst|ledar|aktivitetstillf|närvaro)"
+        + @"|(?:deltagar|sammankomst|ledar)\w*[^\n\d]{0,40}(?:\d+\s*[-–]\s*\d+\s*år[^\n\d]{0,20})?\d+(?:[,.]\d+)?\s*(?:kr\b|kronor|:-)",
+        RegexOptions.IgnoreCase | RegexOptions.Compiled);
+
+    private static bool HasAmounts(string text) => AmountNearActivity.IsMatch(text);
 
     // Ord i sidtext som tyder på att sidan beskriver aktivitetsbidraget.
     private static readonly (string Word, int Weight)[] PageWords =
@@ -355,7 +405,7 @@ internal static class Crawler
         "/sok.4.html?query=aktivitetsbidrag",
     ];
 
-    public static async Task<CrawlResult> FindAsync(HttpClient http, Kommun kommun, CancellationToken ct)
+    public static async Task<CrawlResult> FindAsync(HttpClient http, Kommun kommun, int maxPages, CancellationToken ct)
     {
         var start = new Uri(kommun.Url);
         var visited = new HashSet<string>();
@@ -364,7 +414,7 @@ internal static class Crawler
         string? rootHost = null;
         Uri? root = null;
         var sitemapTried = false;
-        var budget = MaxPages;
+        var budget = maxPages;
 
         queue.Enqueue((start, 0), 0);
         foreach (var path in SearchPaths)
@@ -374,13 +424,14 @@ internal static class Crawler
         {
             // Vissa webbplatser bygger menyn med JavaScript, så att länkarna saknas i HTML-koden, och på stora
             // webbplatser leder menylänkarna ofta fel. Då ger sitemap direkta länkar till föreningsbidragen.
-            if (root is not null && !sitemapTried && hits.Count == 0 && (queue.Count == 0 || visited.Count >= MaxPages / 2))
+            // Det gäller också när reglerna hittats men inte beloppen, som ofta ligger i ett annat dokument.
+            if (root is not null && !sitemapTried && !hits.Any(h => h.HasAmounts) && (queue.Count == 0 || visited.Count >= maxPages / 2))
             {
                 sitemapTried = true;
                 var sitemapLinks = await GetSitemapLinksAsync(http, root, ct);
                 foreach (var link in sitemapLinks)
                     queue.Enqueue((link, 1), -ScoreLink(link, string.Empty));
-                if (sitemapLinks.Count > 0) budget += SitemapPages;
+                if (sitemapLinks.Count > 0) budget += maxPages * 2 / 3;
             }
             if (queue.Count == 0) break;
 
@@ -420,7 +471,7 @@ internal static class Crawler
             var text = Html.ToText(html);
             var score = ScorePage(text);
             if (score >= 40 && !IsSearchPage(finalUri) && !hits.Any(h => h.Url == finalUri.ToString()))
-                hits.Add(new PageHit(finalUri.ToString(), Html.Title(html), text, score));
+                hits.Add(new PageHit(finalUri.ToString(), Html.Title(html), text, score, HasAmounts(text)));
 
             // Bra träff: sluta leta efter fler.
             if (HasEnoughHits(hits)) break;
@@ -439,10 +490,15 @@ internal static class Crawler
         if (rootHost is null)
             throw new HttpRequestException("Webbplatsen kunde inte nås.");
 
-        return new CrawlResult(hits.OrderByDescending(h => h.Score).Take(3).ToList(), visited.Count);
+        // De tre bästa sidorna, men alltid minst en med belopp om någon hittades; den kan ha lägre poäng än regelsidorna.
+        var selected = hits.OrderByDescending(h => h.Score).Take(3).ToList();
+        if (!selected.Any(h => h.HasAmounts) && hits.Where(h => h.HasAmounts).MaxBy(h => h.Score) is { } withAmounts)
+            selected[^1] = withAmounts;
+        return new CrawlResult(selected, visited.Count);
     }
 
-    private static bool HasEnoughHits(List<PageHit> hits) => hits.Count(h => h.Score >= 90) >= 2;
+    // Bra träff: två sidor med hög poäng, varav minst en med belopp.
+    private static bool HasEnoughHits(List<PageHit> hits) => hits.Count(h => h.Score >= 90) >= 2 && hits.Any(h => h.HasAmounts);
 
     // Sökresultat nämner ordet men innehåller inte reglerna. Andra frågesträngar kan vara riktiga sidor, t.ex. goteborg.se/wps/portal?uri=gbglnk:Aktivitetsbidrag.
     // Täcker t.ex. Sitevision (sv.query), WordPress (?s=) och egna söksidor som /sok?term= eller /search.html?keyword=.
@@ -493,7 +549,7 @@ internal static class Crawler
 
         var text = string.Join("\n\n", selected.OrderBy(p => p.Number).Select(p => $"[Sida {p.Number}]\n{p.Text}"));
         var title = $"{Path.GetFileName(Uri.UnescapeDataString(url.AbsolutePath))}, sidan {pages[0].Number}";
-        return new PageHit($"{url.AbsoluteUri}#page={pages[0].Number}", title, text, pages[0].Score);
+        return new PageHit($"{url.AbsoluteUri}#page={pages[0].Number}", title, text, pages[0].Score, HasAmounts(text));
     }
 
     private static async Task<List<Uri>> GetSitemapLinksAsync(HttpClient http, Uri root, CancellationToken ct)
@@ -604,7 +660,7 @@ internal static class Crawler
         var score = 0;
         foreach (var (word, weight) in PageWords)
             score += Math.Min(3, CountOf(lower, word)) * weight;
-        if (Regex.IsMatch(lower, @"\d+[,.]?\d*\s*(kr|kronor)\b[^\n]{0,40}(deltagare|sammankomst|ledare)")) score += 40;
+        if (HasAmounts(lower)) score += 40;
         return score;
     }
 
@@ -641,7 +697,7 @@ internal static class Report
 
         sb.AppendLine("Källor:");
         foreach (var h in result.Hits)
-            sb.AppendLine($"- [{(string.IsNullOrWhiteSpace(h.Title) ? h.Url : h.Title)}]({h.Url}) (poäng {h.Score})");
+            sb.AppendLine($"- [{(string.IsNullOrWhiteSpace(h.Title) ? h.Url : h.Title)}]({h.Url}) (poäng {h.Score}{(h.HasAmounts ? ", belopp" : string.Empty)})");
         sb.AppendLine();
 
         string? summary = null;

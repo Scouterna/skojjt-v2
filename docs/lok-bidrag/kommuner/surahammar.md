@@ -1,7 +1,7 @@
 ## Surahammar
 
 Webbplats: http://www.surahammar.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 150 sidor besökta
 
 Källor:
 - [Riktlinje och fördelningsmodell för föreningsstöd till idrottsföreningar.pdf, sidan 9](https://surahammar.se/download/18.38bd8d3f18e5f95d6e07bd2/1712138584951/Riktlinje%20och%20f%C3%B6rdelningsmodell%20f%C3%B6r%20f%C3%B6reningsst%C3%B6d%20till%20idrottsf%C3%B6reningar.pdf#page=9) (poäng 140)
@@ -25,14 +25,15 @@ Källor:
 *   Bidragets storlek är proportionellt utefter statligt lokalt aktivitetsstöd, LOK-stödet, för föregående år.
 
 **Ansökan och redovisning**
-*   **Ansökningsperioder:** Grundbidrag, medlemsbidrag och aktivitetsbidrag söks senast 31 januari. Övrigt verksamhetsbidrag är möjligt att söka löpande under hela året.
-*   **Sista ansökningsdag:** 31 januari (för grund-, medlems- och aktivitetsbidrag).
+*   **Ansökningsperioder:** Grundbidrag, medlemsbidrag och aktivitetsbidrag söks senast 31 januari.
+*   **Sista ansökningsdag:** Senast 31 januari.
 *   **Ansökningsansvarig:** Bidragsansökan ska lämnas av föreningsadministratören. Bidragsansökan av flersektionsförening ska sökas av huvudföreningen.
-*   **Redovisningssystem:** Uppgift saknas (Det krävs inlämning av Verksamhetsberättelse, Ekonomisk redovisning med resultat- och balansräkning, Revisionsberättelse och Årsmötesprotokoll).
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas (Bidragets storlek är proportionell mot LOK-stödet).
+*   **Redovisningssystem:** Uppgift saknas (Kräver inlämning av Verksamhetsberättelse, Ekonomisk redovisning med resultat- och balansräkning, Revisionsberättelse, Årsmötesprotokoll).
+*   **Uppföljning:** Beviljade föreningsbidrag följs upp varje år.
+*   **Krav på sammankomst (min/max antal deltagare):** Minst 3 deltagare.
+*   **Krav på sammankomst (minsta längd):** Minst 45 minuter.
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
 *   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas (Aktivitetsbidraget är ett separat bidrag).
-*   **Åldersgränser:** 7–20 år (för deltagare).
-*   **Minsta antal deltagare:** Minst 3 deltagare.
-*   **Minsta längd:** Minst 45 minuter.
+*   **Grundbidrag:** Uppgift saknas (Detta är ett separat bidrag).
+*   **Åldersgränser:** 7–20 år.
 *   **Antal ledare:** Uppgift saknas (Ledaren ska vara utsedd av föreningen).

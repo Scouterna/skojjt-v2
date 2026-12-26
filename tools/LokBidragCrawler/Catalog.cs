@@ -128,16 +128,21 @@ internal static class Catalog
                 RemoveDuplicatedAmounts(extracted);
                 NormalizeAgeAmounts(extracted, namn);
             }
-            if (extracted is null || !HasAmounts(extracted))
+            // Med --without-amounts får en kommun utan post i katalogen en post med bara reglerna. Skojjt visar den med
+            // "Belopp saknas" på sidan Kommunbidrag, men den kan inte väljas i DAK-analysen förrän beloppen fyllts i.
+            var rulesOnly = extracted is not null && !HasAmounts(extracted)
+                && options.WithoutAmounts && HasRules(extracted)
+                && !list.OfType<JsonObject>().Any(e => (string?)e["kommunId"] == kod);
+            if (extracted is null || (!HasAmounts(extracted) && !rulesOnly))
             {
                 skipped++;
                 continue;
             }
 
-            // Källan läggs bara till när sidan gav användbara belopp. Annars är bästa träffen ofta en översikt över
-            // alla bidragstyper (t.ex. Sundsvalls "Bidragstyper") och inte reglerna för aktivitetsbidraget.
+            // Källan läggs bara till när sidan gav användbara belopp (eller regler för en ny post). Annars är bästa träffen ofta
+            // en översikt över alla bidragstyper (t.ex. Sundsvalls "Bidragstyper") och inte reglerna för aktivitetsbidraget.
             var source = BestSource(text);
-            if (source is not null)
+            if (source is not null && !rulesOnly)
             {
                 foreach (var e in list.OfType<JsonObject>().Where(e => (string?)e["kommunId"] == kod && string.IsNullOrWhiteSpace((string?)e["kalla"])))
                 {
@@ -175,12 +180,13 @@ internal static class Catalog
             };
             Merge(entry, extracted);
             var assumed = FillRequired(entry);
-            entry["anmarkning"] = $"Automatiskt insamlat {DateTime.Now:yyyy-MM-dd} av LokBidragCrawler – verifiera mot kommunens webbplats. {assumed}{(string?)extracted["anmarkning"]}".Trim();
+            var missingAmounts = rulesOnly ? "Belopp saknas i underlaget och behöver fyllas i. " : string.Empty;
+            entry["anmarkning"] = $"Automatiskt insamlat {DateTime.Now:yyyy-MM-dd} av LokBidragCrawler – verifiera mot kommunens webbplats. {missingAmounts}{assumed}{(string?)extracted["anmarkning"]}".Trim();
             if (source is not null)
                 entry["kalla"] = source;
             list.Add(entry);
             added++;
-            Console.WriteLine($"Katalog: lade till {entry["namn"]}");
+            Console.WriteLine($"Katalog: lade till {entry["namn"]}{(rulesOnly ? " (utan belopp)" : string.Empty)}");
             if (MaxPerParticipant(entry) is var max and >= SuspiciousPerParticipant)
                 Console.WriteLine($"Katalog: OBS! {entry["namn"]} har {max} kr per deltagare. Kontrollera att beloppet inte gäller per sammankomst.");
         }
@@ -240,17 +246,32 @@ internal static class Catalog
         }
     }
 
-    private static string? FindCode(string namn)
+    // Kommunkoderna som redan har en post i katalogen.
+    public static HashSet<string> ReadCodes(string catalogPath)
     {
-        static string Norm(string s) => Regex.Replace(s, @"\s+(kommun|stad)$", string.Empty, RegexOptions.IgnoreCase).Trim();
+        if (!File.Exists(catalogPath)) return [];
+        var root = JsonNode.Parse(File.ReadAllText(catalogPath))!;
+        return root["kommuner"]!.AsArray().OfType<JsonObject>()
+            .Select(e => (string?)e["kommunId"])
+            .OfType<string>()
+            .ToHashSet();
+    }
+
+    // SKR skriver "Malung-Sälen" med bindestreck, MunicipalityCodes "Malung–Sälen" med tankstreck.
+    public static string? FindCode(string namn)
+    {
+        static string Norm(string s) => Regex.Replace(s.Replace('–', '-'), @"\s+(kommun|stad)$", string.Empty, RegexOptions.IgnoreCase).Trim();
         var n = Norm(namn);
         return MunicipalityCodes.All.FirstOrDefault(m => string.Equals(Norm(m.Name), n, StringComparison.OrdinalIgnoreCase))?.Code;
     }
 
-    // Källan med högst poäng i avsnittets "Källor:"-lista; PDF-länkar har #page=N och öppnas på rätt sida.
+    // Källan med högst poäng i avsnittets "Källor:"-lista, men en källa med belopp går före. Annars blir källan ofta en
+    // översikt som nämner bidraget många gånger, t.ex. Norsjös e-tjänster, medan beloppen står i en bilaga.
+    // PDF-länkar har #page=N och öppnas på rätt sida.
     private static string? BestSource(string text) =>
-        Regex.Matches(text, @"^- \[[^\r\n]*?\]\((https?://\S+?)\)\s*\(poäng (\d+)\)", RegexOptions.Multiline)
-            .OrderByDescending(m => int.Parse(m.Groups[2].Value, CultureInfo.InvariantCulture))
+        Regex.Matches(text, @"^- \[[^\r\n]*?\]\((https?://\S+?)\)\s*\(poäng (\d+)(, belopp)?\)", RegexOptions.Multiline)
+            .OrderByDescending(m => m.Groups[3].Success)
+            .ThenByDescending(m => int.Parse(m.Groups[2].Value, CultureInfo.InvariantCulture))
             .Select(m => m.Groups[1].Value)
             .FirstOrDefault();
 
@@ -264,6 +285,10 @@ internal static class Catalog
         new[] { "beloppPerFlicka", "beloppPerPojke", "beloppPerLedare", "beloppPerSammankomst" }.Any(f => (ReadDecimal(o[f]) ?? 0) > 0)
         || AgeAmounts(o, "aldersBelopp").Any(a => a > 0)
         || AgeAmounts(o, "aldersBeloppPerSammankomst").Any(a => a > 0);
+
+    // Minsta antal deltagare eller minsta längd ur underlaget, inte bara åldrar (som nästan alla sidor om föreningsbidrag nämner).
+    private static bool HasRules(JsonObject o) =>
+        (ReadDecimal(o["minAntalDeltagare"]) ?? 0) > 0 || (ReadDecimal(o["minSammankomstMinuter"]) ?? 0) > 0;
 
     private static List<decimal> AgeAmounts(JsonObject o, string field) =>
         (o[field] as JsonArray ?? []).OfType<JsonObject>().Select(a => ReadDecimal(a["belopp"]) ?? 0).ToList();

@@ -1,56 +1,58 @@
 ## Kristianstad
 
 Webbplats: https://www.kristianstad.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
+- [Bidrag | Kristianstads kommun](https://www.kristianstad.se/upplevaochgora/bidrag.5404.html) (poäng 150)
+- [Aktivitetsstöd, kommunalt | Kristianstads kommun](https://www.kristianstad.se/upplevaochgora/bidrag/aktivitetsstodkommunalt.5405.html) (poäng 105)
 - [Bidragsbestämmelser inom kultur- och fritidsnämndens verksamhetsområde 231013.pdf, sidan 6](https://www.kristianstad.se/download/18.11d4daf818afe5465332768c/1697190981645/Bidragsbest%C3%A4mmelser%20inom%20kultur-%20och%20fritidsn%C3%A4mndens%20verksamhetsomr%C3%A5de%20231013.pdf#page=6) (poäng 80)
-- [Bidragsbestämmelser inom kultur- och fritidsnämndens verksamhetsområde.pdf, sidan 6](https://www.kristianstad.se/download/18.79dfaf611a24fcec1a264e8a/1797600752656/Bidragsbest%C3%A4mmelser%20inom%20kultur-%20och%20fritidsn%C3%A4mndens%20verksamhetsomr%C3%A5de.pdf#page=6) (poäng 80)
-- [Revisionsrapport - Granskning av intern kontroll vid bidragsgivning till föreningar och studieförbund.pdf, sidan 12](https://www.kristianstad.se/download/18.706672e318c6244728521af/1734503529755/Revisionsrapport%20-%20Granskning%20av%20intern%20kontroll%20vid%20bidragsgivning%20till%20f%C3%B6reningar%20och%20studief%C3%B6rbund.pdf#page=12) (poäng 60)
 
-### Kommunalt aktivitetsstöd
+### Kommunalt aktivitetsstöd (LOK-stöd)
 
-**Ändamål**
-Bidraget ska stimulera föreningarnas barn- och ungdomsverksamhet för åldern 7–20 år samt verksamhet för personer med funktionsvariation oavsett ålder. För personer med funktionsvariation måste merparten av deltagarna vid varje enskild sammankomst vara i åldern 7–20 år.
-
-**Villkor**
-*   Föreningen ska uppfylla kraven för bidragsberättigad förening.
-*   Föreningen ska ha minst 10 betalande medlemmar i åldern 7–20 år.
-*   För att beviljas aktivitetsstöd ska föreningen haft minst 15 sammankomster under en redovisningsperiod (redovisningsperiod 1: 1 januari–30 juni, redovisningsperiod 2: 1 juli–31 december).
-*   Undantag gäller för föreningar vars verksamhet är tydligt koncentrerad till respektive halvårsskifte (december-januari och juni-juli); för dessa gäller minst 30 sammankomster på helårsbasis.
+**Belopp per deltagare/sammankomst:**
+*   Beloppet beror på den årligen beslutade budgeten för bidragsformen.
 *   Bidrag ges för varje deltagartillfälle som föreningen registrerar på det digitala närvarokortet.
-*   De redovisade sammankomsterna ska ligga i linje med föreningens verksamhet och idé för barn- och ungdomsverksamhet.
-*   Bidrag ges till verksamhet som bidrar till barns och ungdomars egna aktiva fritid (aktivt utövande eller aktivt skapande).
-*   Varje sammankomst måste ha minst tre bidragsberättigade deltagare utöver ledare.
-*   Bidrag ges för maximalt 30 deltagare per sammankomst och ledare.
-*   Ledaren ska vara minst 13 år (gäller det kalenderår hen fyller år).
-*   En ledare i åldern 13–20 år är också bidragsberättigad.
+*   För sammanhängande aktiviteter (hajker och läger):
+    *   1–6 timmar = 1 deltagartillfälle/person.
+    *   6–24 timmar = 2 deltagartillfällen/person.
+
+**Belopp per ledare:**
+*   Bidrag ges till en och samma förening endast en gång per dag och deltagare. Detta gäller även för ledare i bidragsberättigad ålder.
+
+**Grundbidrag:**
 *   Bidrag ges med en summa per deltagartillfälle, vilken beror på den årligen beslutade budgeten för bidragsformen.
 
-**Sammankomstkrav**
-*   En sammankomst ska vara minst en timme (omklädning får inräknas i tiden).
-*   En gemensam samling med instruktioner innan aktiviteten och en gemensam avslutning är obligatoriskt.
-*   Drop-in verksamhet berättigar inte till bidrag.
-*   Bidrag ges inte till kommersiella arrangemang.
-*   Bidrag ges inte till studiecirklar, lärgrupper och sammankomster under schemalagd skoltid (skoldag räknas kl. 08.00–13.00).
+**Åldersgränser:**
+*   **Barn- och ungdomsverksamhet:** Åldern 7–20 år (från och med det år man fyller 7 år till och med det år man fyller 20 år).
+*   **Ledare:** Ska vara minst 13 år (gäller det kalenderår hen fyller år).
+*   **Funktionsnedsatta:** Verksamhet för personer med funktionsnedsättning oavsett ålder, men merparten av deltagarna vid varje enskild sammankomst ska vara i åldern 7–20 år.
 
-**Ledare**
+**Krav på sammankomst:**
+*   **Min/max antal deltagare:**
+    *   Varje sammankomst måste ha minst tre bidragsberättigade deltagare utöver ledare.
+    *   Bidrag ges för maximalt 30 deltagare per sammankomst och ledare.
+*   **Minsta längd:**
+    *   En sammankomst ska vara minst en timme.
+    *   En gemensam samling med instruktioner innan aktiviteten och en gemensam avslutning är obligatoriskt.
+    *   Drop-in verksamhet, där gemensam samling och avslutning saknas, berättigar inte till bidrag.
+
+**Antal ledare:**
 *   Ledaren ska vara minst 13 år.
-*   En ledare i åldern 13–20 år är bidragsberättigad.
+*   En ledare i åldern 13–20 år är också bidragsberättigad.
 
-**Belopp**
-*   Belopp per deltagare/sammankomst: Uppgift saknas (beror på den årligen beslutade budgeten).
-*   Belopp per ledare: Uppgift saknas.
-*   Grundbidrag: Uppgift saknas.
+**Ansökningsperioder:**
+*   **Redovisningsperiod 2 (1 juli–31 december):** Söks senast 25 februari.
+*   **Redovisningsperiod 1 (1 januari–30 juni):** Söks senast 25 augusti.
 
-**Ansökningsperioder och sista ansökningsdag**
-*   För redovisningsperiod 2 (1 juli–31 december): Söks senast 25 februari.
-*   För redovisningsperiod 1 (1 januari–30 juni): Söks senast 25 augusti.
+**Redovisningssystem:**
+*   Registrering och ansökan görs med kommunens e-tjänst i Rbok.
 
-**Redovisningssystem**
-*   Ansökan görs med kommunens e-tjänst, Aktivitetskort på Nätet.
+**Sista ansökningsdag:**
+*   För redovisningsperiod 2: 25 februari.
+*   För redovisningsperiod 1: 25 augusti.
 
-**Avdrag vid ansökan**
+**Senare ansökningar:**
 *   1–14 dagar: avdrag 5 % av godkänt bidragsbelopp.
 *   15–30 dagar: avdrag 10 % av godkänt bidragsbelopp.
-*   Efter 30 dagar: ansökan behandlas inte.
+*   Efter 30 dagar: behandlas inte ansökan.

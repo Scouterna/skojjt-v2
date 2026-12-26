@@ -1,6 +1,9 @@
 ## Aneby
 
 Webbplats: http://www.aneby.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 150 sidor besökta
 
-_Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
+Källor:
+- [Hälsocenter - Aneby](https://www.aneby.se/sidor/kultur-fritid-och-turism/halsocenter.html) (poäng 40)
+
+Ingen information om aktivitetsbidrag hittades.

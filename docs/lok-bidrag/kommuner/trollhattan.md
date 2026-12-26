@@ -1,7 +1,7 @@
 ## Trollhättan
 
 Webbplats: http://www.trollhattan.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [Riktlinjer föreningsbidrag - Trollhättans stad](https://www.trollhattan.se/startsida/uppleva-och-gora/foreningar-foreningsliv/bidrag-stod-och-elitsponsring/riktlinjer-foreningsbidrag/) (poäng 54)
@@ -14,10 +14,10 @@ Källor:
 *   **Belopp per ledare:** Uppgift saknas.
 *   **Grundbidrag:** Uppgift saknas.
 *   **Åldersgränser:**
-    *   Verksamhetsbidrag: Förening måste ha minst 10 medlemmar i åldrarna 7 – 25 år.
-    *   Ingen lägre gräns för medlemstal och ingen övre åldersgräns när det gäller föreningar för personer med funktionsnedsättningar.
+    *   **Verksamhetsbidrag:** Förening måste ha minst 10 medlemmar i åldrarna 7 – 25 år.
+    *   **Undantag:** Ingen lägre gräns för medlemstal och ingen övre åldersgräns när det gäller föreningar för personer med funktionsnedsättningar.
 *   **Krav på sammankomst:**
-    *   Minst 3 deltagare i åldern 7-25 år som deltagit i en aktivitet minst 60 minuter.
+    *   **Verksamhetsbidrag:** En aktivitet med minst 3 deltagare i åldern 7-25 år som deltagit i en aktivitet minst 60 minuter.
 *   **Antal ledare:** Uppgift saknas.
 *   **Ansökningsperioder:** Ansökan för nästkommande års verksamhet ska ske senast 31 maj.
 *   **Redovisningssystem:** Uppgift saknas.
@@ -41,7 +41,7 @@ Källor:
 *   **Belopp per ledare:** Uppgift saknas.
 *   **Grundbidrag:** Uppgift saknas.
 *   **Åldersgränser:** Uppgift saknas.
-*   **Krav på sammankomst:** För att utgå krävs att föreningen helt svarar för anläggningens drift och underhållskostnader.
+*   **Krav på sammankomst:** Krävs att föreningen helt svarar för anläggningens drift och underhållskostnader.
 *   **Antal ledare:** Uppgift saknas.
 *   **Ansökningsperioder:** För nästkommande verksamhetsår.
 *   **Redovisningssystem:** Uppgift saknas.

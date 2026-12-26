@@ -1,28 +1,44 @@
 ## Nybro
 
 Webbplats: http://www.nybro.se/  
-Insamlat: 2026-12-23, 12 sidor besökta
+Insamlat: 2026-12-24, 25 sidor besökta
 
 Källor:
 - [Nybro kommun » Lokalt aktivitetsbidrag | Föreningsbidrag](https://nybro.se/uppleva-gora/foreningsverksamhet/foreningsbidrag/lokalt-aktivitetsbidrag/) (poäng 148)
 - [Förening - Ansökan om lokalt aktivitetsstöd (LOK) - Nybro kommun](https://minasidor.nybro.se/oversikt/overview/276) (poäng 120)
-- [Nybro kommun » Föreningsbidrag | Föreningar & Föreningsliv](https://nybro.se/uppleva-gora/foreningsverksamhet/foreningsbidrag/) (poäng 40)
+- [Riktlinje-for-bidrag-till-ideella-foreningar.pdf, sidan 9](https://nybro.se/wp-content/uploads/2025/05/Riktlinje-for-bidrag-till-ideella-foreningar.pdf#page=9) (poäng 110)
 
 ### Lokalt aktivitetsbidrag (LOK)
 
-*   **Bidragsberättigade föreningar:** Föreningar som hanteras av samhällsbyggnadsnämnden och som bedriver barn- och ungdomsverksamhet för barn och ungdomar 7-25 år.
-*   **Ansökningsperioder:**
-    *   För perioden 1 januari – 30 juni: Sista ansökningsdatum är 25 augusti det aktuella året.
-    *   För perioden 1 juli – 31 december: Sista ansökningsdatum är 25 februari året därpå.
-*   **Ansökningsprocess:**
-    *   Föreningar anslutna till Riksidrottsförbundet (RF) ansöker via IdrottOnline.
-    *   Övriga föreningar som ej är anslutna till RF ansöker via kommunens boknings- och bidragsystem Interbook GO genom att fylla i det formulär (ansökan) som avser lokalt aktivitetsstöd samt bifoga det underlag kommunen behöver för att handlägga ärendet.
-*   **Redovisningssystem:**
-    *   För övriga föreningar: Interbook GO.
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
+**Bidragsberättigade föreningar:**
+*   Föreningar som bedriver barn- och ungdomsverksamhet.
+*   Föreningar måste vara anslutna till Riksidrottsförbundet (RF) eller ansöka via kommunens boknings- och bidragsystem Interbook GO.
+
+**Åldersgränser:**
+*   **Deltagare:** 7–25 år. För deltagare med funktionsnedsättning finns ingen övre åldersgräns.
+*   **Ledare:** Aktiviteten ska ledas av en ledare som har fyllt 13 år. Deltagarstöd utgår även för ledare som fyllt 13 år och högst 25 år.
+
+**Krav på sammankomst:**
+*   **Min/max antal deltagare:** Minst 3 aktiva deltagare.
+*   **Minsta längd:** Minst 60 minuter.
+*   **Antal godkända sammankomster:** Minst 10 godkända sammankomster för varje period.
+*   **Krav på aktivitet:** Aktiviteten ska ha gemensam samling och avslutning.
+
+**Belopp:**
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas (Bidraget utgår med en summa per stödberättigad aktivitet, men specifika belopp per deltagare/sammankomst saknas).
 *   **Belopp per ledare:** Uppgift saknas.
 *   **Grundbidrag:** Uppgift saknas.
-*   **Åldersgränser:** 7-25 år.
-*   **Krav på sammankomst (min/max antal deltagare, minsta längd):** Uppgift saknas.
-*   **Antal ledare:** Uppgift saknas.
-*   **Sista ansökningsdag:** Se ovan (beroende på period).
+
+**Antal ledare:**
+*   Minst 1 ledare.
+
+**Ansökningsperioder:**
+*   **Period 1 januari – 30 juni:** Sista ansökningsdag är 25 augusti.
+*   **Period 1 juli – 31 december:** Sista ansökningsdag är 25 februari.
+
+**Redovisningssystem:**
+*   **RF-ansökande:** IdrottOnline.
+*   **Övriga föreningar:** Interbook GO.
+
+**Utbetalning:**
+*   Utbetalning sker under april och oktober månad, eller senare så snart kommunen mottagit efterfrågade årsmöteshandlingar.

@@ -1,7 +1,7 @@
 ## Strömstad
 
 Webbplats: http://www.stromstad.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [Kultur- och fritidsbidrag till föreningar - Strömstad](https://www.stromstad.se/upplevaochgora/foreningarforeningsliv/kulturochfritidsbidragtillforeningar.4.38084632163626cc4502b40c.html) (poäng 75)

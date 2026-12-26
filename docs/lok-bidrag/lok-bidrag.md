@@ -76,12 +76,12 @@ Att underlätta för föreningar att anordna egen utbildning, alternativt att ak
 ## Alingsås
 
 Webbplats: http://www.alingsas.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [Driva förening - Alingsås kommun](https://www.alingsas.se/uppleva-och-gora/foreningsliv/driva-forening/) (poäng 40)
 
-### Aktivitetsbidrag (Kommunala aktivitetsbidraget)
+### Verksamhetsbidrag (kommunala aktivitetsbidraget)
 
 *   **Belopp per deltagare/sammankomst:** Uppgift saknas
 *   **Belopp per ledare:** Uppgift saknas
@@ -92,8 +92,9 @@ Källor:
 *   **Ansökningsperioder:**
     *   För aktiviteter genomförda mellan 1 juli – 31 december 2025 (HT 2025): 1 januari – 25 februari 2026
     *   För aktiviteter genomförda mellan 1 januari – 30 juni 2026 (VT 2026): 1 juli – 25 augusti 2026
+    *   För aktiviteter som täcks av "Verksamhetsbidrag (kommunala aktivitetsbidraget)" (generellt): 1 januari – 25 februari 2026 och 1 juli – 25 augusti 2026 (beroende på period).
 *   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** Varierar beroende på period (se ovan)
+*   **Sista ansökningsdag:** 25 februari 2026 (för HT 2025) och 25 augusti 2026 (för VT 2026).
 
 ---
 
@@ -128,16 +129,19 @@ Källor:
 ## Aneby
 
 Webbplats: http://www.aneby.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 150 sidor besökta
 
-_Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
+Källor:
+- [Hälsocenter - Aneby](https://www.aneby.se/sidor/kultur-fritid-och-turism/halsocenter.html) (poäng 40)
+
+Ingen information om aktivitetsbidrag hittades.
 
 ---
 
 ## Arboga
 
 Webbplats: http://www.arboga.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 150 sidor besökta
 
 _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 
@@ -146,7 +150,7 @@ _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 ## Arjeplog
 
 Webbplats: http://www.arjeplog.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 242 sidor besökta
 
 _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 
@@ -155,7 +159,7 @@ _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 ## Arvidsjaur
 
 Webbplats: http://www.arvidsjaur.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [Folkhälsoveckan 2026 - Arvidsjaurs Kommun](https://arvidsjaur.se/kulturfritid/evenemang/evenemang/folkhalsoveckan2026.5017.html) (poäng 40)
@@ -167,7 +171,7 @@ Ingen information om aktivitetsbidrag hittades.
 ## Arvika
 
 Webbplats: http://www.arvika.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 
@@ -176,79 +180,43 @@ _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 ## Askersund
 
 Webbplats: http://www.askersund.se/  
-Insamlat: 2026-12-23, 41 sidor besökta
+Insamlat: 2026-12-24, 77 sidor besökta
 
 Källor:
-- [Bidrag och stöd till civilsamhället - Askersunds kommun](https://www.askersund.se/uppleva--gora/foreningar-foreningsliv/bidrag-och-stod-till-civilsamhallet) (poäng 90)
-- [Bidrag och stöd till civilsamhället - Askersunds kommun](https://www.askersund.se/uppleva--gora/foreningar-foreningsliv/bidrag-och-stod-till-civilsamhallet.printable) (poäng 90)
-- [Ansökan_aktivitetsstöd_VT25.pdf, sidan 1](https://www.askersund.se/download/18.38363f0d1987361787e313d/1754553871646/Ans%C3%B6kan_aktivitetsst%C3%B6d_VT25.pdf#page=1) (poäng 80)
+- [Bidragsbelopp - Bidrag och stöd till civilsamhället rev. 2025-06-12_.pdf, sidan 1](https://www.askersund.se/download/18.38363f0d1987361787e33ba/1754567718512/Bidragsbelopp%20-%20Bidrag%20och%20st%C3%B6d%20till%20civilsamh%C3%A4llet%20rev.%202025-06-12_.pdf#page=1) (poäng 170)
+- [Bidragsbelopp - Bidrag och stöd till civilsamhället 240401.pdf, sidan 1](https://www.askersund.se/download/18.63343b5e18e5f9bfc10b843/1712051405489/Bidragsbelopp%20-%20Bidrag%20och%20st%C3%B6d%20till%20civilsamh%C3%A4llet%20240401.pdf#page=1) (poäng 170)
 
-## Aktivitetsbidrag
+### Aktivitetsbidrag
 
-### Belopp per deltagare/sammankomst
-*   **7-12 år:** Fastställt belopp gäller.
-*   **13-21 år:** Unga medlemmar premieras med högre bidrag.
-*   **Belopp per deltagare/sammankomst (specifikt):** Uppgift saknas (Det anges att det finns ett fastställt belopp per deltagare, men det exakta beloppet saknas i textutdraget).
-
-### Belopp per ledare
-*   **Lägerbidrag:** Bidrag utgår för en ledare per sju deltagare.
-*   **Belopp per ledare (specifikt):** Uppgift saknas.
-
-### Grundbidrag
-*   **Belopp:** Uppgift saknas.
-*   **Grundbidrag:** Grundbidraget baseras på antalet medlemmar mellan 7–21 år.
-
-### Åldersgränser
-*   **Aktivitetsbidrag:** Bidrag beviljas deltagare från det kalenderår de uppnår åldern.
-*   **Grundbidrag:** Baseras på medlemmar mellan 7–21 år.
-*   **Lägerbidrag:** För åldern 7–21 år.
-*   **Sommarlovsbidrag:** Aktiviteterna ska vara öppna för alla barn i kommunen i åldrarna 7–15 år.
-
-### Krav på sammankomst
-*   **Lägerbidrag:** Ett läger omfattas av minst två dagar och högst 14 dagar.
-*   **Aktivitetsbidrag:** Det finns en tabell för "Sammankomster" och "Deltagartillfällen" men inga specifika min/max krav på antal deltagare eller längd anges utöver det som syns i formuläret.
-
-### Antal ledare
-*   **Lägerbidrag:** För en ledare per sju deltagare.
-
-### Ansökningsperioder
-*   **Aktivitetsbidrag (VT):** För perioden 2025-01-01-2025-06-30.
-*   **Aktivitetsbidrag (Generellt):** Aktiviteter för januari-juni, 25 augusti, aktiviteter juli-december, 25 februari.
-
-### Redovisningssystem
-*   **Redovisning:** Redovisning ska skickas in senast en månad efter genomförande (gäller Invånarinitiativ).
-*   **Redovisning (Sommarlovsbidrag):** Redovisas efter genomförd aktivitet.
-
-### Sista ansökningsdag
-*   **Aktivitetsbidrag (VT):** 25 augusti 2025.
-*   **Aktivitetsbidrag (Generellt):** Aktiviteter för januari-juni, 25 augusti, aktiviteter juli-december, 25 februari.
-
-***
-
-**Sammanfattning av det specifika "Aktivitetsbidraget" (baserat på PDF-utdraget):**
-
-*   **Kan söka:** Förening med verksamhet för barn/unga 7-21 år.
-*   **Belopp per deltagare/sammankomst:** Fastställt belopp per deltagare (detaljerad uppdelning per åldersgrupp finns i formuläret men belopp saknas).
+*   **Belopp per deltagare/sammankomst:**
+    *   Generellt: 50 kronor/sammankomst.
+    *   För medlemmar i åldern 13–21 år: 3 kronor extra/deltagartillfälle.
 *   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas.
-*   **Åldersgränser:** 7–21 år.
-*   **Krav på sammankomst:** Uppgift saknas.
+*   **Grundbidrag:**
+    *   Generellt: 40 kronor/medlem.
+    *   För medlemmar i åldern 13–21 år: 50 kronor/medlem.
+*   **Åldersgränser:** 13–21 år (för extra bidrag vid aktivitetsbidrag och högre grundbidrag).
+*   **Krav på sammankomst:**
+    *   Min/max antal deltagare: Uppgift saknas.
+    *   Minsta längd: Uppgift saknas.
 *   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:** Aktiviteter för januari-juni, 25 augusti, aktiviteter juli-december, 25 februari.
+*   **Ansökningsperioder:** Uppgift saknas.
 *   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:** För VT (2025-01-01-2025-06-30) är sista ansökningsdag 25 augusti 2025.
+*   **Sista ansökningsdag:** Uppgift saknas.
 
 ---
 
 ## Avesta
 
 Webbplats: http://www.avesta.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [Aktivitetsstöd](https://www.avesta.se/naringsliv-och-arbete/aktiviteter-och-natverk/folkare-landsbygsforum/aktivitetsstod/) (poäng 45)
+- [Aktivitetsstöd](https://www.avesta.se/naringsliv-och-arbete/aktiviteter-och-natverk/folkare-landsbygsforum/aktivitetsstod/?lattlast=) (poäng 45)
+- [Aktivitetsstöd](https://avesta.se/naringsliv-och-arbete/aktiviteter-och-natverk/folkare-landsbygsforum/aktivitetsstod/) (poäng 45)
 
-### Aktivitetsstöd
+### Aktivitetsbidrag/LOK-stöd (Lokalt Aktivitetsstöd)
 
 *   **Belopp per deltagare/sammankomst:** Uppgift saknas
 *   **Belopp per ledare:** Uppgift saknas
@@ -256,77 +224,46 @@ Källor:
 *   **Åldersgränser:** Uppgift saknas
 *   **Krav på sammankomst (min/max antal deltagare, minsta längd):** Uppgift saknas
 *   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** Kan sökas löpande under hela året.
-*   **Redovisningssystem:** Uppgift saknas (Det finns en "Redovisningsblankett" att ladda ner).
+*   **Ansökningsperioder:** Kan sökas löpande under hela året
+*   **Redovisningssystem:** Uppgift saknas (Det finns en "Redovisningsblankett" att ladda ner)
 *   **Sista ansökningsdag:** Uppgift saknas
 
-**Övriga regler och krav:**
+**Viktiga villkor och information:**
 
 *   **Sökande:** Endast föreningar.
-*   **Maximalt bidrag:** Kan inte överstiga 15 000 kr.
-*   **Förtur:** Föreningar som anger egen ekonomisk insats samt ideell arbetsinsats (när så är möjligt) har förtur.
-*   **Aktivitetens syfte:** Måste bidra till att stärka ortens eller byns lokala utveckling och attraktivitet.
-*   **Godkända områden (kriterier):**
-    *   utveckla näringslivet
-    *   utveckla verksamhet
-    *   utveckla boendemiljön
-    *   stärka lokal service
-    *   stärka utvecklingsgrupp / förening
-    *   utveckla verksamhet i allmän samlingslokal
-    *   stärka lokal kultur
-    *   stärka natur och kulturvärden
-    *   utveckla ungdomsaktivitet
-*   **Ej tillåtet:**
-    *   Energiomställning i allmänna samlingslokaler (hänvisning till statsstöd).
-    *   Ordinarie underhållsarbete i allmänna samlingslokaler.
-    *   Inköp av fastighet.
-    *   Enskilda evenemang som inte utgör start av ny verksamhet.
-*   **Tidsramar:**
-    *   Aktivitets löptid: Maximerad till 6 månader från beslut.
-    *   Redovisning: Senast 2 månader efter aktivitetsslut.
-    *   Förskott: Möjlighet till förskott av beslutat bidrag.
-*   **Ansökan:** Skickas till Avesta kommun, Kommunkansliet, Landsbygdsutveckling/Anders Åkerström, 774 81 Avesta eller via mejl: tillvaxt@avesta.se.
+*   **Syfte:** Aktiviteten ska bidra till att stärka ortens eller byns lokala utveckling och attraktivitet.
+*   **Stödets maxbelopp:** Kan inte överstiga 15 000 kr.
+*   **Förtur:** Föreningar som anger egen ekonomisk insats, samt ideell arbetsinsats (när så är möjligt) har förtur.
+*   **Aktivitetslöptid:** Maximerad till 6 månader från beslut.
+*   **Redovisning:** Senast 2 månader efter aktivitetsslut.
+*   **Ansökan skickas till:** Avesta kommun, Kommunkansliet, Landsbygdsutveckling/Anders Åkerström, 774 81 Avesta eller via e-post: tillvaxt@avesta.se.
 
 ---
 
 ## Bengtsfors
 
 Webbplats: http://www.bengtsfors.se/  
-Insamlat: 2026-12-23, 22 sidor besökta
+Insamlat: 2026-12-24, 90 sidor besökta
 
 Källor:
+- [Bidrag | Bengtsfors kommun](https://www.bengtsfors.se/uppleva-och-gora/foreningar-och-foreningsliv/bidrag) (poäng 240)
 - [Ansökan om aktivitetsstöd.pdf, sidan 1](https://www.bengtsfors.se/download/18.246b38f919afcba33e22552e/1768837131766/Ans%C3%B6kan%20om%20aktivitetsst%C3%B6d.pdf#page=1) (poäng 100)
 
-### Krav för ansökan
+### Aktivitetsstöd till barn- och ungdomsverksamhet
 
-*   **Årshandlingar:** Krävs för att söka aktivitetsbidrag.
-*   **Verksamhetsbegränsning:** Aktivitetsbidrag kan inte sökas för verksamhet som går genom studieförbund.
-
-### Krav på sammankomster
-
-*   **Minsta antal deltagare:** Minst 3 deltagare/sammankomst.
-*   **Minsta längd:** Minst en timme.
-*   **Anteckning:** Samma deltagare får bara antecknas i en sammankomst/dag och förening.
-*   **Bevis:** Bifoga närvarokort.
-
-### Ansökningsperioder och tidsfrister
-
-*   **Period 1 (1 juli - 31 december):** Sista inlämningsdatum är 25 februari.
-*   **Period 2 (1 januari - 30 juni):** Sista inlämningsdatum är 25 augusti.
-
-***
-
-**Följande information saknas i texten:**
-
-*   Belopp per deltagare/sammankomst (per ålder och kön): Uppgift saknas
-*   Belopp per ledare: Uppgift saknas
-*   Grundbidrag: Uppgift saknas
-*   Åldersgränser: 5-25 år (för medlemmar som ska räknas)
-*   Krav på sammankomst (min/max antal deltagare, minsta längd): Minst 3 deltagare, minst en timme.
-*   Antal ledare: Uppgift saknas
-*   Ansökningsperioder: Period 1 (1 juli-31 december) och Period 2 (1 januari-30 juni).
-*   Redovisningssystem: Uppgift saknas
-*   Sista ansökningsdag: För period 1: 25 februari; För period 2: 25 augusti.
+*   **Belopp per deltagare/sammankomst:** 55 kronor per sammankomst för barn och ungdomar i åldersgrupperna 5-25 år.
+*   **Belopp per ledare:** Uppgift saknas.
+*   **Grundbidrag:** Uppgift saknas.
+*   **Åldersgränser:** 5-25 år.
+*   **Krav på sammankomst:** Minst 3 deltagare. Ska pågå i minst 60 minuter och innehålla gemensam samling och avslutning.
+*   **Antal ledare:** Uppgift saknas.
+*   **Ansökningsperioder:**
+    *   Period 1: 1 juli-31 december
+    *   Period 2: 1 januari-30 juni
+*   **Redovisningssystem:** Uppgift saknas.
+*   **Sista ansökningsdag:**
+    *   Period 1: 25 februari
+    *   Period 2: 25 augusti
 
 ---
 
@@ -362,7 +299,7 @@ Källor:
 ## Bjurholm
 
 Webbplats: http://www.bjurholm.se/  
-Insamlat: 2026-12-23, 13 sidor besökta
+Insamlat: 2026-12-24, 179 sidor besökta
 
 Källor:
 - [Riktlinjer stöd ersättningar och bidrag till föreningar.pdf, sidan 5](https://www.bjurholm.se/download/18.7b2c87d2177df3160a61d1/1614771398813/Riktlinjer%20st%C3%B6d%20ers%C3%A4ttningar%20och%20bidrag%20till%20f%C3%B6reningar.pdf#page=5) (poäng 118)
@@ -382,7 +319,11 @@ Källor:
 
 **Sammanfattning:**
 Kommunen anger att det **inte finns något kommunalt aktivitetsstöd** till föreningar.
-Statligt lokalt aktivitetsstöd (LOK-stöd) kan sökas av alla idrottsföreningar som bedriver verksamhet för deltagare i åldern 7–25 år. Detta stöd söks via riksidrottsförbundet.
+Statligt lokalt aktivitetsstöd (LOK-stöd) kan sökas av alla idrottsföreningar som bedriver verksamhet för deltagare i åldern 7–25 år, och detta ska sökas via riksidrottsförbundet.
+
+***
+
+*Notera: Texten beskriver även "Lokalbidrag" och "Kulturpeng", men dessa är inte det specifika "kommunala aktivitetsbidrag/LOK-stöd" som efterfrågas, och informationen om dessa bidrag är separat presenterad.*
 
 ---
 
@@ -508,34 +449,64 @@ Källor:
 ## Boden
 
 Webbplats: http://www.boden.se/  
-Insamlat: 2026-12-23, 58 sidor besökta
+Insamlat: 2026-12-24, 226 sidor besökta
 
 Källor:
+- [Regler och riktlinjer för föreningstöd och stipendier 2026.pdf, sidan 24](https://boden.se/download/18.3f55a43d19b2bd455d06f8af/1767950472232/Regler%20och%20riktlinjer%20fo%CC%88r%20fo%CC%88reningsto%CC%88d%20och%20stipendier%202026.pdf#page=24) (poäng 110)
 - [Ansök om föreningsstöd - boden.se](https://boden.se/steg-for-steg-guider/ansok-om-foreningsstod) (poäng 95)
 
-### Lokalt aktivitetsstöd (LOK-stöd)
+### Lokalt aktivitetsstöd för barn och ungdomsaktiviteter
 
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas
+*   **Belopp per deltagare/sammankomst:**
+    *   Ungdomar 7–25 år: 5 kr
+    *   Personer med funktionsvariationer: 12 kr
 *   **Belopp per ledare:** Uppgift saknas
 *   **Grundbidrag:** Uppgift saknas
-*   **Åldersgränser:** Barn och ungdomar, personer med funktionsvariationer
-*   **Krav på sammankomst (min/max antal deltagare, minsta längd):** Uppgift saknas
-*   **Antal ledare:** Uppgift saknas
+*   **Åldersgränser:** 7–25 år (för ungdomar) och/eller personer med funktionsvariationer (oavsett ålder).
+*   **Krav på sammankomst:**
+    *   Minst antal deltagare: minst 3
+    *   Minsta längd: minst 60 minuter
+    *   Krav på start/slut: Ska ha ledarledd start samt avslut (t.ex. dragning av närvarande medlemmar).
+    *   Max deltagare: max 30 deltagare per tillfälle och dygn.
+*   **Antal ledare:** Ledare ska vara 13 år eller äldre, men minst en ansvarig måste vara minst 18 år eller äldre på plats.
 *   **Ansökningsperioder:**
-    *   Lokalt aktivitetsstöd för barn och ungdomsaktiviteter: 25 februari och 25 augusti
-    *   Lokalt aktivitetsstöd för föreningar med personer med funktionsvariationer: 25 februari och 25 augusti
-*   **Redovisningssystem:** Uppgift saknas (Redovisning av andra stöd kan krävas)
-*   **Sista ansökningsdag:** 25 februari och 25 augusti (för respektive stöd)
+    *   Hösttermin: Sista ansökningsdag är 25 februari.
+    *   Vårtermin: Sista ansökningsdag är 25 augusti.
+*   **Redovisningssystem:** Uppgift saknas (Kontroll sker dels av SISU och av kultur-, fritids- och ungdomsavdelningen).
+*   **Sista ansökningsdag:** 25 februari (hösttermin) och 25 augusti (vårtermin).
+
+### Lokalt aktivitetsstöd för föreningar med personer med funktionsvariationer
+
+*   **Belopp per deltagare/sammankomst:**
+    *   Grundstöd: 1 000 kr
+    *   Stöd per medlem: 6 kr
+    *   Stöd per medlem i Funktionsrätt Boden: 2 kr
+    *   Stöd per aktivitet: 12 kr
+*   **Belopp per ledare:** Uppgift saknas
+*   **Grundbidrag:** 1 000 kr (Grundstöd)
+*   **Åldersgränser:** För personer med funktionsvariationer.
+*   **Krav på sammankomst:**
+    *   Minst antal deltagare: minst 3
+    *   Minsta längd: minst 60 minuter
+    *   Krav på start/slut: Ska ha ledarledd start samt avslut (t.ex. dragning av närvarande medlemmar).
+    *   Max deltagare: max 30 deltagare per tillfälle och dygn.
+*   **Antal ledare:** Ledare ska vara 13 år eller äldre, men minst en ansvarig måste vara minst 18 år eller äldre på plats.
+*   **Ansökningsperioder:**
+    *   Hösttermin: Sista ansökningsdag är 25 februari.
+    *   Vårtermin: Sista ansökningsdag är 25 augusti.
+*   **Redovisningssystem:** Uppgift saknas.
+*   **Sista ansökningsdag:** 25 februari (hösttermin) och 25 augusti (vårtermin).
 
 ---
 
 ## Bollebygd
 
 Webbplats: http://www.bollebygd.se/  
-Insamlat: 2026-12-23, 23 sidor besökta
+Insamlat: 2026-12-24, 150 sidor besökta
 
 Källor:
 - [Avgifter för insatser inom äldreomsorg och funktionsstöd | Bollebygd](https://www.bollebygd.se/omsorg-och-stod/avgifter-for-insatser-inom-aldreomsorg-och-funktionsstod) (poäng 40)
+- [Avgifter för insatser inom äldreomsorg och funktionsstöd | Bollebygd](https://www.bollebygd.se/omsorg-och-stod/avgifter-for-insatser-inom-aldreomsorg-och-funktionsstod?open.12_347ec7b119d249f7e753da5=true) (poäng 40)
 
 Ingen information om aktivitetsbidrag hittades.
 
@@ -595,85 +566,87 @@ Källor:
 ## Borgholm
 
 Webbplats: http://www.borgholm.se/  
-Insamlat: 2026-12-23, 11 sidor besökta
+Insamlat: 2026-12-24, 52 sidor besökta
 
 Källor:
 - [Föreningsbidrag - Borgholms kommun](https://www.borgholm.se/foreningsbidrag/) (poäng 150)
 - [Riktlinjer-for-bidrag-till-foreningar.pdf, sidan 10](https://www.borgholm.se/wp-content/uploads/2024/01/Riktlinjer-for-bidrag-till-foreningar.pdf#page=10) (poäng 150)
-- [Föreningsbidrag](https://service.borgholm.se/KLF_forening) (poäng 70)
+- [Protokoll-kommunstyrelsens-kultur-och-fritidsutskott-2023-11-28.pdf, sidan 6](https://www.borgholm.se/wp-content/uploads/2023/12/Protokoll-kommunstyrelsens-kultur-och-fritidsutskott-2023-11-28.pdf#page=6) (poäng 85)
 
-### Lokalt aktivitetsstöd för barn och ungdomar
+### Lokalt aktivitetsstöd för barn i åldersgruppen 2 till 5 år
 
-*   **Belopp per deltagare/sammankomst:** Bidragets storlek beslutas årligen utifrån kultur- och fritidsutskottets budgetförutsättningar. (Inga specifika belopp per ålder/kön anges).
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas.
-*   **Åldersgränser:** Utgår till åldersgruppen 7 - 25 år.
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas
+*   **Belopp per ledare:** Uppgift saknas
+*   **Grundbidrag:** Uppgift saknas
+*   **Åldersgränser:** 2 till 5 år
+*   **Krav på sammankomst:** Måste vara ledarledda, bestå av minst 5 deltagare och vara öppna för alla.
+*   **Antal ledare:** Uppgift saknas
+*   **Ansökningsperioder:** Uppgift saknas
+*   **Redovisningssystem:** Uppgift saknas
+*   **Sista ansökningsdag:** 10 november 2026
+
+### Lokalt aktivitetsstöd för ungdomar (7–25 år)
+
+*   **Belopp per deltagare/sammankomst:** Bidraget utbetalas per sammankomst, storleken bestäms årligen utifrån kultur- och fritidsutskottets budgetförutsättningar.
+*   **Belopp per ledare:** Uppgift saknas
+*   **Grundbidrag:** Uppgift saknas
+*   **Åldersgränser:** 7 till 25 år
 *   **Krav på sammankomst:** Sammankomsten ska uppfylla alla de krav som gäller för erhållande av statligt lokalt aktivitetsstöd.
-*   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:** 1 mars och 1 september.
-*   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:** 1 mars och 1 september.
-
-***
-
-### Aktivitetstöd för barn i åldersgruppen 2 till 5 år
-
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas.
-*   **Åldersgränser:** Åldersgruppen 2 till 5 år.
-*   **Krav på sammankomst:** Aktiviteterna ska vara ledarledda och bestå av minst fem deltagare och vara öppna för alla.
-*   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:** Uppgift saknas (Sista ansökningsdag anges för 2026).
-*   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:** 10 november 2026.
+*   **Antal ledare:** Uppgift saknas
+*   **Ansökningsperioder:** 1 mars och 1 september
+*   **Redovisningssystem:** Uppgift saknas
+*   **Sista ansökningsdag:** 1 mars och 1 september
 
 ---
 
 ## Borlänge
 
 Webbplats: http://www.borlange.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [Bidragskriterier omsorgsnämnden - föreningsbidrag (2021).pdf, sidan 2](https://www.borlange.se/download/18.7f7dcf6017a7843e37d2a7c6/1629271774002/Bidragskriterier%20omsorgsn%C3%A4mnden%20-%20f%C3%B6reningsbidrag%20(2021).pdf#page=2) (poäng 90)
 
 ### Aktivitetsbidrag
 
-*   **Belopp per deltagare/sammankomst:** Bidraget grundar sig på ett vägningstal baserat på antalet sammankomster.
-    *   Antal sammankomster 1-10: Vägningstal 5
-    *   Antal sammankomster 11-20: Vägningstal 15
-    *   Antal sammankomster 21-30: Vägningstal 25
-    *   Antal sammankomster 31-40: Vägningstal 35
-    *   Antal sammankomster 41-50: Vägningstal 45
-    *   Antal sammankomster 51-60: Vägningstal 55
-    *   Antal sammankomster 61-70: Vägningstal 65
-    *   Antal sammankomster 71-80: Vägningstal 75
-    *   Antal sammankomster 81-90: Vägningstal 85
-    *   Antal sammankomster 91-100: Vägningstal 95
-    *   Antal sammankomster 101-105: Vägningstal 105
-*   **Belopp per ledare:** 2000 kr/frivilligombud (för väntjänstbidrag).
+*   **Grund för bidrag:** Aktiviteten grundar sig på antalet sammankomster per kriterium.
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas (Bidraget beräknas utifrån grundbelopp * vägningstal baserat på antal sammankomster).
+*   **Belopp per ledare:** Uppgift saknas.
 *   **Grundbidrag:** Grundbelopp * vägningstal (för antal sammankomster).
-*   **Åldersgränser:** Uppgift saknas (men väntjänstbidrag är för föreningar med målgruppen äldre).
+*   **Åldersgränser:** Uppgift saknas.
 *   **Krav på sammankomst:**
-    *   Minsta antal deltagare: Uppgift saknas.
-    *   Minsta längd: Uppgift saknas.
-    *   Maximala antal deltagare: Uppgift saknas.
-*   **Antal ledare:** Uppgift saknas (men väntjänstbidrag baseras på antal frivilligombud).
+    *   **Min/max antal deltagare:** Uppgift saknas.
+    *   **Minsta längd:** Uppgift saknas.
+    *   **Antal ledare:** Uppgift saknas.
 *   **Ansökningsperioder:** Uppgift saknas.
 *   **Redovisningssystem:** Kommunen tillhandahåller ett dokument för redovisning av aktiviteter och sammankomster.
 *   **Sista ansökningsdag:** Uppgift saknas.
 
-***
+**Detaljerad information om aktivitetsbidraget:**
 
-### Övriga bidrag (för kontext)
+*   **Kriterier:** Bidrag utdelas per kriterium. De finns följande kriterier:
+    *   **Kriterium 1 (Möten och sammankomster utifrån föreningens målsättning):** Aktiviteter huvudsakligen avsedda för föreningens medlemmar (t.ex. social gemenskap, fritidsverksamheter, föreläsningar, fortbildning, utflykter).
+    *   **Kriterium 2 (Externa aktiviteter och informationsspridning):** Aktiviteter avsedda för allmänheten (t.ex. social gemenskap, fritidsverksamheter, föreläsningar, utflykter, information, utbildning, remissinstans).
+    *   **Kriterium 3 (Uppsökande arbete):** Aktiviteter som möjliggör enskilda stöd (t.ex. kontaktpersoner för specifika funktionsnedsättningar, besök på sjukhus/boenden).
+    *   **Kriterium 4 (Folkhälsa):** Aktiviteter på området folkhälsa som riktar sig till medlemmar och/eller allmänheten.
+*   **Beräkning:** Bidraget utbetalas utifrån grundbelopp * vägningstal (baserat på antal sammankomster).
+*   **Vägningstal för sammankomster:**
+    *   1-10 sammankomster: 5
+    *   11-20 sammankomster: 15
+    *   21-30 sammankomster: 25
+    *   31-40 sammankomster: 35
+    *   41-50 sammankomster: 45
+    *   51-60 sammankomster: 55
+    *   61-70 sammankomster: 65
+    *   71-80 sammankomster: 75
+    *   81-90 sammankomster: 85
+    *   91-100 sammankomster: 95
+    *   101-105 sammankomster: Uppgift saknas.
 
-*   **Verksamhetsbidrag:** Grundbelopp * vägningstal (för antal medlemmar).
-*   **Administrationsbidrag:** Grundbelopp * vägningstal (för antal medlemmar).
-*   **Väntjänstbidrag:** Grundbelopp * vägningstal (för antal sammankomster).
-*   **Hyresbidrag:**
-    *   Handikappföreningar: Max 90 %, dock högst 500 000 kr.
-    *   Pensionärsföreningar: Max 60 %.
+**Väntjänstbidrag (för äldre):**
+
+*   **Grund:** Bidrag fås utifrån antal frivilligombud.
+*   **Belopp:** 2000 kr/frivilligombud.
 
 ---
 
@@ -713,58 +686,55 @@ Källor:
 ## Botkyrka
 
 Webbplats: http://www.botkyrka.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [Regler för föreningsbidrag.pdf, sidan 12](https://www.botkyrka.se/download/18.19ee726a174ba2ded9a22f1/1601030825812/Regler%20f%C3%B6r%20f%C3%B6reningsbidrag.pdf#page=12) (poäng 70)
-- [Bidrag till föreningar - Botkyrka kommun - Botkyrka kommun](https://www.botkyrka.se/uppleva-och-gora/stipendier-och-stod/bidrag-till-foreningar) (poäng 60)
-- [Bidrag till föreningar - Botkyrka kommun - Botkyrka kommun](https://www.botkyrka.se/uppleva-och-gora/foreningar-och-studieforbund/bidrag-till-foreningar) (poäng 60)
+- [Bidragsregler för ideella föreningar i Botkyrka kommun.PDF, sidan 7](https://www.botkyrka.se/download/18.4ad2e83a18a8d34141117ade/1735920581111/Bidragsregler%20f%C3%B6r%20ideella%20f%C3%B6reningar%20i%20Botkyrka%20kommun.PDF#page=7) (poäng 70)
+- [Beloppsgränser kontering och momsbegränsningar vid representation.PDF, sidan 3](https://www.botkyrka.se/download/18.71508414199c8f2c47a4bf64/1761060596056/Beloppsgr%C3%A4nser%20kontering%20och%20momsbegr%C3%A4nsningar%20vid%20representation.PDF#page=3) (poäng 40)
+
+Här är en sammanfattning av reglerna för kommunens aktivitetsbidrag baserat på den tillhandahållna texten:
 
 ### Aktivitetsbidrag för övriga föreningar
 *   **Belopp per deltagare/sammankomst:** Uppgift saknas
 *   **Belopp per ledare:** Uppgift saknas
 *   **Grundbidrag:** Uppgift saknas
-*   **Åldersgränser:**
-    *   Bidragsberättigad deltagare: Medlem och fyller minst 4 år och högst 25 år under ansökningsåret.
-    *   Personer med behov av särskilt stöd: Ingen åldersgräns uppåt.
+*   **Åldersgränser:** Minst 4 år och högst 25 år (för medlemmar). För personer med behov av särskilt stöd: Ingen åldersgräns uppåt.
 *   **Krav på sammankomst:**
-    *   Gruppaktivitet: Pågår i minst 60 minuter och innehåller en gemensam samling och avslutning.
-    *   För deltagare på 4–5 år: Aktiviteten på i minst 40 minuter.
-    *   Minst antal deltagare: Minst tre (3) bidragsberättigade deltagare utöver ledare.
-*   **Antal ledare:** Varje bidragsberättigad aktivitet ska vara ledarledd. Ansvarig ledare ska vara närvarande under aktiviteten och får inte vara ledare för flera grupper under aktiviteten.
-*   **Ansökningsperioder:** Ansökan gör ni senast den 25 februari.
-*   **Redovisningssystem:** Uppgift saknas (Redovisningen ska vara en sammanställning som inkluderar föreningens namn, typ av aktivitet, plats, datum, tider, deltagares och ledares namn, födelsedata och kön, närvaro.)
-*   **Sista ansökningsdag:** 25 februari
+    *   Minst 60 minuter och innehåller en gemensam samling och avslutning.
+    *   För deltagare på 4–5 år: Minst 40 minuter.
+    *   Minst 3 bidragsberättigade deltagare utöver ledare.
+*   **Antal ledare:** Varje bidragsberättigad aktivitet ska vara ledarledd. Ansvarig ledare ska vara närvarande och får inte vara ledare för flera grupper under aktiviteten.
+*   **Ansökningsperioder:** Senast den 25 februari.
+*   **Redovisningssystem:** Uppgift saknas (Redovisningen ska vara en sammanställning som inkluderar föreningens namn, typ av aktivitet, plats, datum, tider, deltagares och ledares namn, födelsedata och kön, samt närvaro).
+*   **Sista ansökningsdag:** 25 februari.
 
 ### Aktivitetsbidrag för seniorverksamhet
 *   **Belopp per deltagare/sammankomst:** Uppgift saknas
 *   **Belopp per ledare:** Uppgift saknas
 *   **Grundbidrag:** Uppgift saknas
-*   **Åldersgränser:**
-    *   Bidragsberättigad deltagare: Medlem och fyller minst 65 år under ansökningsåret.
+*   **Åldersgränser:** Minst 65 år (för medlemmar).
 *   **Krav på sammankomst:**
-    *   Aktivitet: Pågår i minst 60 minuter och innehåller en gemensam samling och avslutning.
-    *   Minst antal deltagare: Minst tre (3) bidragsberättigade deltagare utöver ledare.
-*   **Antal ledare:** Varje bidragsberättigad aktivitet ska vara ledarledd. Ansvarig ledare ska vara närvarande under aktiviteten och får inte vara ledare för flera grupper under aktiviteten.
-*   **Ansökningsperioder:** Ansökan gör ni senast den 25 februari.
-*   **Redovisningssystem:** Uppgift saknas (Redovisningen ska vara en sammanställning som inkluderar föreningens namn, typ av aktivitet, plats, datum, tider, deltagares och ledares namn, födelsedata och kön, närvaro.)
-*   **Sista ansökningsdag:** 25 februari
+    *   Minst 60 minuter och innehåller en gemensam samling och avslutning.
+    *   Minst 3 bidragsberättigade deltagare utöver ledare.
+*   **Antal ledare:** Varje bidragsberättigad aktivitet ska vara ledarledd. Ansvarig ledare ska vara närvarande och får inte vara ledare för flera grupper under aktiviteten.
+*   **Ansökningsperioder:** Senast den 25 februari.
+*   **Redovisningssystem:** Uppgift saknas (Redovisningen ska vara en sammanställning som inkluderar föreningens namn, typ av aktivitet, plats, datum, tider, deltagares och ledares namn, födelsedata och kön, samt närvaro).
+*   **Sista ansökningsdag:** 25 februari.
 
 ### Aktivitetsbidrag för idrottsföreningar och scoutkårer
 *   **Belopp per deltagare/sammankomst:** Uppgift saknas
 *   **Belopp per ledare:** Uppgift saknas
 *   **Grundbidrag:** Uppgift saknas
-*   **Åldersgränser:**
-    *   Bidragsberättigad deltagare: Medlem och fyller minst 4 år och högst 20 år under ansökningsåret.
-    *   Personer med behov av särskilt stöd: Ingen åldersgräns uppåt.
+*   **Åldersgränser:** Minst 4 år och högst 20 år (för medlemmar). För personer med behov av särskilt stöd: Ingen åldersgräns uppåt.
 *   **Krav på sammankomst:**
-    *   Aktivitet: Pågår i minst 60 minuter och innehåller en gemensam samling och avslutning.
-    *   För deltagare på 4–5 år: Aktiviteten på i minst 40 minuter.
-    *   Minst antal deltagare: Minst tre (3) och maximalt 30 bidragsberättigade deltagare utöver ledare.
-*   **Antal ledare:** Varje bidragsberättigad aktivitet ska vara ledarledd. Ansvarig ledare ska vara närvarande under aktiviteten och får inte vara ledare för flera grupper under aktiviteten. Ansvarig ledare ska vara lägst 13 år och utsedd av föreningen.
-*   **Ansökningsperioder:** Ansökan gör ni två gånger per år för föregående period.
-*   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** 25 februari
+    *   Minst 60 minuter och innehåller en gemensam samling och avslutning.
+    *   Minst 3 och maximalt 30 bidragsberättigade deltagare utöver ledare.
+    *   Skolidrottsföreningars verksamhet efter klockan 17.00 är bidragsberättigad.
+*   **Antal ledare:** Varje bidragsberättigad aktivitet ska vara ledarledd. Ansvarig ledare ska vara närvarande och får inte vara ledare för flera grupper under aktiviteten. Ansvarig ledare ska vara lägst 13 år och utsedd av föreningen.
+*   **Ansökningsperioder:** Två gånger per år för föregående period.
+*   **Redovisningssystem:** Uppgift saknas (Redovisningen ska vara en sammanställning som inkluderar föreningens namn, typ av aktivitet, plats, datum, tider, deltagares och ledares namn, födelsedata och kön, samt närvaro).
+*   **Sista ansökningsdag:** För verksamhet genomförd under perioden 1/7 – 31/12 är sista ansökningsdag den 25 februari. För verksamhet genomförd under perioden 1/1 – 30/6 är sista ansökningsdag den 25 augusti.
 
 ---
 
@@ -818,9 +788,23 @@ Källor:
 ## Bromölla
 
 Webbplats: http://www.bromolla.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
-_Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
+Källor:
+- [foreningsutskick-1-2026.pdf, sidan 1](https://www.bromolla.se/globalassets/uppleva-och-gora/foreningar/foreningsutskick-1-2026.pdf#page=1) (poäng 120)
+
+### LOK-stöd (lokalt aktivitetsstöd)
+
+*   **Målgrupp:** Idrottsföreningar som är anslutna till något av de specialidrottsförbund som tillhör RF och som bedriver verksamhet för deltagare i åldern 6-25 år.
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas
+*   **Belopp per ledare:** Uppgift saknas
+*   **Grundbidrag:** Uppgift saknas
+*   **Åldersgränser:** 6-25 år
+*   **Krav på sammankomst (min/max antal deltagare, minsta längd):** Uppgift saknas
+*   **Antal ledare:** Uppgift saknas
+*   **Ansökningsperioder:** Uppgift saknas
+*   **Redovisningssystem:** Uppgift saknas
+*   **Sista ansökningsdag:** 25 februari (för höstens verksamhet)
 
 ---
 
@@ -855,7 +839,7 @@ Källor:
 ## Burlöv
 
 Webbplats: http://www.burlov.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 150 sidor besökta
 
 Källor:
 - [Allmänna bestämmelser för stöd till föreningar och medborgarinitiativ inom Kultur och fritid 2021-12-08.pdf, sidan 4](https://burlov.se/download/18.4fca773018e5a91a6b5111e2/1711098659868/Allm%C3%A4nna%20best%C3%A4mmelser%20f%C3%B6r%20st%C3%B6d%20till%20f%C3%B6reningar%20och%20medborgarinitiativ%20inom%20Kultur%20och%20fritid%202021-12-08.pdf#page=4) (poäng 75)
@@ -872,86 +856,120 @@ Källor:
     *   För personer 65 år eller äldre: Uppgift saknas
     *   För personer med funktionsvariation: Uppgift saknas
 *   **Krav på sammankomst:**
-    *   Minst 3 deltagare utöver ledare/tränare.
-    *   Minst 60 minuter med gemensam start och avslut.
-    *   Matcher i serier, cuper eller turneringar godkänns inte.
-*   **Antal ledare:** Upp till 3 ledare per gruppaktivitet får räknas med i ansökan.
+    *   Minstdeltagare: Minst tre deltagare utöver ledare/tränare.
+    *   Minstlängd: Minst 60 minuter med gemensam start och avslut.
+    *   Maxdeltagare: Uppgift saknas
+*   **Antal ledare:** Upp till tre ledare per aktivitet får räknas med i ansökan.
 *   **Ansökningsperioder:**
-    *   **Huvudsaklig ansökan:** Senast den 25 februari varje år, baserat på föregående års deltagaraktiviteter (1 januari till 31 december).
+    *   Hela föregående års deltagaraktiviteter: 1 januari till 31 december.
 *   **Redovisningssystem:** Uppgift saknas
 *   **Sista ansökningsdag:** Senast den 25 februari varje år.
+
+***
+
+*Observera: Texten nämner att bedömningen baseras på antal deltagartillfällen för personer med funktionsvariation, 65 år eller äldre, och 0–20 år, samt antal ledare 13 år eller äldre, men specificerar inga belopp eller exakta krav utöver de angivna punkterna.*
 
 ---
 
 ## Båstad
 
 Webbplats: http://www.bastad.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 150 sidor besökta
 
-_Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
+Källor:
+- [Riktlinje-for-kommunalt-foreningsstod-i-Baåstads-kommun.pdf, sidan 9](https://www.bastad.se/download/18.41a2e81919b353de2c42b3d/1766152537544/Riktlinje-for-kommunalt-foreningsstod-i-Ba%C3%A5stads-kommun.pdf#page=9) (poäng 40)
+
+### Aktivitetsbidrag (Barn- och ungdomsföreningar)
+
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas
+*   **Belopp per ledare:** Uppgift saknas
+*   **Grundbidrag:** Uppgift saknas
+*   **Åldersgränser:** Barn- och ungdomsföreningar.
+*   **Krav på sammankomst:** Uppgift saknas
+*   **Antal ledare:** Uppgift saknas
+*   **Ansökningsperioder:** Löpande under året.
+*   **Redovisningssystem:** Uppgift saknas
+*   **Sista ansökningsdag:** Uppgift saknas
+
+**Ytterligare information:**
+*   Alla bidragsberättigade barn- och ungdomsföreningar har möjlighet att söka bidrag om minst 7 000 kr per år.
+*   Ledarutbildningsbidrag baseras på antalet aktiva medlemmar i åldern 4–25 år (100 kr/ aktiv medlem 4–25 år).
+
+### Lokalbidrag (Pensionärsföreningar)
+
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas
+*   **Belopp per ledare:** Uppgift saknas
+*   **Grundbidrag:** 28:- per medlem som är mantalsskriven i Båstads kommun.
+*   **Åldersgränser:** Pensionärer.
+*   **Krav på sammankomst:** Minst 10 sammankomster per år.
+*   **Antal ledare:** Uppgift saknas
+*   **Ansökningsperioder:** Uppgift saknas
+*   **Redovisningssystem:** Uppgift saknas
+*   **Sista ansökningsdag:** Uppgift saknas
+
+**Ytterligare information:**
+*   Lokalbidrag utgår med max 70 % av godkänd hyreskostnad, dock högst 10 000 kronor per förening och år.
+*   Krav för pensionärsförening: Måste bedriva verksamhet för pensionärer i Båstads kommun, ha huvuddelen av medlemmar i kommunen, och ha varit verksam under minst sex månader.
+
+***
+
+*Observera: Texten innehåller även information om Lokalbidrag för barn/ungdom (max 50 % av godkänd hyreskostnad med ett maxtak om 80´000 per förening och år, ansökan senast 25 februari) samt Driftsbidrag och Anläggningsstöd, men dessa är inte direkt kopplade till ett generellt "aktivitetsbidrag" för alla föreningar.*
 
 ---
 
 ## Dals-Ed
 
 Webbplats: http://www.dalsed.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 150 sidor besökta
 
 Källor:
 - [blankettaktivitetsstod.pdf, sidan 1](https://www.dalsed.se/media/stin5xls/blankettaktivitetsstod.pdf#page=1) (poäng 45)
+- [ledarutbildningsbidrag.pdf, sidan 1](https://www.dalsed.se/media/ut0oi3ln/ledarutbildningsbidrag.pdf#page=1) (poäng 40)
 
-### Krav för ansökan och inlämning
+### Aktivitetsbidrag/LOK-stöd
 
-*   **Ansökningsperioder:** Senast den 25 augusti respektive den 25 februari.
-*   **Redovisning:** Redovisning för genomförd verksamhet under aktuell period ska bifogas.
-*   **Utbetalning:** Utbetalning sker två månader efter att uppgifterna inkommit till kommunen.
-
-### Krav på föreningen och deltagare
-
-*   **Minimikrav på medlemmar:** Föreningen ska ha minst 10 medlemmar i åldern 5-20 år.
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas
+*   **Belopp per ledare:** Uppgift saknas
+*   **Grundbidrag:** Uppgift saknas
+*   **Åldersgränser:** 5–20 år (för deltagare)
 *   **Krav på sammankomst:**
-    *   Minst 3 deltagare (inkl ledare) per sammankomst för åldersgruppen 5 – 20 år.
+    *   Minst 3 deltagare (inkl ledare) per sammankomst 5 – 20 år.
     *   Bidrag utgår endast en gång/dag och grupp oavsett antalet deltagare och aktivitetens längd.
-
-### Ekonomiska bidrag
-
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas.
-*   **Åldersgränser:** 5–20 år.
-*   **Antal ledare:** Uppgift saknas (men minst 3 deltagare inkluderar ledare).
-
-### Redovisningssystem och sista ansökningsdag
-
-*   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:** Senast den 25 augusti respektive den 25 februari.
+*   **Antal ledare:** Uppgift saknas
+*   **Ansökningsperioder:**
+    *   Senast den 25 augusti.
+    *   Senast den 25 februari.
+*   **Redovisningssystem:** Uppgift saknas
+*   **Sista ansökningsdag:** 25 augusti respektive 25 februari.
 
 ---
 
 ## Danderyd
 
 Webbplats: https://www.danderyd.se/  
-Insamlat: 2026-12-23, 58 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [Stöd och bidrag till föreningar – Danderyds kommun](https://www.danderyd.se/uppleva-och-gora/foreningar-och-foreningsliv/stod-och-bidrag/) (poäng 121)
-- [regler-for-foreningsbidrag---galler-fr.o.m.-2025-01-01.pdf, sidan 4](https://www.danderyd.se/globalassets/globala-filer/kommun-och-politik/ovriga-styrdokument-ny/styrande-dokument---kultur-och-fritid/regler-for-foreningsbidrag---galler-fr.o.m.-2025-01-01.pdf?_t_id=SHQLhKzeIMGYazA_RS5ofQ%3d%3d&_t_uuid=omxTr--CRhSjnoM96WMIWg&_t_q=aktivitetsbidrag&_t_tags=language%3asv%2csiteid%3ae2b1f836-3d5f-4dac-a04d-b8521fff2ea0%2candquerymatch&_t_hit.id=Danderyd_Web_Core_Models_Media_GenericMedia/_1afc6328-a38c-4e05-8543-bf9379dc3809&_t_hit.pos=1#page=4) (poäng 100)
+- [regler-for-foreningsbidrag---galler-fr.o.m.-2025-01-01.pdf, sidan 4](https://www.danderyd.se/globalassets/globala-filer/kommun-och-politik/ovriga-styrdokument-ny/styrande-dokument---kultur-och-fritid/regler-for-foreningsbidrag---galler-fr.o.m.-2025-01-01.pdf?_t_id=9UQF-46gvEmRDJXF1rx9FQ%3d%3d&_t_uuid=vA3LW_ANQne-jQ5rA4aDdQ&_t_q=aktivitetsbidrag&_t_tags=language%3asv%2csiteid%3ae2b1f836-3d5f-4dac-a04d-b8521fff2ea0%2candquerymatch&_t_hit.id=Danderyd_Web_Core_Models_Media_GenericMedia/_1afc6328-a38c-4e05-8543-bf9379dc3809&_t_hit.pos=1#page=4) (poäng 100)
+- [regler-for-foreningsbidrag---galler-fr.o.m.-2025-01-01.pdf, sidan 4](https://www.danderyd.se/globalassets/globala-filer/kommun-och-politik/ovriga-styrdokument-ny/styrande-dokument---kultur-och-fritid/regler-for-foreningsbidrag---galler-fr.o.m.-2025-01-01.pdf#page=4) (poäng 100)
 
 ### Kommunalt aktivitetsstöd till barn- och ungdomsföreningar
 
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas (Det nämns att det finns extra ersättning för åldern 13–16 år, men inget exakt belopp).
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas (Det framgår att extra ersättning ges för åldern 13–16 år, men inget exakt belopp anges).
 *   **Belopp per ledare:** Uppgift saknas.
 *   **Grundbidrag:** Uppgift saknas.
 *   **Åldersgränser:**
     *   Medlemmar: 6–25 år.
-    *   Prioriterad grupp: 13–16 år (ges extra ersättning).
+    *   Prioriterad grupp: 13–16 år.
 *   **Krav på sammankomst:**
-    *   Minst 3 bidragsberättigade medlemmar i åldern 6–25 år.
-    *   Minst 45 min inkl. omklädning och annan gemensam förberedelse.
-*   **Antal ledare:** Gruppledare eller biträdande gruppledare ska vara närvarande.
-*   **Ansökningsperioder:** Två gånger per år (senast 25 februari respektive 25 augusti).
+    *   Minsta antal deltagare: Minst 3 bidragsberättigade medlemmar i åldern 6–25 år.
+    *   Minsta längd: Minst 45 min inkl. omklädning och annan gemensam förberedelse.
+    *   Maximalt antal deltagare: Uppgift saknas.
+*   **Antal ledare:** Uppgift saknas (Gruppledare måste vara närvarande och får inte vara ledare för flera grupper under samma timme).
+*   **Ansökningsperioder:** Senast 25 februari respektive 25 augusti varje år.
 *   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:** Senast 25 februari respektive 25 augusti.
+*   **Sista ansökningsdag:** Senast 25 februari respektive 25 augusti varje år.
 
 ### Startbidrag
 
@@ -961,7 +979,7 @@ Källor:
 *   **Åldersgränser:** Uppgift saknas.
 *   **Krav på sammankomst:** Uppgift saknas.
 *   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:** Vid bildandet.
+*   **Ansökningsperioder:** Uppgift saknas (Kan ansökas om i samband med bildandet).
 *   **Redovisningssystem:** Uppgift saknas.
 *   **Sista ansökningsdag:** Uppgift saknas.
 
@@ -997,9 +1015,9 @@ Källor:
 *   **Åldersgränser:** Uppgift saknas.
 *   **Krav på sammankomst:** Uppgift saknas.
 *   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:** För hyresbidrag: Senast 25 februari varje år.
+*   **Ansökningsperioder:** Uppgift saknas (Kan sökas efter särskild ansökan).
 *   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:** Senast 25 februari varje år (för hyresbidrag).
+*   **Sista ansökningsdag:** Uppgift saknas.
 
 ### Kulturföreningsbidrag
 
@@ -1054,7 +1072,7 @@ Källor:
 ## Degerfors
 
 Webbplats: http://www.degerfors.se/  
-Insamlat: 2026-12-23, 31 sidor besökta
+Insamlat: 2026-12-24, 87 sidor besökta
 
 _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 
@@ -1182,58 +1200,38 @@ Källor:
 ## Eksjö
 
 Webbplats: http://www.eksjo.se/  
-Insamlat: 2026-12-23, 8 sidor besökta
+Insamlat: 2026-12-24, 124 sidor besökta
 
 Källor:
 - [Föreningsbidrag - Eksjö kommun](https://eksjo.se/kultur-och-fritid/foreningsliv/foreningsbidrag) (poäng 248)
 - [Föreningsbidrag - Eksjö kommun](https://eksjo.se/kultur-och-fritid/foreningsliv/foreningsbidrag.printable) (poäng 248)
+- [Utdelning av priser och flaggor - Eksjö kommun](https://eksjo.se/kommun-och-politik/delaktighet-och-medborgarservice/utdelning-av-priser-och-flaggor) (poäng 40)
 
-### Kommunalt aktivitetsbidrag
-*   **Syfte:** Stöd till föreningars barn- och ungdomsverksamhet.
-*   **Åldersspann:** 7–20 år.
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas.
-*   **Krav på sammankomst:** Uppgift saknas.
-*   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:** Årligen senast den 25 februari för hösten och den 25 augusti för våren.
-*   **Redovisningssystem:** Närvarokort finns att hämta.
-*   **Sista ansökningsdag:** 25 februari (hösten) och 25 augusti (våren).
+### Kommunalt aktivitetsbidrag (Barn- och ungdomsverksamhet)
 
-### Lokalbidrag
-*   **Syfte:** Stöd till driften av föreningsägda lokaler och anläggningar, eller hyrda lokaler, som nyttjas av föreningens medlemmar.
-*   **Åldersspann:** 7–20 år.
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas.
-*   **Krav på sammankomst:** Uppgift saknas.
-*   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:** Uppgift saknas.
-*   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:** Senast den 1 november respektive år.
+*   **Åldersspann:** 7–20 år
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas
+*   **Belopp per ledare:** Uppgift saknas
+*   **Grundbidrag:** Uppgift saknas
+*   **Krav på sammankomst (min/max antal deltagare, minsta längd):** Uppgift saknas
+*   **Antal ledare:** Uppgift saknas
+*   **Ansökningsperioder:** Årligen
+*   **Redovisningssystem:** Närvarokort (finns att hämta hos kommunens kontaktcenter)
+*   **Sista ansökningsdag:** Senast den 25 februari (för hösten) och den 25 augusti (för våren)
 
-### Samlingslokalbidrag
-*   **Syfte:** Stöd för en förening som äger och/eller ansvarar för driften av en allmän samlingslokal.
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas.
-*   **Krav på sammankomst:** Uppgift saknas.
-*   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:** Uppgift saknas.
-*   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:** Senast den 1 november respektive år.
+***
 
-### Kulturpeng för unga
-*   **Syfte:** Ekonomiskt stöd för att anordna ett kulturevenemang.
-*   **Åldersspann:** 12–20 år (för den som söker).
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas.
-*   **Krav på sammankomst:** Uppgift saknas.
-*   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:** Uppgift saknas.
-*   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:** Senast sex veckor före arrangemanget.
+### Statligt lokalt aktivitetsstöd (LOK-stöd)
+
+*   **Åldersspann:** 7–25 år
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas
+*   **Belopp per ledare:** Uppgift saknas
+*   **Grundbidrag:** Uppgift saknas
+*   **Krav på sammankomst (min/max antal deltagare, minsta längd):** Uppgift saknas
+*   **Antal ledare:** Uppgift saknas
+*   **Ansökningsperioder:** Uppgift saknas
+*   **Redovisningssystem:** Uppgift saknas
+*   **Sista ansökningsdag:** Uppgift saknas
 
 ---
 
@@ -1291,7 +1289,7 @@ Källor:
 ## Enköping
 
 Webbplats: https://enkoping.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 
@@ -1309,40 +1307,46 @@ _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 ## Eslöv
 
 Webbplats: http://www.eslov.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [reviderade-riktlinjer-for-stod-till-kultur-och-foreningslivet-i-eslovs-kommun-att-galla-fran-1-juli-2026.pdf, sidan 8](https://eslov.se/wp-content/uploads/reviderade-riktlinjer-for-stod-till-kultur-och-foreningslivet-i-eslovs-kommun-att-galla-fran-1-juli-2026.pdf#page=8) (poäng 80)
 
 ### Lokalt aktivitetsstöd (LOK-stöd)
 
-*   **Belopp per deltagare/sammankomst:**
-    *   Det finns ett rörligt belopp per stödberättigad deltagare, med olika nivåer beroende på deltagarnas åldersgrupp.
-    *   Beloppet per aktivitetstillfälle är högre för deltagare i åldersgruppen 6–20 år.
-    *   Deltagare i åldersgrupperna 21–25 år och 65+ får ett något lägre stöd per aktivitet.
-*   **Belopp per ledare:**
-    *   Ett fast belopp utgår för varje ledarledd gruppaktivitet.
-    *   Extra stöd ges när gruppaktiviteten leds av två eller fler ledare.
-*   **Grundbidrag:**
-    *   Uppgift saknas (LOK-stöd är ett aktivitetsstöd, inte ett grundbidrag).
-*   **Åldersgränser:**
-    *   Deltagarstöd utgår för deltagare som under kalenderåret fyller lägst 6 år och högst 25 år, samt äldre deltagare som är 65+.
-    *   För deltagare med funktionsnedsättning finns ingen övre åldersgräns.
-*   **Krav på sammankomst:**
-    *   Minst 3 stödberättigade deltagare ska vara med under aktiviteten.
-    *   Varje deltagare ska delta minst 45 minuter.
-    *   För varje ledare får maximalt 20 deltagare räknas.
-    *   Verksamheten ska bedrivas regelbundet under året och inte enbart under specifika veckor eller lov (Kontinuitet).
-*   **Antal ledare:**
-    *   Aktiviteten ska ledas av en person som fyller minst 13 år under kalenderåret och är medlem i föreningen.
-    *   Ledaren får inte samtidigt leda fler än en aktivitet.
-*   **Ansökningsperioder:**
-    *   För aktiviteter för perioden 1/7-31/12: Sista ansökningsdatum är den 25 februari.
-    *   För aktiviteter för perioden 1/1-30/6: Sista ansökningsdatum är den 25 augusti.
-*   **Redovisningssystem:**
-    *   Föreningen ska registrera närvaro digitalt och spara närvarounderlaget i minst två år.
-*   **Sista ansökningsdag:**
-    *   25 februari (för 1/7-31/12) och 25 augusti (för 1/1-30/6).
+**Belopp per deltagare/sammankomst:**
+*   **Åldersgrupp 6–9 år:** Stöd ges för högst tre aktiviteter per vecka.
+*   **Åldersgrupp 10–25 år:** Stöd ges för högst fem aktiviteter per vecka.
+*   **Åldersgrupp 65+:** Samma regler gäller som för deltagare 10–25 år.
+*   **Deltagare med funktionsnedsättning:** Samma regler gäller som för deltagare 10–25 år.
+*   **Belopp per aktivitetstillfälle:** Beloppet är högre för deltagare i åldersgruppen 6–20 år. Deltagare i åldersgrupperna 21–25 år och 65+ får ett något lägre stöd per aktivitet.
+*   **Belopp per ledare:** Ett fast belopp utgår för varje ledarledd gruppaktivitet. Extra stöd ges när gruppaktiviteten leds av två eller fler ledare.
+
+**Grundbidrag:**
+*   Uppgift saknas (LOK-stöd är ett separat stöd från Grundstöd).
+
+**Åldersgränser:**
+*   Deltagarstöd utgår för deltagare som under kalenderåret fyller lägst 6 år och högst 25 år, samt äldre deltagare som är 65+.
+*   För deltagare med funktionsnedsättning: Ingen övre åldersgräns.
+
+**Krav på sammankomst:**
+*   **Minsta antal deltagare:** Minst tre stödberättigade deltagare ska vara med under aktiviteten.
+*   **Minsta längd:** Varje deltagare ska delta minst 45 minuter.
+*   **Maximala antal deltagare per ledare:** För varje ledare får maximalt 20 deltagare räknas.
+
+**Antal ledare:**
+*   **Minsta antal ledare:** Aktiviteten ska ledas av en person som fyller minst 13 år under kalenderåret och är medlem i föreningen.
+*   **Maximala antal ledare:** Ledaren får inte samtidigt leda fler än en aktivitet.
+
+**Ansökningsperioder:**
+*   För aktiviteter för perioden 1/7-31/12: Sista ansökningsdatum är den 25 februari.
+*   För aktiviteter för perioden 1/1-30/6: Sista ansökningsdatum är den 25 augusti.
+
+**Redovisningssystem:**
+*   Uppgift saknas (Kravet är att föreningen ska registrera närvaro digitalt och spara närvarounderlaget i minst två år).
+
+**Sista ansökningsdag:**
+*   Se ovan (beroende på period).
 
 ---
 
@@ -1496,27 +1500,24 @@ Att stödja bidragsberättigade föreningars barn- och ungdomsverksamhet samt ve
 ## Falköping
 
 Webbplats: http://www.falkoping.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
+- [Föreningsbidrag | Falköpings kommun](https://www.falkoping.se/uppleva--gora/foreningar/foreningsbidrag) (poäng 90)
+- [Remissversion av riktlinjer för föreningsbidrag.pdf, sidan 10](https://www.falkoping.se/download/18.7a5b34f719a3573d2b81398/1762782490201/Remissversion%20av%20riktlinjer%20f%C3%B6r%20f%C3%B6reningsbidrag.pdf#page=10) (poäng 68)
 - [Riktlinje för föreningsbidrag.pdf, sidan 10](https://www.falkoping.se/download/18.5f7d535517115b399404b2d/1797951179366/Riktlinje%20f%C3%B6r%20f%C3%B6reningsbidrag.pdf#page=10) (poäng 60)
 
 ### Aktivitetsstöd
 
-**Syfte med bidraget**
-Bidraget ska skapa förutsättningar för ett brett och rikt utbud av kultur- och fritidsaktiviteter i kommunen. Det ska främja ideellt arbete med förebyggande och socialt hållbara medlemsinsatser riktade till barn, unga, personer över 65 år och personer med funktionsvariationer/funktionsnedsättningar.
-
-**Villkor för bidraget**
-*   **Bidragsberättigade föreningar:** Föreningar i Falköpings kommun som bedriver medlemsverksamhet för barn och unga mellan 6–25 år, personer över 65 år och personer med funktionsvariationer/funktionsnedsättningar oavsett ålder.
-*   **Belopp per deltagare/sammankomst:** Stödet utgår med en summa per deltagande medlem/aktivitet. Kultur- och fritidsnämnden fattar årligen beslut om summa per deltagande medlem/aktivitet.
-*   **Belopp per ledare:** Stödet ges i två delar: ett belopp per ledarledd aktivitet (ledarstöd) och ett belopp per deltagare (deltagarstöd).
-*   **Grundbidrag:** Föreningar erhåller fullt aktivitetsstöd upp till 50 000 kronor per år. För den del som överstiger 50 000 kronor utgår ersättning med 50 procent av ordinarie nivå.
-*   **Krav på sammankomst:** Krav på minst tre deltagare per aktivitet från någon av de bidragsberättigade målgrupperna. Stöd för aktiviteter med färre deltagare kan i undantagsfall beviljas om det är motiverat.
-*   **Åldersgränser:** Barn och unga mellan 6–25 år, personer över 65 år och personer med funktionsvariationer/funktionsnedsättningar.
+*   **Belopp per deltagare/sammankomst:** Stödet ges i två delar: ett belopp per ledarledd aktivitet (ledarstöd) och ett belopp per deltagare (deltagarstöd). Kultur- och fritidsnämnden fattar årligen beslut om summa per deltagande medlem/aktivitet. Föreningar erhåller fullt aktivitetsstöd upp till 50 000 kronor per år. För den del av aktivitetsstödet som överstiger 50 000 kronor utgår ersättning med 50 procent av ordinarie nivå.
+*   **Belopp per ledare:** Uppgift saknas (Stödet ges i två delar: ett belopp per ledarledd aktivitet (ledarstöd) och ett belopp per deltagare (deltagarstöd)).
+*   **Grundbidrag:** Uppgift saknas.
+*   **Åldersgränser:** Barn och unga mellan 6–25 år, personer över 65 år och personer med funktionsvariationer/funktionsnedsättningar oavsett ålder.
+*   **Krav på sammankomst:** Krav på minst tre deltagare per aktivitet från någon av de bidragsberättigade målgrupperna.
 *   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:** Bidrag söks för aktiviteter genomförda under föregående år.
-*   **Redovisningssystem:** Övriga föreningar ska registrera sina aktiviteter i kommunens bidragssystem.
-*   **Sista ansökningsdag:** Uppgift saknas (Dock nämns att det sista datumet för ansökan generellt är 30 april årligen).
+*   **Ansökningsperioder:** 1 januari–30 april (Enligt den första källan). 30 april årligen (Enligt den andra källan).
+*   **Redovisningssystem:** Uppgift saknas (För övriga föreningar ska registrera sina aktiviteter i kommunens bidragssystem).
+*   **Sista ansökningsdag:** 30 april årligen.
 
 ---
 
@@ -1572,7 +1573,7 @@ Källor:
 ## Filipstad
 
 Webbplats: http://www.filipstad.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 
@@ -1644,7 +1645,7 @@ Källor:
 ## Flen
 
 Webbplats: http://www.flen.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 
@@ -1746,53 +1747,21 @@ Källor:
 ## Gagnef
 
 Webbplats: http://www.gagnef.se/  
-Insamlat: 2026-12-23, 8 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
+- [Stöd och bidrag till kultur-, fritids- och idrottsverksamhet - Gagnefs Kommun](https://www.gagnef.se/kultur-och-fritid/kultur/stod-och-bidrag-inom-kultur-fritids-och-idrottsverksamhet-2-2/) (poäng 254)
 - [Stöd och bidrag inom kultur-, fritids- och idrottsverksamhet - Gagnefs Kommun](https://www.gagnef.se/kultur-och-fritid/fritid-och-idrott/stod-och-bidrag-inom-kultur-fritids-och-idrottsverksamhet-2/) (poäng 254)
-- [LOK-stöd idrottsförening - redovisning - Gagnef kommun](https://minasidor.gagnef.se/oversikt/overview/686) (poäng 176)
+- [Stöd och bidrag inom kultur-, fritids- och idrottsverksamhet - Gagnefs Kommun](https://www.gagnef.se/kultur-och-fritid/stod-och-bidrag-inom-kultur-fritids-och-idrottsverksamhet/) (poäng 254)
 
-## Kommunalt Lokalt Aktivitetsstöd (LOK-stöd)
-
-### LOK-stöd 7–25 år
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Uppgift saknas
-*   **Åldersgränser:** 7–25 år
-*   **Krav på sammankomst:** Uppgift saknas
-*   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** Uppgift saknas (Ansökan skickas till Riksidrottsförbundet digitalt via Idrott Online)
-*   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** Uppgift saknas
-
-### LOK-stöd för barn 3–6 år
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Uppgift saknas
-*   **Åldersgränser:** 3–6 år
-*   **Krav på sammankomst:** Uppgift saknas
-*   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** Uppgift saknas (Redovisningstillfällen: senast 25 februari för aktiviteter genomförda 1 juli – 31 december året innan; senast 25 augusti för aktiviteter genomförda 1 januari – 30 juni samma år)
-*   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** Uppgift saknas
-
-### LOK-stöd till övriga barn- och ungdomsföreningar (3–25 år)
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Uppgift saknas
-*   **Åldersgränser:** 3–25 år
-*   **Krav på sammankomst:** Minst 45 minuter, minst tre deltagare förutom ledaren.
-*   **Antal ledare:** Ledaren ska vara minst 13 år gammal.
-*   **Ansökningsperioder:** Uppgift saknas (Redovisningstillfällen: senast 25 februari för aktiviteter genomförda 1 juli – 31 december året innan; senast 25 augusti för aktiviteter genomförda 1 januari – 30 juni samma år)
-*   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** Uppgift saknas
+Ingen information om aktivitetsbidrag hittades.
 
 ---
 
 ## Gislaved
 
 Webbplats: http://www.gislaved.se/  
-Insamlat: 2026-12-23, 25 sidor besökta
+Insamlat: 2026-12-24, 25 sidor besökta
 
 Källor:
 - [Föreningsbidrag, fritid- och kulturföreningar | Gislaveds kommun](https://www.gislaved.se/uppleva-och-gora/foreningsliv/foreningsbidrag-fritid--och-kulturforeningar) (poäng 206)
@@ -1802,16 +1771,17 @@ Källor:
 
 *   **Belopp per deltagare/sammankomst:** Storleken på bidraget bestäms på grundval av kommunens totalbelopp och antalet deltagaraktiviteter.
 *   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Inte direkt specificerat för aktivitetsbidraget, men det krävs Grundbidrag/Startbidrag för att få söka.
+*   **Grundbidrag:** Inte direkt specificerat för aktivitetsbidraget, men bidraget kan endast sökas av föreningar som beviljats bidrag för Grundbidrag/Startbidrag.
 *   **Åldersgränser:** 7 – 25 år (räknas det år man fyller).
 *   **Krav på sammankomst:**
-    *   Minst antal deltagare: minst 3 deltagare i åldern 7 – 25 år.
-    *   Minsta längd: minst 45 minuter.
-    *   Krav: Sammanhanget ska vara ledarledd, planerat, och innehålla gemensam samling och avslutning.
+    *   Minst 3 deltagare i åldern 7 – 25 år.
+    *   Sammankomsten ska vara ledarledd.
+    *   Sammankomsten ska pågå minst 45 minuter.
+    *   Aktiviteten ska vara planerad, ledarledd och innehålla gemensam samling och avslutning.
 *   **Antal ledare:** Uppgift saknas.
 *   **Ansökningsperioder:**
-    *   För perioden 1 januari – 30 juni: senast 25 augusti.
-    *   För perioden 1 juli – 31 december: senast 25 februari.
+    *   För perioden 1 januari – 30 juni: Senast 25 augusti.
+    *   För perioden 1 juli – 31 december: Senast 25 februari.
 *   **Redovisningssystem:** Föreningsportalen (IT system).
 *   **Sista ansökningsdag:** 25 februari (för perioden 1 juli – 31 december) och 25 augusti (för perioden 1 januari – 30 juni).
 
@@ -1888,77 +1858,57 @@ Källor:
 ## Gotland
 
 Webbplats: http://www.gotland.se/  
-Insamlat: 2026-12-23, 21 sidor besökta
+Insamlat: 2026-12-24, 22 sidor besökta
 
 Källor:
+- [Bidragsöversyn fritid | Region Gotland](https://gotland.se/kultur-och-fritid/bokning-bidrag-och-foreningsliv/stod-till-fritids--och-idrottsforeningar/bidragsoversyn-fritid) (poäng 210)
 - [Stöd till fritids- och idrottsföreningar | Region Gotland](https://gotland.se/kultur-och-fritid/bokning-bidrag-och-foreningsliv/stod-till-fritids--och-idrottsforeningar) (poäng 110)
-- [Stöd till fritids- och idrottsföreningar | Region Gotland](https://gotland.se/kultur-och-fritid/bokning-bidrag-och-foreningsliv/stod-till-fritids--och-idrottsforeningar?open.12_1a6868b7187eac12cca12bbb=true) (poäng 110)
 
-### Barn- och ungdomsverksamhet (Aktivitets- och resestöd)
+### Aktivitetsstöd för pensionärsföreningar och 65+
+
+*   **Belopp per deltagare/sammankomst:**
+    *   Aktiviteter för 65+ (per deltagare): 5 kr
+    *   Aktiviteter för 65+ (per sammankomst): 50 kr
+    *   Aktiviteter inom renodlade föreningar inom funktionsrätts- och parasportsområdet (per deltagare): 10 kr
+    *   Aktiviteter inom renodlade föreningar inom funktionsrätts- och parasportsområdet (per sammankomst): 100 kr
+    *   Övriga föreningar (om aktivitet kräver särskild utrustning/kompetens): Uppgift saknas
+*   **Belopp per ledare:** Uppgift saknas
+*   **Grundbidrag:** Uppgift saknas
+*   **Åldersgränser:**
+    *   Pensionärsföreningar/65+: 65 år och uppåt
+    *   Funktionsrätts- och parasportsområdet: Alla åldrar
+*   **Krav på sammankomst:**
+    *   Minsta längd: Minst 45 minuter
+    *   Minsta antal deltagare: Minst 3 deltagare samtidigt
+    *   Minsta antal ledare: Minst 1 ledare (för 20 deltagare)
+*   **Antal ledare:**
+    *   Minsta ledare för 20 deltagare: Minst 1 ledare
+    *   Minsta ledare för 40 deltagare: Minst 2 ledare
+*   **Ansökningsperioder:**
+    *   Pensionärsföreningar/65+: Årsvis i efterhand
+    *   Funktionsrätts- och parasportsområdet: Årsvis i efterhand
+    *   Idrottsföreningar (RF-SISU): Halvårsvis i efterhand
+*   **Redovisningssystem:** Uppgift saknas
+*   **Sista ansökningsdag:**
+    *   Pensionärsföreningar/65+: 15 februari varje år
+    *   Funktionsrätts- och parasportsområdet: 15 februari varje år
+    *   Idrottsföreningar (RF-SISU): 25 februari och 25 augusti
+
+### Aktivitetsstöd för barn- och ungdomsverksamhet
+
 *   **Belopp per deltagare/sammankomst:** Uppgift saknas
 *   **Belopp per ledare:** Uppgift saknas
 *   **Grundbidrag:** Uppgift saknas
 *   **Åldersgränser:** 7–20 år
 *   **Krav på sammankomst:** Uppgift saknas
 *   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** Halvårsvis i efterhand.
+*   **Ansökningsperioder:**
+    *   Barn- och ungdomsverksamhet: Halvårsvis i efterhand
+    *   Idrottsföreningar (LOK): Halvårsvis i efterhand
 *   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** 15 februari och 25 augusti varje år.
-
-### Idrottsföreningar (Aktivitets- och resestöd)
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Uppgift saknas
-*   **Åldersgränser:** Uppgift saknas (Gäller barn/ungdom och parasport)
-*   **Krav på sammankomst:** Uppgift saknas
-*   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** Halvårsvis i efterhand.
-*   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** För aktiviteter (LOK): 25 februari och 25 augusti. För resor: 15 januari och 15 juli.
-
-### Fritidsarrangemang
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Uppgift saknas
-*   **Åldersgränser:** Uppgift saknas
-*   **Krav på sammankomst:** Uppgift saknas
-*   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** Löpande, men senast två månader innan arrangemangets start.
-*   **Redovisningssystem:** Utbetalas mot redovisning i efterhand.
-*   **Sista ansökningsdag:** Senast två månader innan arrangemangets start.
-
-### Personer med funktionsnedsättning (Aktivitets-, rese- och medlemsstöd)
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Uppgift saknas
-*   **Åldersgränser:** Uppgift saknas
-*   **Krav på sammankomst:** Uppgift saknas
-*   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** Årsvis i efterhand.
-*   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** 15 februari varje år.
-
-### Pensionärsföreningar och 65+ (Aktivitets- och medlemsstöd)
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Uppgift saknas
-*   **Åldersgränser:** 65 år och äldre
-*   **Krav på sammankomst:** Uppgift saknas
-*   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** Årsvis i efterhand.
-*   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** 15 februari varje år.
-
-### Verksamhetsstöd till sociala föreningar
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Uppgift saknas
-*   **Åldersgränser:** Uppgift saknas
-*   **Krav på sammankomst:** Uppgift saknas
-*   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** Uppgift saknas
-*   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** Uppgift saknas
+*   **Sista ansökningsdag:**
+    *   Barn- och ungdomsverksamhet: 15 februari och 25 augusti varje år
+    *   Idrottsföreningar (LOK): 25 februari och 25 augusti
 
 ---
 
@@ -1997,7 +1947,7 @@ Källor:
 ## Grästorp
 
 Webbplats: http://www.grastorp.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [Regler för föreningsstöd.pdf, sidan 5](https://www.grastorp.se/download/18.4d092e01759507d751108ff/1605029768119/Regler%20f%C3%B6r%20f%C3%B6reningsst%C3%B6d.pdf#page=5) (poäng 44)
@@ -2009,69 +1959,86 @@ Ingen information om aktivitetsbidrag hittades.
 ## Gullspång
 
 Webbplats: http://www.gullspang.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 150 sidor besökta
 
 Källor:
 - [Riktlinje för föreningsbidrag.pdf, sidan 5](https://gullspang.se/download/18.162482e11991398bf5452d1/1764334553844/Riktlinje%20f%C3%B6r%20f%C3%B6reningsbidrag.pdf#page=5) (poäng 90)
 
-### Aktivitetsbidrag (Verksamhetsbidrag)
+### Aktivitetsbidrag (LOK-stöd)
 
-*   **Målgrupp:** Barn, ungdomar och unga vuxna mellan 7–25 år.
-*   **Belopp per deltagare/sammankomst:** Beloppet baseras på antalet registrerade sammankomster och antalet registrerade föreningsmedlemmar som deltagit på sammankomsterna. Specifika belopp per deltagare/sammankomst saknas.
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas.
-*   **Åldersgränser:** 7–25 år.
-*   **Krav på sammankomst:** Definieras likt Riksidrottsförbundet enligt deras riktlinjer för Stödberättigad gruppaktivitet.
-*   **Antal deltagare:** Uppgift saknas.
-*   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:** Uppgift saknas.
-*   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:** Uppgift saknas.
-*   **Generellt minimibelopp:** 3000 kronor (för föreningsbidrag generellt, men inte för lokal- och anläggningsbidraget).
-*   **Minimibelopp för bidrag:** Kommunen betalar inte ut verksamhetsbidrag till ett belopp mindre än 5000 kronor.
+**Idrottsföreningar som bedriver ungdomsverksamhet**
 
-### Lokal- och anläggningsbidrag
+*   **Krav på LOK-stöd:** Föreningen ska för varje bidragsår också söka Statligt lokalt aktivitetsstöd (LOK) för sin verksamhet.
+*   **Verksamhetsbidrag:**
+    *   Bidragets storlek baseras på två delar: antalet registrerade sammankomster och antalet registrerade föreningsmedlemmar som deltagit på föreningens sammankomster.
+    *   Belopp per deltagare/sammankomst: Uppgift saknas (Beloppet baseras på antalet sammankomster och medlemmar, men specifika belopp per deltagare/sammankomst saknas).
+    *   Belopp per ledare: Uppgift saknas.
+    *   Grundbidrag: Uppgift saknas.
+    *   Åldersgränser: Barn, ungdomar och unga vuxna mellan 7–25 år.
+    *   Krav på sammankomst: Uppgift saknas (Definieras likt Riksidrottsförbundet).
+    *   Min/max antal deltagare: Uppgift saknas.
+    *   Antal ledare: Uppgift saknas.
+    *   Ansökningsperioder: Uppgift saknas.
+    *   Redovisningssystem: Uppgift saknas.
+    *   Sista ansökningsdag: Uppgift saknas.
+*   **Lokal- och anläggningsbidrag:**
+    *   Belopp baseras på antalet bidragsberättigade sammankomster enligt en trestegsmodell:
+        *   Mer än 400 registrerade sammankomster: 75 % av godkända kostnader.
+        *   Mellan 400 – 100 registrerade sammankomster: 55 % av godkända kostnader.
+        *   Mindre än 100 registrerade sammankomster: 45 % av godkända kostnader.
+    *   Belopp per deltagare/sammankomst: Uppgift saknas.
+    *   Belopp per ledare: Uppgift saknas.
+    *   Grundbidrag: Uppgift saknas.
+    *   Åldersgränser: Uppgift saknas.
+    *   Krav på sammankomst: Uppgift saknas (Minst 100, max mer än 400).
+    *   Min/max antal deltagare: Uppgift saknas.
+    *   Antal ledare: Uppgift saknas.
+    *   Ansökningsperioder: Uppgift saknas.
+    *   Redovisningssystem: Uppgift saknas.
+    *   Sista ansökningsdag: Uppgift saknas.
+    *   **Begränsningar:** Lokal- och anläggningsbidrag får inte vara större än åtta gånger det som utbetalas i verksamhetsbidrag.
+    *   **Minimibelopp:** Kommunen betalar inte ut bidrag till ett belopp mindre än 5000 kronor (för både verksamhetsbidrag och lokal- och anläggningsbidrag).
 
-*   **Målgrupp:** Föreningar i behov av en lokal eller anläggning.
-*   **Belopp per deltagare/sammankomst:** Procentuellt baserat på antalet bidragsberättigade sammankomster:
-    *   Mer än 400 registrerade sammankomster: 75 % av godkända kostnader.
-    *   Mellan 400 – 100 registrerade sammankomster: 55 % av godkända kostnader.
-    *   Mindre än 100 registrerade sammankomster: 45 % av godkända kostnader.
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas.
-*   **Åldersgränser:** Uppgift saknas.
-*   **Krav på sammankomst:** Bidragsberättigade sammankomster ska redoviseras.
-*   **Antal deltagare:** Uppgift saknas.
-*   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:** Uppgift saknas.
-*   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:** Uppgift saknas.
-*   **Generellt minimibelopp:** Uppgift saknas.
-*   **Minimibelopp för bidrag:** Kommunen betalar inte ut lokal- och anläggningsbidrag till ett belopp mindre än 5000 kronor.
+**Övriga intresse- och samhällsföreningar**
 
-### Övriga intresse- och samhällsföreningar
-
-*   **Belopp per deltagare/sammankomst:** Grundas på en summa per redovisad medlem.
+*   **Bidrag:** Grundas på en summa per redovisad medlem.
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
 *   **Belopp per ledare:** Uppgift saknas.
 *   **Grundbidrag:** Uppgift saknas.
 *   **Åldersgränser:** Uppgift saknas.
 *   **Krav på sammankomst:** Uppgift saknas.
-*   **Antal deltagare:** Uppgift saknas.
+*   **Min/max antal deltagare:** Uppgift saknas.
 *   **Antal ledare:** Uppgift saknas.
 *   **Ansökningsperioder:** Uppgift saknas.
 *   **Redovisningssystem:** Uppgift saknas.
 *   **Sista ansökningsdag:** Uppgift saknas.
-*   **Generellt minimibelopp:** Uppgift saknas.
-*   **Minimibelopp för bidrag:** Uppgift saknas.
+
+**Generella Villkor**
+
+*   **Generellt minimibelopp (Föreningsbidrag):** 3000 kronor (gäller inte för lokal- och anläggningsbidraget).
+*   **Minimibelopp (Verksamhets- och lokal-/anläggningsbidrag):** 5000 kronor.
 
 ---
 
 ## Gällivare
 
 Webbplats: https://gallivare.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
-_Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
+Källor:
+- [RAPPORTERINGSBLANKETT VERKSAMHETSBIDRAG.pdf, sidan 1](https://gallivare.se/download/18.a6db1af19ed455e48db22f/1781713674383/RAPPORTERINGSBLANKETT%20VERKSAMHETSBIDRAG.pdf#page=1) (poäng 40)
+
+### Aktivitetsbidrag/LOK-stöd
+
+*   **Belopp per deltagare/sammankomst (per ålder och kön):** Uppgift saknas
+*   **Belopp per ledare:** Uppgift saknas
+*   **Grundbidrag:** Uppgift saknas
+*   **Åldersgränser:** 0-5 år, 20+
+*   **Krav på sammankomst (min/max antal deltagare, minsta längd):** Uppgift saknas
+*   **Antal ledare:** Uppgift saknas
+*   **Ansökningsperioder:** Uppgift saknas
+*   **Redovisningssystem:** Närvarokortet för lokalt aktivitetsstöd
+*   **Sista ansökningsdag:** 25 februari och 25 augusti
 
 ---
 
@@ -2279,9 +2246,101 @@ Källor:
 ## Hagfors
 
 Webbplats: http://www.hagfors.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 150 sidor besökta
 
-_Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
+Källor:
+- [Föreningsbidrag och stöd - Hagfors kommun](https://www.hagfors.se/uppleva-och-gora/idrott-motion-och-friluftsliv/foreningsbidrag-och-stod) (poäng 60)
+- [Föreningsbidrag och stöd - Hagfors kommun](https://www.hagfors.se/uppleva-och-gora/idrott-motion-och-friluftsliv/foreningsbidrag-och-stod.printable) (poäng 60)
+
+### LOK-stöd (Lokalt aktivitetsstöd)
+
+*   **Belopp per deltagare/sammankomst:** Högst 25 kr/tillfälle för samman-komster med minst 5 deltagare (5–25 år).
+*   **Belopp per ledare:** Inkluderar instruktörsbidrag.
+*   **Grundbidrag:** Uppgift saknas.
+*   **Åldersgränser:** 5–25 år (för samman-komster).
+*   **Krav på sammankomst:** Minst 5 deltagare.
+*   **Antal ledare:** Uppgift saknas.
+*   **Ansökningsperioder:** 15 jan–15 feb.
+*   **Redovisningssystem:** Uppgift saknas.
+*   **Sista ansökningsdag:** 15 feb.
+
+### Anläggningsbidrag
+
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
+*   **Belopp per ledare:** Uppgift saknas.
+*   **Grundbidrag:** Täckning av driftkostnader (minst 500 kr/år). Upp till 75 procent av godkända kostnader (max 60 000 kr/år).
+*   **Åldersgränser:** Uppgift saknas.
+*   **Krav på sammankomst:** Uppgift saknas.
+*   **Antal ledare:** Uppgift saknas.
+*   **Ansökningsperioder:** 15 juni–15 aug.
+*   **Redovisningssystem:** Uppgift saknas.
+*   **Sista ansökningsdag:** 15 aug.
+
+### Ledarutbildning
+
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
+*   **Belopp per ledare:** Täcker kurs, material och resa (max 200 kr/dag) samt förlorad arbetsinkomst (300 kr/dag).
+*   **Grundbidrag:** Uppgift saknas.
+*   **Åldersgränser:** Uppgift saknas.
+*   **Krav på sammankomst:** Uppgift saknas.
+*   **Antal ledare:** Uppgift saknas.
+*   **Ansökningsperioder:** Löpande under året.
+*   **Redovisningssystem:** Uppgift saknas.
+*   **Sista ansökningsdag:** Uppgift saknas.
+
+### Evenemang och utveckling
+
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
+*   **Belopp per ledare:** Uppgift saknas.
+*   **Grundbidrag:** För planerade aktiviteter som främjar föreningsliv, integration och mångfald.
+*   **Åldersgränser:** Uppgift saknas.
+*   **Krav på sammankomst:** Uppgift saknas.
+*   **Antal ledare:** Uppgift saknas.
+*   **Ansökningsperioder:** 15 okt–15 nov (nya evenemang söks löpande).
+*   **Redovisningssystem:** Uppgift saknas.
+*   **Sista ansökningsdag:** Uppgift saknas.
+
+### Lokalhållande föreningar
+
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
+*   **Belopp per ledare:** Uppgift saknas.
+*   **Grundbidrag:** För föreningar som upplåter och hyr ut uppvärmda lokaler till allmänheten året runt.
+*   **Åldersgränser:** Uppgift saknas.
+*   **Krav på sammankomst:** Uppgift saknas.
+*   **Antal ledare:** Uppgift saknas.
+*   **Ansökningsperioder:** 15 april–15 maj.
+*   **Redovisningssystem:** Uppgift saknas.
+*   **Sista ansökningsdag:** 15 maj.
+
+### Bevarandebidrag
+
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
+*   **Belopp per ledare:** Uppgift saknas.
+*   **Grundbidrag:** Exklusivt för hembygdsföreningar som vårdar och tillgängliggör museala miljöer.
+*   **Åldersgränser:** Uppgift saknas.
+*   **Krav på sammankomst:** Uppgift saknas.
+*   **Antal ledare:** Uppgift saknas.
+*   **Ansökningsperioder:** 15 april–15 maj.
+*   **Redovisningssystem:** Uppgift saknas.
+*   **Sista ansökningsdag:** 15 maj.
+
+### Studieförbund
+
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
+*   **Belopp per ledare:** Uppgift saknas.
+*   **Grundbidrag:** Kommunalt stöd baserat på studieförbundets ordinarie verksamhet.
+*   **Åldersgränser:** Uppgift saknas.
+*   **Krav på sammankomst:** Uppgift saknas.
+*   **Antal ledare:** Uppgift saknas.
+*   **Ansökningsperioder:** Senast 15 maj.
+*   **Redovisningssystem:** Uppgift saknas.
+*   **Sista ansökningsdag:** 15 maj.
+
+### Grundläggande villkor för evenemang- och utvecklingsbidrag (Gäller även andra bidrag)
+
+*   **Krav på medlemmar:** Minst 10 aktiva medlemmar (varav minst 80 procent i kommunen).
+*   **Medlemsavgift:** Minst 50 kr (från 20 år) eller 25 kr (under 20 år).
+*   **Övriga krav:** Föreningen måste ha godkända stadgar, och verksamheten ska motverka utslagning, rasism och isolering samt främja jämställdhet och integration. Hagfors kommuns logotyp måste användas i all marknadsföring av evenemanget.
 
 ---
 
@@ -2341,45 +2400,14 @@ Källor:
 ## Hallstahammar
 
 Webbplats: http://www.hallstahammar.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 150 sidor besökta
 
 Källor:
 - [d78b4430-fc7b-408b-9c18-534304f54007, sidan 9](https://evolutiondokument.hallstahammar.se/download/d78b4430-fc7b-408b-9c18-534304f54007#page=9) (poäng 50)
+- [Idrottsstipendium - Hallstahammars kommun](https://www.hallstahammar.se/kultur-och-fritid/foreningsliv/stipendier/idrottsstipendium) (poäng 40)
+- [Idrottsstipendium - Hallstahammars kommun](https://www.hallstahammar.se/kultur-och-fritid/foreningsliv/stipendier/idrottsstipendium.printable) (poäng 40)
 
-### Aktivitetsbidrag (Verksamhetsbidrag)
-
-#### Gruppverksamhet
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas (Bidrag beräknas utifrån planerad verksamhet med ett schablonbelopp per verksamhetsgrupp och antal sammankomster).
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas.
-*   **Åldersgränser:** 6–20 år.
-*   **Krav på sammankomst:** Minst 3 närvarande deltagare; minst 5 planerade och redovisade sammankomster; ledarledd verksamhet som pågår i minst 60 minuter.
-*   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:** Uppgift saknas.
-*   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:** Uppgift saknas.
-
-#### Utbildningsverksamhet
-*   **Belopp per deltagare/sammankomst:** Högst 300 kr/dag och deltagare.
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas.
-*   **Åldersgränser:** Gäller för alla åldrar.
-*   **Krav på sammankomst:** Utbildningen ska omfatta minst sex timmar.
-*   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:** Uppgift saknas.
-*   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:** Uppgift saknas.
-
-**Schablonbelopp baserat på antal sammankomster (för verksamhetsgrupp):**
-*   5–10 sammankomster: 7 000 kr
-*   11–15 sammankomster: 1 250 kr
-*   16–20 sammankomster: 1 600 kr
-*   21–30 sammankomster: 1 950 kr
-*   31–40 sammankomster: 2 300 kr
-*   41–50 sammankomster: 3 050 kr
-*   51–60 sammankomster: 3 800 kr
-*   61–75 sammankomster: 4 550 kr
-*   76– sammankomster: 5 300 kr
+Ingen information om aktivitetsbidrag hittades.
 
 ---
 
@@ -2432,7 +2460,7 @@ Källor:
 ## Hammarö
 
 Webbplats: http://www.hammaro.se/  
-Insamlat: 2026-12-23, 18 sidor besökta
+Insamlat: 2026-12-24, 15 sidor besökta
 
 Källor:
 - [Bidrag, stöd och stipendier | Hammarö kommun](https://hammaro.se/uppleva-och-gora/foreningar-foreningsliv/bidrag-stod-och-stipendier) (poäng 181)
@@ -2441,9 +2469,16 @@ Källor:
 ### Kommunalt aktivitetsstöd (7-25 år)
 
 **Belopp per deltagare/sammankomst:**
-*   Belopp per deltagartillfälle: Fastställs årligen av bidragshandläggande nämnd.
+*   Belopp per deltagartillfälle: Bidragshandläggande nämnd fastställer årligen belopp per deltagartillfälle.
 *   Belopp per ledare: Uppgift saknas.
+
+**Grundbidrag:**
 *   Grundbidrag: Uppgift saknas.
+
+**Åldersgränser:**
+*   Deltagare: 7-25 år.
+*   Ledare: 13-25 år.
+*   Verksamhet för personer med funktionsnedsättning: Ingen övre åldersgräns.
 
 **Krav på sammankomst:**
 *   Minsta antal deltagare: Minst 3 bidragsberättigade deltagare utöver ledare.
@@ -2458,127 +2493,45 @@ Källor:
 *   Redovisningsperioder: 1 januari - 30 juni samt 1 juli - 31 december.
 
 **Redovisningssystem:**
-*   Närvarokort (eller godkänd digital registrering) ska ifyllas vid varje gruppaktivitet.
-*   Även närvaroregistrering via RF:s IdrottOnline är godkänd.
+*   Uppgift saknas (Närvarokort eller godkänd digital registrering, t.ex. RF:s IdrottOnline).
 
 **Sista ansökningsdag:**
-*   För höstens verksamhet: Senast 25 februari.
-*   För vårens verksamhet: Senast 25 augusti.
+*   För höstens verksamhet: Senast 25 augusti.
+*   För vårens verksamhet: Senast 25 februari.
 
 ---
 
 ## Haninge
 
 Webbplats: http://www.haninge.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 68 sidor besökta
 
 Källor:
 - [Bidrag till idrotts- och friluftsföreningar - Haninge kommun](https://www.haninge.se/uppleva-och-gora/foreningar/foreningsbidrag/idrott-och-ovrigabidrag-kultur-fritid/) (poäng 220)
+- [riktlinje-for-ekonomiskt-stod-ikfn-2026.pdf, sidan 12](https://www.haninge.se/492b39/globalassets/globala-katalogen/styrdokument/regler-och-styrande-dokument/uppleva-och-gora/riktlinje-for-ekonomiskt-stod-ikfn-2026.pdf#page=12) (poäng 90)
 - [Ansök om bidrag för idrotts- och friluftsföreningar - Haninge kommun](https://www.haninge.se/sjalvservice/foreningsbidrag---idrotts--och-friluftsforeningar/) (poäng 80)
-- [Aktivitetsstöd (LOK) - Haninge kommun](https://www.haninge.se/uppleva-och-gora/foreningar/rbok/narvaro/) (poäng 45)
+
+Här är en sammanställning av reglerna för kommunens aktivitetsbidrag/LOK-stöd baserat på den tillhandahållna texten:
 
 ### Lokalt aktivitetsstöd (LOK)
 
-*   **Belopp per deltagare/sammankomst:** Nämnden beslutar årligen om hur stort bidragsbeloppet är per sammankomst och per deltagare.
+*   **Belopp per deltagare/sammankomst:** Nämnden beslutar årligen om hur stort bidragsbeloppet är per sammankomst och per deltagare. (Exakta belopp saknas).
 *   **Belopp per ledare:** Uppgift saknas.
 *   **Grundbidrag:** Uppgift saknas.
 *   **Åldersgränser:** Bidragsberättigade deltagare är medlemmar i föreningen som fyller minst 7 år och högst 20 år under det år ansökan gäller. Medlemmar med funktionsnedsättning är bidragsberättigade oavsett ålder.
 *   **Krav på sammankomst:**
     *   Minst 3 bidragsberättigade deltagare utöver ledaren.
-    *   Aktiviteten ska pågå i minst 45 minuter.
-    *   En av föreningen utsedd ledare ska vara minst 13 år och vara närvarande under hela aktiviteten.
-*   **Antal ledare:** Minst 1 ledare (som ska vara minst 13 år).
+    *   Aktiviteten ska pågå i minst 45 minuter där minst 3 bidragsberättigade deltagare utöver ledaren deltar samtidigt.
+*   **Antal ledare:** En av föreningen utsedd ledare ska vara minst 13 år och vara närvarande under hela aktiviteten. Ledaren får inte vara ansvarig för flera gruppaktiviteter samtidigt.
 *   **Ansökningsperioder:**
     *   För aktiviteter genomförda under perioden 1 januari–30 juni: Sista ansökningsdag är 25 augusti.
     *   För aktiviteter genomförda under perioden 1 juli–31 december: Sista ansökningsdag är 25 februari.
-*   **Redovisningssystem:** DAK-fil (kan importeras i Rbok).
-*   **Sista ansökningsdag:** Varierar beroende på period (25 augusti eller 25 februari).
+*   **Redovisningssystem:** Kommunens digitala ansökningssystem (Rbok).
+*   **Sista ansökningsdag:** 25 augusti (för första halvåret) och 25 februari (för andra halvåret).
 
 ***
 
-### Föreningsdriven öppen idrottsverksamhet i anslutning till skoldagens slut
-
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas.
-*   **Åldersgränser:** Verksamheten ska vara öppen för alla i årskurs 4–9.
-*   **Krav på sammankomst:** Uppgift saknas.
-*   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:** Stödet söks en gång årligen.
-*   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:** 1 april.
-
-***
-
-### Föreningsdrivna trivselvandringar
-
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas.
-*   **Åldersgränser:** Alla deltagare ska vara över 18 år.
-*   **Krav på sammankomst:**
-    *   Vandringen ska pågå i minst fyra timmar.
-    *   Minst tre personer ska delta.
-*   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:** Gäller kommande kalenderår.
-*   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:** 15 november 2027.
-
-***
-
-### Föreningsdriven öppen verksamhet inriktning nattidrott
-
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas.
-*   **Åldersgränser:** Verksamheten ska vara öppen för alla 13–20 år.
-*   **Krav på sammankomst:** Uppgift saknas.
-*   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:** Stödet söks en gång årligen.
-*   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:** 1 oktober.
-
-***
-
-### Förstärkt jämställdhetsbidrag
-
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas.
-*   **Åldersgränser:** Uppgift saknas.
-*   **Krav på sammankomst:** Uppgift saknas.
-*   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:** Ansökan och redovisning sker i samband med ansökan om lokalt aktivitetsbidrag.
-*   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:** Uppgift saknas.
-
-***
-
-### Förstärkt ridbidrag
-
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas.
-*   **Åldersgränser:** Uppgift saknas.
-*   **Krav på sammankomst:** Uppgift saknas.
-*   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:** I samband med ansökan om lokalt aktivitetsbidrag.
-*   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:** Uppgift saknas.
-
-***
-
-### Förstärkt scoutbidrag
-
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas.
-*   **Åldersgränser:** Uppgift saknas.
-*   **Krav på sammankomst:** Uppgift saknas.
-*   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:** I samband med ansökan om lokalt aktivitetsbidrag.
-*   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:** Uppgift saknas.
+*Observera: Texten nämner även andra bidrag som har specifika regler (t.ex. Föreningsdriven öppen idrottsverksamhet i anslutning till skoldagens slut, där ledararvoden max 200 kr/h per ledare nämns, men detta är inte LOK-stödet).*
 
 ---
 
@@ -2614,7 +2567,7 @@ Källor:
 ## Heby
 
 Webbplats: http://www.heby.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 
@@ -2739,61 +2692,66 @@ Källor:
 ## Herrljunga
 
 Webbplats: https://www.herrljunga.se/  
-Insamlat: 2026-12-23, 22 sidor besökta
+Insamlat: 2026-12-24, 103 sidor besökta
 
 Källor:
 - [Aktivitetsstöd - Herrljunga kommun](https://www.herrljunga.se/uppleva-och-gora/foreningsliv-stod-och-bidrag-till-civilsamhallet/stod-och-bidrag/aktivitetsstod) (poäng 161)
 - [Våra bidrag och stöd - Herrljunga kommun](https://www.herrljunga.se/uppleva-och-gora/foreningsliv-stod-och-bidrag-till-civilsamhallet/stod-och-bidrag/vara-bidrag-och-stod) (poäng 161)
-- [Föreningsregistret - Herrljunga kommun](https://www.herrljunga.se/uppleva-och-gora/foreningsliv-stod-och-bidrag-till-civilsamhallet/foreningsregistret) (poäng 75)
+- [Avgifter äldreomsorg - Herrljunga kommun](https://www.herrljunga.se/omsorg-och-stod/aldre-och-seniorer/avgifter-aldreomsorg) (poäng 60)
 
 ### Aktivitetsstöd
 
 **Syfte**
-Att bidra till föreningslivet genom att uppmuntra till en meningsfull och stärkande ledarledd barn och ungdomsverksamhet.
+*   Att bidra till föreningslivet genom att uppmuntra till en meningsfull och stärkande ledarledd barn och ungdomsverksamhet.
 
 **Villkor**
 *   Stöd utgår för sammankomster och deltagartillfällen som sker i föreningens regi.
-*   Stödberättigande deltagare är personer 7-25 år som är medlemmar i föreningen.
+*   **Stödberättigande deltagare:** Personer 7-25 år som är medlemmar i föreningen.
 *   Minst 70% av den verksamhet som ska ligga till grund för stöd ska vara knuten till föreningens godkända verksamhet, resterande 30% kan vara därtill naturligt anknuten verksamhet.
 
 **Krav på sammankomst**
-*   Sammankomsterna ska vara ledarledda gruppaktiviteter.
-*   En sammankomst ska omfatta minst 3 stödberättigade deltagare utöver ledare.
-*   En sammankomst ska pågå minst 60 minuter och innehålla gemensam samling och avslutning.
+*   **Inriktning:** Ska vara i linje med föreningens verksamhet och idé för barn och ungdom, och särskilt inriktas mot att:
+    *   Utveckla alla barns och ungdomars möjligheter till allsidig fritidsaktivitet efter vars och ens fysiska och psykiska förutsättning.
+    *   Utveckla kvalititeten i det lokala föreningslivets barn och ungdomsverksamhet, så att verksamheten främjar en god etik, ökat deltagande, ideellt engagemang, jämställdhet och integration.
+*   **Typ:** Ska vara en ledarledd gruppaktivitet.
+*   **Deltagare:**
+    *   Ska omfatta minst 3 stödberättigade deltagare utöver ledare.
+    *   En deltagare får endast räknas en gång per dag och förening.
+    *   Föreningen kan få föreningsstöd för maximalt 30 deltagare per sammankomst.
+    *   För deltagare och ledare inom idrott för funktionshindrade (parasport) finns ingen övre åldersgräns.
+*   **Tid:**
+    *   Ska pågå minst 60 minuter och innehålla gemensam samling och avslutning.
+*   **Ledare:**
+    *   Ska ha rimliga kvalifikationer och vara utsedd av föreningen.
+    *   Ledare ska vara lägst 13 år och kan inte redovisningsmässigt vara ansvarig för flera grupper samtidigt.
 
-**Ledare**
-*   Ledare ska ha rimliga kvalifikationer och vara utsedd av föreningen.
-*   Ledare ska vara lägst 13 år och kan inte redovisningsmässigt vara ansvarig för flera grupper samtidigt.
+**Redovisning och Administration**
+*   **Redovisning:** Vid varje aktivitet ska närvaro på deltagare och ledare redovisas. Redovisningen ska vara en sammanställning som inkluderar föreningens namn, verksamhet, aktivitet, plats, datum, tider, deltagares och ledares namn, födelsedata, kön och närvaro. Redovisningen ska undertecknas av ansvarig ledare.
+*   **Närvaroregistrering:**
+    *   Föreningar anslutna till Riksidrottsförbundet kan föra närvaro i LOK.
+    *   Föreningar anslutna till annat förbund kan föra närvaro i Kommunens föreningsregister eller bifoga en DAK-fil.
+    *   Föreningar som inte för närvaro i föreningsregistret eller annan organisations närvarosystem eller där föreningen inte kan ladda ned en DAK-fil måste fylla i en sammanställning gjord för aktiviteter som avser ansökningsperioden och bifoga kopior på deltagartillfällen samt sammanställning med ansökan.
 
-**Belopp per deltagare/sammankomst**
-*   Belopp per deltagare/sammankomst: Uppgift saknas.
-*   Belopp per ledare: Uppgift saknas.
-*   Grundbidrag: Uppgift saknas.
+**Ekonomiska Bidrag/Belopp**
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
+*   **Belopp per ledare:** Uppgift saknas.
+*   **Grundbidrag:** Uppgift saknas.
 
-**Åldersgränser**
-*   Stödberättigande deltagare: 7-25 år.
-*   För deltagare och ledare inom idrott för funktionshindrade (parasport): Ingen övre åldersgräns.
+**Ansökningsperioder och Tider**
+*   **Antal ansökningsperioder:** Två gånger per år.
+*   **Vårperiod (1/1-30/6):**
+    *   Ansökningsdatum senast 25 augusti.
+*   **Höstperiod (1/7-31/12):**
+    *   Ansökningsdatum senast 25 februari (OBS: Flyttat fram till 6 mars på grund av störningar).
+*   **Årshandlingar:** Senast 1 maj.
 
-**Antal deltagare/ledare**
-*   Maximalt antal deltagare per sammankomst: 30.
+**Systemkrav**
+*   **Ansökningssystem:** Ansökan görs via Herrljunga Föreningsregistret.
+*   **Redovisningssystem:** Föreningar kan använda LOK (för Riksidrottsförbundet), Kommunens föreningsregister, eller bifoga en DAK-fil.
 
-**Ansökningsperioder**
-*   **Höst:** Perioden 1 juli till 31 december. Sista ansökningsdag: 25 februari (OBS: Flyttat till 6 mars).
-*   **Vår:** Perioden 1 januari till 30 juni. Sista ansökningsdag: 25 augusti.
-
-**Redovisningssystem**
-*   Föreningar anslutna till Riksidrottsförbundet kan föra närvaro i LOK.
-*   Föreningar anslutna till annat förbund kan föra närvaro i Kommunens föreningsregister eller bifoga en DAK-fil.
-*   Föreningar som inte för närvaro i föreningsregistret eller annat organisationssystem: Måste fylla i en sammanställning och bifoga kopior på deltagartillfällen samt sammanställning med ansökan.
-
-**Sista ansökningsdag**
-*   För höstens aktiviteter: Senast 6 mars (ursprungligen 25 februari).
-*   För vårens aktiviteter: Senast 25 augusti.
-
-**Övriga krav**
-*   Föreningen måste ha en alkohol- och drogpolicy samt en utsedd droginformatör.
-*   Krav på jämställdhetspolicy/värdegrundspolicy (krav från 2023).
-*   Årshandlingar ska senast inkomma 1 maj.
+**Övriga Krav**
+*   **Alkohol/Drogpolicy:** Föreningen måste ha en alkohol- och drogpolicy samt en utsedd droginformatör.
+*   **Jämställdhetspolicy:** Krav sedan 2023 är att föreningar har en antagen jämställdhetspolicy/värdegrundspolicy eller kan visa att arbetet påbörjats.
 
 ---
 
@@ -3152,7 +3110,7 @@ Syftet med bidraget är att stödja föreningsdriven barn- och ungdomsidrott.
 ## Hällefors
 
 Webbplats: http://www.hellefors.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 124 sidor besökta
 
 Källor:
 - [Föreningsstöd - Hällefors kommun](https://www.hellefors.se/foreningsstod.html) (poäng 60)
@@ -3161,42 +3119,30 @@ Källor:
 
 ### Aktivitetsbidrag
 
-**Belopp per deltagare/sammankomst:**
-*   Uppgift saknas
+**Belopp per deltagare/sammankomst:** Uppgift saknas
+**Belopp per ledare:** Uppgift saknas
+**Grundbidrag:** Uppgift saknas
+**Åldersgränser:** Barn och ungdomar är en prioriterad målgrupp.
+**Krav på sammankomst (min/max antal deltagare):** Uppgift saknas
+**Minsta längd:** Uppgift saknas
+**Antal ledare:** Uppgift saknas
+**Ansökningsperioder:** Uppgift saknas
+**Redovisningssystem:** Uppgift saknas
+**Sista ansökningsdag:** Senast en månad före genomförandet (Undantaget är ansökningar som inkommer vecka 26–32 då två månaders framförhållning gäller).
 
-**Belopp per ledare:**
-*   Uppgift saknas
+**Bidragskriterier:**
+*   Sökande förening ska följa de allmänna villkoren.
+*   Sökande förening ska ha minst 10 medlemmar i åldern 6–20 år.
+*   Sökande ska beskriva vad aktiviteten tillför målgruppen och kommunen.
+*   Aktiviteterna ska bedrivas i Hällefors kommun.
+*   Sökande ska ange eventuella övriga bidragsgivare i sin ansökan.
+*   Bidraget kan inte beviljas retroaktivt.
 
-**Grundbidrag:**
-*   Uppgift saknas
-
-**Åldersgränser:**
-*   Prioriterad målgrupp: Barn och ungdomar.
-*   Krav på medlemmar i åldern 6–20 år: Minst 10 medlemmar.
-
-**Krav på sammankomst:**
-*   Uppgift saknas
-
-**Antal ledare:**
-*   Uppgift saknas
-
-**Ansökningsperioder:**
-*   Senast en månad före genomförandet.
-*   Undantag: Ansökningar som inkommer vecka 26–32, då två månaders framförhållning gäller.
-
-**Redovisningssystem:**
-*   Uppgift saknas
-
-**Sista ansökningsdag:**
-*   Uppgift saknas
-
-***
-
-**Allmänna villkor för bidragsberättigande (gäller även aktivitetsbidrag):**
-*   Föreningen ska ha minst 15 medlemmar. Dessa ska under senaste verksamhetsåret varit registrerad medlem och betalt fastställd medlemsavgift.
+**Allmänna villkor (för att föreningen ska bli berättigad till bidrag):**
+*   Föreningen ska ha minst 15 medlemmar. Medlemmarna ska under senaste verksamhetsåret varit registrerad medlem och betalt fastställd medlemsavgift.
 *   Föreningen ska ha varit verksam i minst sex månader, vara aktiv och bedriva en verksamhet av ideell och allmännyttig karaktär för kommunens invånare.
 *   Föreningen ska ha godkända stadgar, vald styrelse och organisationsnummer.
-*   Föreningen ska ha sin hemvist, bedriva sin huvudsakliga och regelbundna verksamhet och minst 51 procent av medlemmarna boende i Hällefors kommun.
+*   Föreningen ska ha sin hemvist, bedriva sin huvudsakliga och regelbundna verksamhet och ha minst 51 procent av medlemmarna boende i Hällefors kommun.
 *   Föreningen ska vara registrerad i kommunens föreningsregister.
 *   Föreningen ska tillhöra en riksorganisation där så är möjligt.
 *   Föreningen ska vara öppen för alla människor (oavsett kön, ålder, religionstillhörighet, sexuell läggning, nationalitet, fysiska eller psykiska förutsättningar) och präglas av demokratiska principer.
@@ -3289,7 +3235,7 @@ Källor:
 ## Härryda
 
 Webbplats: http://www.harryda.se/  
-Insamlat: 2026-12-23, 7 sidor besökta
+Insamlat: 2026-12-24, 150 sidor besökta
 
 _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 
@@ -3298,7 +3244,7 @@ _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 ## Hässleholm
 
 Webbplats: http://www.hassleholm.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [Regler och riktlinjer för stöd 2026.pdf, sidan 7](https://www.hassleholm.se/download/18.4a95204f19a7180d0601ed2/1762854437865/Regler%20och%20riktlinjer%20f%C3%B6r%20st%C3%B6d%202026.pdf#page=7) (poäng 110)
@@ -3314,42 +3260,44 @@ Bidraget ges till friluftsförening, handikappföreningar, idrottsföreningar, n
 *   **Regelbunden verksamhet:** Föreningen ska ha haft en regelbunden verksamhet med minst 10 sammankomster per halvår i linje med sin verksamhetsidé.
 *   **Deltagartillfällen:** Föreningen ska ha redovisat minst 50 deltagartillfällen för varje period (halvår).
 *   **Sammankomstkrav:**
-    *   Minst 3 och max 30 bidragsberättigade deltagare utöver ledare.
-    *   Sammankomsten ska vara ledarledd.
-    *   Ledare ska vara en av föreningen utsedd person 13 år eller äldre, med uppdrag att leda föreningens verksamhetstillfälle.
-    *   Sammankomsten ska pågå i minst 60 minuter (inklusive samling och omklädning) och innehålla gemensam start och avslut.
-*   **Bidrag per deltagare/sammankomst:** Uppgift saknas.
+    *   **Ledare:** Sammankomsten ska vara ledarledd.
+    *   **Deltagare:** Minst 3 och max 30 bidragsberättigade deltagare utöver ledare.
+    *   **Ledare:** Ledare avses vara en förening utsedd person 13 år eller äldre, med uppdrag att leda föreningens verksamhetstillfälle.
+    *   **Längd:** Sammankomsten ska pågå i minst 60 minuter (inklusive samling och omklädning) och innehålla gemensam start och avslut.
+*   **Bidragsgivning:** Bidrag ges till en och samma förening endast en gång per dag och deltagare.
+*   **Närvaro:** Närvaron måste registreras i ett godkänt digitalt närvarosystem i direkt anslutning till sammankomsten.
+*   **Idrottsföreningar:** Ingen toppning får förekomma för barn upp till och med 12-årsverksamhet. Föreningen måste beskriva i verksamhetsplan, policy eller motsvarande hur man arbetar med ungdomsverksamhet under 13 år vad gäller att motverka toppning.
+*   **Arrangörer:** Arrangör av lägerskola, cup, turnering, match, tävling etcetera kan endast tillgodoräkna sig bidrag för deltagare från den egna föreningen.
+*   **Ej bidragsberättigade aktiviteter:** Studiecirklar eller motsvarande kursverksamhet, drop-in-verksamhet, teaterbesök, besök på idrottsevenemang, skolundervisning, läxhjälp, konfessionell verksamhet, årsmöte eller fester.
+
+**Belopp och Bidragsberäkning**
+*   **Belopp per deltagare/sammankomst:** Beräknas baserat på antalet godkända deltagartillfällen i aktivitetsstödet som betalades ut föregående år.
+    *   0–99 bidragsberättigade deltagartillfällen: max 16 000 kr
+    *   100–299 bidragsberättigade deltagartillfällen: max 40 000 kr
+    *   300–999 bidragsberättigade deltagartillfällen: max 80 000 kr
+    *   1 000–1 999 bidragsberättigade deltagartillfällen: max 110 000 kr
+    *   2 000–2 999 bidragsberättigade deltagartillfällen: max 125 000 kr
+    *   3 000–3 999 bidragsberättigade deltagartillfällen: max 140 000 kr
+    *   4 000–4 999 bidragsberättigade deltagartillfällen: max 155 000 kr
+    *   5 000–5 999 bidragsberättigade deltagartillfällen: max 170 000 kr
+    *   6 000–6 999 bidragsberättigade deltagartillfällen: max 195 000 kr
+    *   7 000 och fler bidragsberättigade deltagartillfällen: max 210 000 kr
 *   **Belopp per ledare:** Uppgift saknas.
 *   **Grundbidrag:** Uppgift saknas.
-*   **Åldersgränser:** Barn och ungdomar i åldern 7–20 år. FSS-verksamhet oavsett ålder.
+*   **Åldersgränser:** Barn och ungdomar 7–20 år, eller FSS oavsett ålder.
+*   **Krav på sammankomst (min/max antal deltagare):** Minst 3 och max 30 bidragsberättigade deltagare utöver ledare.
+*   **Krav på sammankomst (minsta längd):** Minst 60 minuter.
 *   **Antal ledare:** Minst en utsedd person 13 år eller äldre.
 *   **Ansökningsperioder:**
-    *   För perioden 1 juli–31 december: Senast den 25 februari ska periodrapporten (ansökan) vara inskickad.
-    *   För perioden 1 januari–30 juni: Senast 25 augusti ska periodrapporten vara inskickad.
-*   **Redovisningssystem:** Närvaron måste registreras i ett godkänt digitalt närvarosystem. Föreningen måste administrera aktivitetsbidraget genom kommunens närvarosystem eller via externt närvarosystem som är godkänt av kultur- och fritidsförvaltningen.
+    *   Period 1 juli–31 december: Senast 25 februari.
+    *   Period 1 januari–30 juni: Senast 25 augusti.
+*   **Redovisningssystem:** Måste registreras i kommunens närvarosystem eller via externt närvarosystem godkänt av kultur- och fritidsförvaltningen.
 *   **Sista ansökningsdag:** För perioden 1 juli–31 december: Senast 25 februari. För perioden 1 januari–30 juni: Senast 25 augusti.
 
-**Övriga villkor**
-*   Bidrag ges till en och samma förening endast en gång per dag och deltagare.
-*   Närvaron måste registreras i ett godkänt digitalt närvarosystem i direkt anslutning till sammankomsten.
-*   För idrottsföreningar gäller att ingen toppning får förekomma för barn upp till och med 12-årsverksamhet.
-*   Ej bidragsberättigade aktiviteter inkluderar studiecirklar, drop-in-verksamhet, teaterbesök, besök på idrottsevenemang, skolundervisning, läxhjälp, konfessionell verksamhet, årsmöte eller fester.
-
-**Maxbelopp (Baserat på godkända deltagartillfällen föregående år)**
-*   0–99 deltagartillfällen: max 16 000 kr
-*   100–299 deltagartillfällen: max 40 000 kr
-*   300–999 deltagartillfällen: max 80 000 kr
-*   1 000–1 999 deltagartillfällen: max 110 000 kr
-*   2 000–2 999 deltagartillfällen: max 125 000 kr
-*   3 000–3 999 deltagartillfällen: max 140 000 kr
-*   4 000–4 999 deltagartillfällen: max 155 000 kr
-*   5 000–5 999 deltagartillfällen: max 170 000 kr
-*   6 000–6 999 deltagartillfällen: max 195 000 kr
-*   7 000 och fler deltagartillfällen: max 210 000 kr
-
-**Utbetalning**
-*   Vårens aktiviteter: i september.
-*   Höstens aktiviteter: i april.
+**Viktiga avstämningar:**
+*   Om periodrapporten skickas in efter 25 februari respektive 25 augusti, minskas bidraget med 25 %.
+*   Föreningar som skickar in periodrapporten efter 31 mars respektive 30 september får inte något bidrag.
+*   Utbetalning sker i september för vårens aktiviteter och i april för höstens aktiviteter.
 
 ---
 
@@ -3557,48 +3505,40 @@ Källor:
 ## Jokkmokk
 
 Webbplats: http://www.jokkmokk.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 114 sidor besökta
 
 Källor:
 - [Lovaktiviteter](https://www.jokkmokk.se/kultur-och-fritid/foereningar-och-foereningsliv/lovaktiviteter/) (poäng 110)
+- [Riktlinjer för serveringstillstånd](https://www.jokkmokk.se/naeringsliv-och-utveckling/tillstaand-regler-och-tillsyn/taxor-och-riktlinjer/riktlinjer-foer-serveringstillstaand/) (poäng 45)
 
-### Aktivitetsbidrag/LOK-stöd
+### Aktivitetsbidrag för lovaktiviteter
 
-**Ansökningskriterier för aktiviteten:**
-*   Måste rikta sig till barn och unga i Jokkmokks kommun som har lov.
-*   Måste vara öppna för alla intresserade (inte bara föreningens egna medlemmar).
-*   Måste vara avgiftsfria för deltagarna.
+*   **Syfte:** Bidrag för föreningar, organisationer och kulturarbetare för att genomföra aktiviteter under skolloven.
+*   **Krav på aktiviteten:**
+    *   Måste rikta sig till barn och unga i Jokkmokks kommun som har lov.
+    *   Måste vara öppna för alla intresserade (inte bara föreningens egna medlemmar).
+    *   Måste vara avgiftsfria för deltagarna.
+*   **Belopp per deltagare/sammankomst:**
+    *   Fika/enklare förtäring: 25 kr per deltagare.
+    *   Måltid (t.ex. hamburgare): 50 kr per deltagare.
+*   **Belopp per ledare:**
+    *   Ledare upp till 20 år: 100 kr/timme.
+    *   Ledare över 20 år: Uppgift saknas (Kan ansöka om ospecificerad omkostnadsersättning).
+*   **Grundbidrag:** Uppgift saknas.
+*   **Åldersgränser:** Aktiviteterna ska rikta sig till barn och unga.
+*   **Krav på sammankomst:** Uppgift saknas (Man kan göra en uppskattning av hur många barn/unga som deltar).
+*   **Antal ledare:** Uppgift saknas.
+*   **Ansökningsperioder:** För höstlovsaktiviteter.
+*   **Redovisningssystem:** Uppgift saknas.
+*   **Sista ansökningsdag:** 1 oktober (för höstlovsaktiviteter).
 
-**Belopp per deltagare/sammankomst:**
-*   Fika/enklare förtäring: 25 kr per deltagare.
-*   Måltid (till exempel hamburgare): 50 kr per deltagare.
+### Uppskattning av kostnader för anläggning/redskap
 
-**Belopp per ledare:**
-*   Ledare upp till 20 år: 100 kr/timme.
-*   Ledare över 20 år: Uppgift saknas (Kan ansöka om ospecificerad omkostnadsersättning).
+*   **Föreningar som använder kommunägd/driven anläggning men har egna redskap/material:** Upp till 500 kr per aktivitetstillfälle.
+*   **Föreningar som själva driver en egen anläggning:** Upp till 1 000 kr per aktivitetstillfälle.
 
-**Grundbidrag:**
-*   Uppgift saknas.
-
-**Åldersgränser:**
-*   Aktiviteterna ska riktas till barn och unga i Jokkmokks kommun.
-*   Arvode för ledare: Upp till 20 år.
-
-**Krav på sammankomst:**
-*   Min/max antal deltagare: Uppskattning av antal barn/unga som deltar.
-*   Minsta längd: Uppgift saknas.
-
-**Antal ledare:**
-*   Uppgift saknas.
-
-**Ansökningsperioder:**
-*   Höstlovsaktiviteter: Sista ansökningsdag är 1 oktober.
-
-**Redovisningssystem:**
-*   Uppgift saknas.
-
-**Sista ansökningsdag:**
-*   För höstlovsaktiviteter: 1 oktober.
+### Ansökan
+*   **Hur man ansöker:** Skicka mail till kristina.jonsson@jokkmokk.se.
 
 ---
 
@@ -3671,7 +3611,7 @@ _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 ## Kalix
 
 Webbplats: http://www.kalix.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 
@@ -3756,20 +3696,49 @@ Källor:
 ## Karlshamn
 
 Webbplats: http://www.karlshamn.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
+- [Föreningsbidraget höjs för första gången på flera år - Karlshamns kommun](https://www.karlshamn.se/nyhetsarkiv/foreningsbidraget-hojs-for-forsta-gangen-pa-flera-ar/) (poäng 115)
 - [6.5-Riktlinjer-for-bidrag-till-ungdomsforeningar-2025-09-29-1.pdf, sidan 3](https://www.karlshamn.se/wp-content/uploads/6.5-Riktlinjer-for-bidrag-till-ungdomsforeningar-2025-09-29-1.pdf#page=3) (poäng 60)
 - [Aktivitetsstöd för föreningar - Karlshamns kommun](https://www.karlshamn.se/omsorg-och-hjalp/ekonomi-ekonomiskt-bistand/kommunalt-aktivitetsstod/) (poäng 45)
 
-Ingen information om aktivitetsbidrag hittades.
+### Aktivitetsbidrag
+
+*   **Belopp per deltagare/sammankomst:** Bidraget höjs från 10 kr till 12 kr per person och aktivitetstillfälle.
+*   **Belopp per ledare:** Uppgift saknas.
+*   **Grundbidrag:** Uppgift saknas.
+*   **Åldersgränser:** 7–20 år (vid höjningen) eller 6–20 år (enligt PDF-dokumentet).
+*   **Krav på sammankomst:**
+    *   Minst 3 bidragsberättigade deltagare vid varje aktivitetstillfälle.
+    *   Deltagaren måste delta i föreningens planerade verksamhet minst fyra gånger per bidragsperiod.
+*   **Antal ledare:** Uppgift saknas.
+*   **Ansökningsperioder:**
+    *   För våren: Senast den 25 februari.
+    *   För hösten: Senast den 25 augusti.
+*   **Redovisningssystem:** Uppgift saknas.
+*   **Sista ansökningsdag:** Varierar beroende på period (se ovan).
+
+***
+
+### Aktivitetsstöd (för personer berörda av socialnämndens verksamhetsområden)
+
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
+*   **Belopp per ledare:** Uppgift saknas.
+*   **Grundbidrag:** Uppgift saknas.
+*   **Åldersgränser:** Uppgift saknas.
+*   **Krav på sammankomst:** Uppgift saknas.
+*   **Antal ledare:** Uppgift saknas.
+*   **Ansökningsperioder:** Ny ansökan måste lämnas in varje år.
+*   **Redovisningssystem:** Uppgift saknas.
+*   **Sista ansökningsdag:** Senast 31 mars.
 
 ---
 
 ## Karlskoga
 
 Webbplats: https://www.karlskoga.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 
@@ -3866,9 +3835,34 @@ Källor:
 
 ## Katrineholm
 
-Webbplats: http://www.katrineholm.se/
+Webbplats: http://www.katrineholm.se/  
+Insamlat: 2026-12-24, 250 sidor besökta
 
-**Fel:** Webbplatsen kunde inte nås.
+Källor:
+- [Bestämmelser för kommunala bidrag till föreningar inom service- och tekniknämndens ansvarsområde.pdf, sidan 3](https://www.katrineholm.se/download/18.58adfc16e44ee944135eef/1574159979148/Best%C3%A4mmelser%20f%C3%B6r%20kommunala%20bidrag%20till%20f%C3%B6reningar%20inom%20service-%20och%20teknikn%C3%A4mndens%20ansvarsomr%C3%A5de.pdf#page=3) (poäng 50)
+- [Revisionsrapport Granskning av hyresbidrag till föreningar.pdf, sidan 9](https://www.katrineholm.se/download/18.2a0514cf167c6092224417bc/1548931858116/Revisionsrapport%20Granskning%20av%20hyresbidrag%20till%20f%C3%B6reningar.pdf#page=9) (poäng 50)
+
+### Aktivitetsbidrag/LOK-stöd
+
+*   **Belopp per deltagare/sammankomst:**
+    *   Belopp per deltagare: Uppgift saknas
+    *   Belopp per sammankomst: Uppgift saknas
+    *   Belopp per ålder/kön: Uppgift saknas
+*   **Belopp per ledare:** Uppgift saknas
+*   **Grundbidrag:**
+    *   Service- och tekniknämnden: Tidigare hyresbidrag betalades ut med högst 35 kronor per godkänd sammankomst. I det nya bidragssystemet ingår hyresbidraget i föreningarnas grundbidrag.
+*   **Åldersgränser:**
+    *   Föreningen ska uppge antalet aktiva medlemmar upp till 25 års ålder, könsuppdelat på flickor, pojkar, kvinnor och män.
+*   **Krav på sammankomst:**
+    *   Min/max antal deltagare: Uppgift saknas
+    *   Minsta längd: Uppgift saknas
+*   **Antal ledare:** Uppgift saknas
+*   **Ansökningsperioder:**
+    *   Senast 30 september ska föreningen lämna in en ansökan för kommande års verksamhet.
+*   **Redovisningssystem:**
+    *   Bidragsberättigade föreningar registreras i systemet "Interbook go".
+    *   Inkomna ansökningar om föreningsbidrag samt beslut om bidragsgivning registreras i ärendehanteringssystemet LEX.
+*   **Sista ansökningsdag:** Senast 30 september.
 
 ---
 
@@ -3902,74 +3896,72 @@ Källor:
 ## Kinda
 
 Webbplats: http://www.kinda.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [Regler och riktlinjer för föreningsbidrag - rev SBN 2022-11-29.pdf, sidan 8](https://www.kinda.se/download/18.77c157c918529d015948b96c/1671783597669/Regler%20och%20riktlinjer%20f%C3%B6r%20f%C3%B6reningsbidrag%20-%20rev%20SBN%202022-11-29.pdf#page=8) (poäng 88)
 - [27, sidan 1](https://minasidor.kinda.se/oversikt/getflowform/20/27#page=1) (poäng 56)
+- [-Regler för förskola och fritidshem  antagen 20240619 (1).pdf, sidan 6](https://www.kinda.se/download/18.6e24b63b19168d85a4a7da03/1724748164478/-Regler%20f%C3%B6r%20f%C3%B6rskola%20och%20fritidshem%20%20antagen%2020240619%20(1).pdf#page=6) (poäng 40)
 
-### Aktivitetsbidrag
+### Aktivitetsbidrag (Idrott och fritid)
 
-**Särskilda målgrupper:**
-* Barn och ungdom: 7-25 år
-* Senior: 65 år -
-* Person med funktionsnedsättning: 7 år -
+**Målgrupper:**
+*   Barn och ungdom: 7–25 år
+*   Senior: 65 år och äldre
+*   Person med funktionsnedsättning: 7 år och äldre
 
 **Villkor:**
-* Aktivitetsbidrag utgår till:
-    * Idrottsföreningar med fast verksamhet för ovanstående målgrupper.
-    * Förening med fritidsverksamhet för barn och ungdom.
-    * Seniorförening eller omsorgsförening för funktionshindrade om föreningen bedriver idrotts- och motionsverksamhet.
-* Deltagare som medräknas i underlaget ska tillhöra någon av ovan nämnda målgrupper och vara folkbokförd i Kinda kommun.
-* Aktivitet som får medräknas i underlaget ska innehålla minst 3 deltagande medlemmar ur någon av målgrupperna.
-* Ledare i bidragsberättigad ålder får räknas, lägsta ålder för att räknas som ledare är 13 år.
-* Aktiviteten ska vara planerad och beslutad av styrelse, sektion, medlemsmöte eller motsvarande och vara särskilt riktad och anpassad till den aktuella målgruppen.
-* Aktiviteten ska vara minst 60 minuter.
-* Aktiviteten ska anordnas och genomföras av föreningen, ej riks- eller distriktsorganisation eller annan, extern, aktör.
-* Vid varje sammankomst ska närvarokort föras.
-* Studiecirklar eller aktivitet under skoltid kan inte erhålla aktivitetsbidrag.
-* Vid aktivitet under begränsad tid under t ex skollov, i syfte att stimulera medlemskap, utgår bidrag till samtliga deltagare tillhörande någon av målgrupperna, oberoende av om de är medlemmar i föreningen eller ej.
+*   **Bidragsberättigade föreningar:** Idrottsföreningar med fast verksamhet för ovanstående målgrupper, förening med fritidsverksamhet för barn och ungdom, eller senior-/omsorgsförening för funktionshindrade som bedriver idrotts- och motionsverksamhet.
+*   **Deltagare:** Måste tillhöra en av de nämnda målgrupperna och vara folkbokförd i Kinda kommun.
+*   **Aktivitetskrav:**
+    *   Måste innehålla minst 3 deltagande medlemmar ur någon av målgrupperna.
+    *   Lägsta ålder för att räknas som ledare är 13 år.
+    *   Aktiviteten ska vara planerad och beslutad av styrelse, sektion, medlemsmöte eller motsvarande.
+    *   Aktiviteten ska vara minst 60 minuter.
+    *   Aktiviteten ska anordnas och genomföras av föreningen själv.
+    *   Vid varje sammankomst ska närvarokort föras.
 
-**Beräkningsgrund:**
-* Aktuell bidragspott fördelas i relation till föreningarnas aktivitetstotal.
+**Belopp:**
+*   Belopp per deltagare/sammankomst: Uppgift saknas (Bidraget utgår baserat på en beräkningsgrund kopplad till föreningens totala aktivitet).
+*   Belopp per ledare: Uppgift saknas.
+*   Grundbidrag: Uppgift saknas.
 
-**Ansökan:**
-* Ansökan görs på särskild blankett senast 25 februari varje år.
-* Ansökan baseras på verksamheten året före bidragsår.
+**Ansökningsprocess och tidsramar:**
+*   **Ansökningsperiod:** Ansökan görs på särskild blankett senast 25 februari varje år.
+*   **Ansökningsgrund:** Baseras på verksamheten året före bidragsåret.
+*   **Utbetalning:** Görs senast 30 april bidragsåret.
 
-**Krav på underlag:**
-* Aktiviteterna ska redovisas på LOK-stödsblankett eller annan sammanställning med samma innehåll.
-* Blanketterna ska inte bifogas ansökan men finnas tillgängliga för revision i 4 år.
+**Underlag och redovisning:**
+*   **Redovisningssystem:** Aktiviteterna ska redovisas på LOK-stödsblankett eller annan sammanställning med samma innehåll.
+*   **Krav på underlag:** Blanketterna ska inte bifogas ansökan men finnas tillgängliga för revision i 4 år.
 
-**Belopp per deltagare/sammankomst:**
-* Uppgift saknas (Bidraget utgår baserat på en fördelning av bidragspotten i relation till aktivitetstotal).
+***
 
-**Belopp per ledare:**
-* Uppgift saknas
+### Samlingslokaler (Övriga bidragsområden)
 
-**Grundbidrag:**
-* Uppgift saknas
+**Villkor:**
+*   **Bidragsberättigade föreningar:** De av Kinda kommun utvalda samlingslokaler inom Kinda kommun, ägda och förvaltade av ideell förening.
+*   **Lokalkrav:**
+    *   Tillgänglig året runt och ha tillgång till parkeringsplatser.
+    *   Utrustad med minst två toaletter samt kök för mottagning.
+    *   Handikappanpassad (handikapptoalett, ramp till trappor, tröskelfritt, dörröppningar 80 cm samt handikapparkering. Teleslinga i större lokaler).
+    *   Regelbundet brandskyddskontrollerad.
 
-**Åldersgränser:**
-* Barn och ungdom: 7-25 år
-* Senior: 65 år -
-* Person med funktionsnedsättning: 7 år -
+**Belopp:**
+*   Belopp per deltagare/sammankomst: Uppgift saknas.
+*   Belopp per ledare: Uppgift saknas.
+*   Grundbidrag: 50% av bidragspotten fördelas utifrån andel enligt poäng (3p för Kinda kommun, 2p för Kinda kommun och en grannkommun, 1p för Kinda kommun och två grannkommuner).
+*   Belopp per deltagare/sammankomst: 35% av bidragspotten fördelas efter andel utifrån totalt antal sammankomster i lokalen.
+*   Belopp per deltagare/sammankomst: 15% av bidragspotten fördelas efter andel utifrån bedömning av lokalens utformning och standard.
 
-**Krav på sammankomst:**
-* Minsta antal deltagare: minst 3 deltagande medlemmar ur någon av målgrupperna.
-* Minsta längd: minst 60 minuter.
+**Ansökningsprocess och tidsramar:**
+*   **Ansökningsperiod:** Uppgift saknas.
+*   **Ansökningsgrund:** Uppgift saknas.
+*   **Utbetalning:** Uppgift saknas.
 
-**Antal ledare:**
-* Ledare får räknas, lägsta ålder är 13 år.
-
-**Ansökningsperioder:**
-* Senast 25 februari varje år.
-
-**Redovisningssystem:**
-* Uppgift saknas (Krav på underlag nämner LOK-stödsblankett).
-
-**Sista ansökningsdag:**
-* Senast 25 februari.
+**Underlag och redovisning:**
+*   **Redovisningssystem:** Uppgift saknas.
+*   **Krav på underlag:** Uppgift saknas.
 
 ---
 
@@ -4013,7 +4005,7 @@ Ideella föreningar med ungdomsverksamhet inom Kiruna kommun.
 ## Klippan
 
 Webbplats: http://www.klippan.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 150 sidor besökta
 
 Källor:
 - [Priser och utmärkelser för kultur, fritid, idrott och föreningar | Klippans kommun](https://www.klippan.se/uppleva--gora/priser-och-utmarkelser-for-kultur-fritid-idrott-och-foreningar) (poäng 40)
@@ -4027,70 +4019,102 @@ Ingen information om aktivitetsbidrag hittades.
 ## Knivsta
 
 Webbplats: http://www.knivsta.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [Regler för föreningsstöd i Knivsta kommun.pdf, sidan 11](https://knivsta.se/download/18.688a148119618bfbcb17087b/1744706107245/Regler%20f%C3%B6r%20f%C3%B6reningsst%C3%B6d%20i%20Knivsta%20kommun.pdf#page=11) (poäng 55)
 - [Regler för föreningsstöd i Knivsta kommun.pdf, sidan 13](https://knivsta.se/download/18.3fecf55318383cc18ff29ee0/1665570541333/Regler%20f%C3%B6r%20f%C3%B6reningsst%C3%B6d%20i%20Knivsta%20kommun.pdf#page=13) (poäng 55)
 - [Stöd till barn- och ungdomsföreningar | Knivsta](https://knivsta.se/uppleva-och-gora/foreningsliv/foreningsstod-och-stipendier/stod-till-barn--och-ungdomsforeningar) (poäng 50)
 
-Här är en sammanställning av reglerna för kommunens aktivitetsbidrag/LOK-stöd baserat på den tillhandahållna texten:
+## Aktivitetsstöd för Barn- och Ungdomsföreningar
 
-### Barn- och ungdomsföreningar (Aktivitetsstöd)
+### Belopp per deltagare/sammankomst
+*   Belopp per deltagare: Ett visst belopp ges för varje bidragsberättigad deltagare per bidragsberättigat aktivitetstillfälle. (Exakt belopp saknas).
+*   Belopp per ledare: Uppgift saknas.
 
-*   **Belopp per deltagare/sammankomst:** Ett visst belopp ges för varje bidragsberättigad deltagare per bidragsberättigat aktivitetstillfälle. (Exakt belopp saknas).
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Inte specificerat i samband med aktivitetsstöd.
-*   **Åldersgränser:** Bidragsberättigade medlemmar (0-25 år).
-*   **Krav på sammankomst:**
-    *   Minst 5 bidragsberättigade aktivitetstillfällen under en termin.
-    *   OBS: Om färre än 5 aktivitetstillfällen under en termin, men totalt minst 10 aktiviteter under ett år, kan tillgodoräknas från föregående termin.
-*   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:**
-    *   Hösttermin (1 januari - 30 juni): Kan sökas mellan 15/1-25/2.
-    *   Vårtermin (31 juli – 31 december): Kan sökas mellan 1/7-25/8.
-*   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:** Varierar beroende på termin (25/2 för hösttermin, 25/8 för vårtermin).
+### Grundbidrag
+*   Grundbidrag: Stödet beräknas utifrån antalet bidragsberättigande medlemmar (0-25 år) inom föreningen. (Exakt belopp saknas).
 
-### Pensionärsföreningar (Aktivitetsstöd)
+### Åldersgränser
+*   Deltagare: 0–25 år.
 
-*   **Belopp per deltagare/sammankomst:** Ett visst belopp ges för varje bidragsberättigad deltagare per bidragsberättigat aktivitetstillfälle. (Exakt belopp saknas).
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Inte specificerat i samband med aktivitetsstöd.
-*   **Åldersgränser:** Pensionärer med betald medlemsavgift.
-*   **Krav på sammankomst:**
-    *   Minst 5 bidragsberättigade deltagare.
-*   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:**
-    *   Hösttermin (1/1 - 30/6): Kan sökas mellan 15/1-1/3.
-    *   Vårtermin (31/7 – 31/12): Kan sökas mellan 1/7-25/8.
-*   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:** Varierar beroende på termin (1/3 för hösttermin, 25/8 för vårtermin).
+### Krav på sammankomst
+*   Min/max antal deltagare: Föreningen har genomfört minst 5 bidragsberättigade aktivitetstillfällen under en termin.
+*   Minsta längd: Uppgift saknas.
 
-### Bygdegårdsföreningar (Aktivitetsstöd)
+### Antal ledare
+*   Antal ledare: Uppgift saknas.
 
-*   **Belopp per deltagare/sammankomst:** Ett visst belopp ges för varje bidragsberättigad aktivitetstillfälle. (Exakt belopp saknas).
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Inte specificerat i samband med aktivitetsstöd.
-*   **Åldersgränser:** Uppgift saknas.
-*   **Krav på sammankomst:** Uppgift saknas.
-*   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:**
-    *   Stödet gäller för aktiviteter anordnade under föregående verksamhetsår (1/9 – 31/8) och kan sökas mellan 25/8-1/10.
-*   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:** 1/10.
+### Ansökningsperioder
+*   Hösttermin (1 januari - 30 juni): Kan sökas mellan 15/1-25/2.
+*   Vårtermin (31 juli – 31 december): Kan sökas mellan 1/7-25/8.
 
-### Bygdegårdsföreningar (Anläggningsstöd - relaterat till drift)
+### Redovisningssystem
+*   Redovisningssystem: Uppgift saknas.
 
-*   **Belopp per deltagare/sammankomst:** Ett visst belopp ges per stödberättigat aktivitetstillfälle.
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** En grundläggande summa ges.
-*   **Åldersgränser:** Uppgift saknas.
-*   **Krav på sammankomst:** Kräver att föreningen har ansökt/ansöker om aktivitetsstöd för minst 10 aktiviteter föregående år.
-*   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:** Kan sökas mellan 1/12-25/2.
-*   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:** 25/2.
+### Sista ansökningsdag
+*   Sista ansökningsdag: För höstterminen (HT) är det 25/2. För vårterminen (VT) är det 25/8.
+
+***
+
+## Aktivitetsstöd för Pensionärsföreningar
+
+### Belopp per deltagare/sammankomst
+*   Belopp per deltagare: Ett visst belopp ges för varje bidragsberättigad deltagare per bidragsberättigat aktivitetstillfälle. (Exakt belopp saknas).
+*   Belopp per ledare: Uppgift saknas.
+
+### Grundbidrag
+*   Grundbidrag: Uppgift saknas.
+
+### Åldersgränser
+*   Deltagare: Pensionärer med betald medlemsavgift.
+
+### Krav på sammankomst
+*   Min/max antal deltagare: Omfattar minst 5 bidragsberättigade deltagare.
+*   Minsta längd: Uppgift saknas.
+
+### Antal ledare
+*   Antal ledare: Uppgift saknas.
+
+### Ansökningsperioder
+*   Hösttermin (1/1 - 30/6): Kan sökas mellan 15/1-1/3.
+*   Vårtermin (31/7 – 31/12): Kan sökas mellan 1/7-25/8.
+
+### Redovisningssystem
+*   Redovisningssystem: Uppgift saknas.
+
+### Sista ansökningsdag
+*   Sista ansökningsdag: För höstterminen är det 1/3. För vårterminen är det 25/8.
+
+***
+
+## Aktivitetsstöd för Bygdegårdsföreningar
+
+### Belopp per deltagare/sammankomst
+*   Belopp per deltagare: Ett visst belopp ges för varje bidragsberättigad aktivitetstillfälle. (Exakt belopp saknas).
+*   Belopp per ledare: Uppgift saknas.
+
+### Grundbidrag
+*   Grundbidrag: Uppgift saknas.
+
+### Åldersgränser
+*   Åldersgränser: Uppgift saknas.
+
+### Krav på sammankomst
+*   Min/max antal deltagare: Uppgift saknas.
+*   Minsta längd: Uppgift saknas.
+
+### Antal ledare
+*   Antal ledare: Uppgift saknas.
+
+### Ansökningsperioder
+*   Stödet gäller för aktiviteter anordnade under föregående verksamhetsår (1/9 – 31/8) och kan sökas mellan 25/8-1/10.
+
+### Redovisningssystem
+*   Redovisningssystem: Uppgift saknas.
+
+### Sista ansökningsdag
+*   Sista ansökningsdag: 1/10.
 
 ---
 
@@ -4124,59 +4148,61 @@ Källor:
 ## Kristianstad
 
 Webbplats: https://www.kristianstad.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
+- [Bidrag | Kristianstads kommun](https://www.kristianstad.se/upplevaochgora/bidrag.5404.html) (poäng 150)
+- [Aktivitetsstöd, kommunalt | Kristianstads kommun](https://www.kristianstad.se/upplevaochgora/bidrag/aktivitetsstodkommunalt.5405.html) (poäng 105)
 - [Bidragsbestämmelser inom kultur- och fritidsnämndens verksamhetsområde 231013.pdf, sidan 6](https://www.kristianstad.se/download/18.11d4daf818afe5465332768c/1697190981645/Bidragsbest%C3%A4mmelser%20inom%20kultur-%20och%20fritidsn%C3%A4mndens%20verksamhetsomr%C3%A5de%20231013.pdf#page=6) (poäng 80)
-- [Bidragsbestämmelser inom kultur- och fritidsnämndens verksamhetsområde.pdf, sidan 6](https://www.kristianstad.se/download/18.79dfaf611a24fcec1a264e8a/1797600752656/Bidragsbest%C3%A4mmelser%20inom%20kultur-%20och%20fritidsn%C3%A4mndens%20verksamhetsomr%C3%A5de.pdf#page=6) (poäng 80)
-- [Revisionsrapport - Granskning av intern kontroll vid bidragsgivning till föreningar och studieförbund.pdf, sidan 12](https://www.kristianstad.se/download/18.706672e318c6244728521af/1734503529755/Revisionsrapport%20-%20Granskning%20av%20intern%20kontroll%20vid%20bidragsgivning%20till%20f%C3%B6reningar%20och%20studief%C3%B6rbund.pdf#page=12) (poäng 60)
 
-### Kommunalt aktivitetsstöd
+### Kommunalt aktivitetsstöd (LOK-stöd)
 
-**Ändamål**
-Bidraget ska stimulera föreningarnas barn- och ungdomsverksamhet för åldern 7–20 år samt verksamhet för personer med funktionsvariation oavsett ålder. För personer med funktionsvariation måste merparten av deltagarna vid varje enskild sammankomst vara i åldern 7–20 år.
-
-**Villkor**
-*   Föreningen ska uppfylla kraven för bidragsberättigad förening.
-*   Föreningen ska ha minst 10 betalande medlemmar i åldern 7–20 år.
-*   För att beviljas aktivitetsstöd ska föreningen haft minst 15 sammankomster under en redovisningsperiod (redovisningsperiod 1: 1 januari–30 juni, redovisningsperiod 2: 1 juli–31 december).
-*   Undantag gäller för föreningar vars verksamhet är tydligt koncentrerad till respektive halvårsskifte (december-januari och juni-juli); för dessa gäller minst 30 sammankomster på helårsbasis.
+**Belopp per deltagare/sammankomst:**
+*   Beloppet beror på den årligen beslutade budgeten för bidragsformen.
 *   Bidrag ges för varje deltagartillfälle som föreningen registrerar på det digitala närvarokortet.
-*   De redovisade sammankomsterna ska ligga i linje med föreningens verksamhet och idé för barn- och ungdomsverksamhet.
-*   Bidrag ges till verksamhet som bidrar till barns och ungdomars egna aktiva fritid (aktivt utövande eller aktivt skapande).
-*   Varje sammankomst måste ha minst tre bidragsberättigade deltagare utöver ledare.
-*   Bidrag ges för maximalt 30 deltagare per sammankomst och ledare.
-*   Ledaren ska vara minst 13 år (gäller det kalenderår hen fyller år).
-*   En ledare i åldern 13–20 år är också bidragsberättigad.
+*   För sammanhängande aktiviteter (hajker och läger):
+    *   1–6 timmar = 1 deltagartillfälle/person.
+    *   6–24 timmar = 2 deltagartillfällen/person.
+
+**Belopp per ledare:**
+*   Bidrag ges till en och samma förening endast en gång per dag och deltagare. Detta gäller även för ledare i bidragsberättigad ålder.
+
+**Grundbidrag:**
 *   Bidrag ges med en summa per deltagartillfälle, vilken beror på den årligen beslutade budgeten för bidragsformen.
 
-**Sammankomstkrav**
-*   En sammankomst ska vara minst en timme (omklädning får inräknas i tiden).
-*   En gemensam samling med instruktioner innan aktiviteten och en gemensam avslutning är obligatoriskt.
-*   Drop-in verksamhet berättigar inte till bidrag.
-*   Bidrag ges inte till kommersiella arrangemang.
-*   Bidrag ges inte till studiecirklar, lärgrupper och sammankomster under schemalagd skoltid (skoldag räknas kl. 08.00–13.00).
+**Åldersgränser:**
+*   **Barn- och ungdomsverksamhet:** Åldern 7–20 år (från och med det år man fyller 7 år till och med det år man fyller 20 år).
+*   **Ledare:** Ska vara minst 13 år (gäller det kalenderår hen fyller år).
+*   **Funktionsnedsatta:** Verksamhet för personer med funktionsnedsättning oavsett ålder, men merparten av deltagarna vid varje enskild sammankomst ska vara i åldern 7–20 år.
 
-**Ledare**
+**Krav på sammankomst:**
+*   **Min/max antal deltagare:**
+    *   Varje sammankomst måste ha minst tre bidragsberättigade deltagare utöver ledare.
+    *   Bidrag ges för maximalt 30 deltagare per sammankomst och ledare.
+*   **Minsta längd:**
+    *   En sammankomst ska vara minst en timme.
+    *   En gemensam samling med instruktioner innan aktiviteten och en gemensam avslutning är obligatoriskt.
+    *   Drop-in verksamhet, där gemensam samling och avslutning saknas, berättigar inte till bidrag.
+
+**Antal ledare:**
 *   Ledaren ska vara minst 13 år.
-*   En ledare i åldern 13–20 år är bidragsberättigad.
+*   En ledare i åldern 13–20 år är också bidragsberättigad.
 
-**Belopp**
-*   Belopp per deltagare/sammankomst: Uppgift saknas (beror på den årligen beslutade budgeten).
-*   Belopp per ledare: Uppgift saknas.
-*   Grundbidrag: Uppgift saknas.
+**Ansökningsperioder:**
+*   **Redovisningsperiod 2 (1 juli–31 december):** Söks senast 25 februari.
+*   **Redovisningsperiod 1 (1 januari–30 juni):** Söks senast 25 augusti.
 
-**Ansökningsperioder och sista ansökningsdag**
-*   För redovisningsperiod 2 (1 juli–31 december): Söks senast 25 februari.
-*   För redovisningsperiod 1 (1 januari–30 juni): Söks senast 25 augusti.
+**Redovisningssystem:**
+*   Registrering och ansökan görs med kommunens e-tjänst i Rbok.
 
-**Redovisningssystem**
-*   Ansökan görs med kommunens e-tjänst, Aktivitetskort på Nätet.
+**Sista ansökningsdag:**
+*   För redovisningsperiod 2: 25 februari.
+*   För redovisningsperiod 1: 25 augusti.
 
-**Avdrag vid ansökan**
+**Senare ansökningar:**
 *   1–14 dagar: avdrag 5 % av godkänt bidragsbelopp.
 *   15–30 dagar: avdrag 10 % av godkänt bidragsbelopp.
-*   Efter 30 dagar: ansökan behandlas inte.
+*   Efter 30 dagar: behandlas inte ansökan.
 
 ---
 
@@ -4244,34 +4270,35 @@ Källor:
 ## Krokom
 
 Webbplats: http://www.krokom.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 43 sidor besökta
 
 Källor:
 - [Stöd och bidrag till föreningar - Krokoms kommun](https://www.krokom.se/kultur-och-fritid/idrott-och-motion/stod-och-bidrag/stod-och-bidrag-till-foreningar.html) (poäng 163)
+- [Stöd och bidrag till föreningar - Krokoms kommun](https://krokom.se/kultur-och-fritid/idrott-och-motion/stod-och-bidrag/stod-och-bidrag-till-foreningar.html) (poäng 163)
 - [Stöd och bidrag - Krokoms kommun](https://www.krokom.se/kultur-och-fritid/idrott-och-motion/stod-och-bidrag.html) (poäng 40)
 
 ### Aktivitetsbidrag
 
 **Villkor för att erhålla kommunalt aktivitetsbidrag**
 
-*   **Aktivitetens längd:** Måste pågå under minst 60 minuter (omklädning får ingå).
-*   **Aktivitetens innehåll:** Måste ligga i linje med föreningens verksamhet och idé, genomföras av föreningen, innehålla en gemensam samling med någon form av instruktion, och alltid genomföras med en gemensam avslutning.
-*   **Bidrag per deltagare/sammankomst:** Kommunen betalar ut aktivitetsstöd per deltagartillfälle. (Inga specifika belopp per ålder/kön anges).
-*   **Belopp per ledare:** Kommunen betalar ut aktivitetsbidrag även till förening som inte tillhör någon riksorganisation. Det kommunala aktivitetsbidraget innefattar även ledare som ej är i bidragsberättigad ålder (äldre än 25 år). (Inga specifika belopp anges).
-*   **Grundbidrag:** Bidrag utgår endast 1 gång/dag och grupp oavsett antalet deltagare och om aktiviteten pågår längre än 60 min.
+*   **Aktivitetens längd:** Måste pågå under minst 60 minuter (omklädning får ingå i denna tid).
+*   **Aktivitetens innehåll:** Måste ligga i linje med föreningens verksamhet och idé, genomföras av föreningen, innehålla en gemensam samling med någon form av instruktion, och alltid genomföra en gemensam avslutning.
+*   **Bidrag per deltagare/sammankomst:** Kommunen betalar ut aktivitetsstöd per deltagartillfälle.
+*   **Belopp per ledare:** Uppgift saknas.
+*   **Grundbidrag:** Bidrag utgår endast 1 gång/dag och grupp, oavsett antalet deltagare och om aktiviteten pågår längre än 60 min.
 *   **Åldersgränser:**
-    *   **Bidragsberättigad ålder (Kommunen):** 7–25 år.
-    *   **Ledare:** Måste fylla lägst 13 år det kalenderår som aktiviteten pågår. För handikappade ledare eller idrottsutövare gäller ingen övre åldersgräns.
+    *   Bidragsberättigad ålder för kommunen: 7–25 år.
+    *   Ledarens ålder: Måste fylla lägst 13 år det kalenderår som aktiviteten pågår. För handikappade ledare eller idrottsutövare gäller ingen övre åldersgräns.
+    *   Det kommunala aktivitetsbidraget innefattar även ledare som ej är i bidragsberättigad ålder (äldre än 25 år).
 *   **Krav på sammankomst:**
-    *   **Minsta antal deltagare:** Minst 3 deltagare.
-    *   **Maximala antal deltagare:** Max 20 deltagare.
-    *   **Minsta längd:** Minst 60 minuter.
-    *   **Antal ledare:** Ska vara ledarledd.
-*   **Antal ledare:** Ledaren ska vara närvarande under sammankomsten och får inte från bidragssynpunkt vara ledare för flera grupper under samma timme.
+    *   Minstdeltagare: minst 3 deltagare.
+    *   Maxdeltagare: max 20 deltagare.
+    *   Minsta längd: Minst 60 minuter.
+*   **Antal ledare:** Ska vara ledarledd.
 *   **Ansökningsperioder:**
-    *   För perioden 1 januari - 30 juni: Inlämnas senast 25 augusti.
-    *   För perioden 1 juli - 31 december: Inlämnas senast 25 februari.
-*   **Redovisningssystem:** Närvarokort jämte kopia på ansökningsblankett ska förvaras av föreningen under minst 4 år. (Inga specifika redovisningssystem nämns).
+    *   För perioden 1 januari - 30 juni: senast 25 augusti.
+    *   För perioden 1 juli - 31 december: senast 25 februari.
+*   **Redovisningssystem:** Uppgift saknas (kräver att närvarokort föras och förvaras i minst 4 år).
 *   **Sista ansökningsdag:** Varierar beroende på period (se ovan).
 
 ---
@@ -4434,7 +4461,7 @@ Källor:
 ## Kungsör
 
 Webbplats: http://www.kungsor.se/  
-Insamlat: 2026-12-23, 19 sidor besökta
+Insamlat: 2026-12-24, 150 sidor besökta
 
 _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 
@@ -4443,23 +4470,23 @@ _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 ## Kungälv
 
 Webbplats: http://www.kungalv.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [riktlinje-for-forenings--och-studieforbundsstod.pdf, sidan 6](https://www.kungalv.se/siteassets/dokument/kommun-och-politik/styrdokument/kultur-fritid-foreningar/riktlinje-for-forenings--och-studieforbundsstod.pdf#page=6) (poäng 100)
 
 ### Kommunalt lokalt aktivitetsstöd (LOK-stöd)
 
-*   **Målgrupp:** Barn- och ungdomsförening.
-*   **Åldersgränser:** 7–20 år, samt vuxna med funktionsnedsättning.
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas.
-*   **Krav på sammankomst:** Uppgift saknas.
-*   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:** Uppgift saknas.
-*   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:** Uppgift saknas.
+*   **Målgrupp:** Barn- och ungdomsförening
+*   **Åldersgränser:** 7–20 år samt vuxna med funktionsnedsättning.
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas
+*   **Belopp per ledare:** Uppgift saknas
+*   **Grundbidrag:** Uppgift saknas
+*   **Krav på sammankomst:** Uppgift saknas
+*   **Antal ledare:** Uppgift saknas
+*   **Ansökningsperioder:** Uppgift saknas
+*   **Redovisningssystem:** Uppgift saknas
+*   **Sista ansökningsdag:** Uppgift saknas
 
 ---
 
@@ -4511,7 +4538,7 @@ Källor:
 ## Köping
 
 Webbplats: http://www.koping.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 150 sidor besökta
 
 Källor:
 - [Regler och villkor föreningsbidrag.pdf, sidan 7](https://koping.se/download/18.1f62f7fb1a01837eb6f4347/1787127456421/Regler%20och%20villkor%20f%C3%B6reningsbidrag.pdf#page=7) (poäng 140)
@@ -4552,18 +4579,111 @@ Källor:
 *   **Redovisningssystem:** Uppgift saknas.
 *   **Sista ansökningsdag:** Uppgift saknas.
 
-***
+### Föreningar med samhällsansvar
 
-*Observera: Informationen om "Verksamhetsbidrag" täcker de specifika kategorierna ovan. Andra bidragstyper som "Föreningar med samhällsansvar", "Lovbidrag", "Utbildningsbidrag", "Jubileumsbidrag" och "Driftbidrag" behandlas separat och har inte en enhetlig struktur för belopp/deltagare/ledare i samma mening som de ovanstående.*
+*   **Belopp per deltagare/sammankomst:** 2 kronor per invånare, baserat på invånarantalet den 31 december föregående år.
+*   **Belopp per ledare:** Uppgift saknas.
+*   **Grundbidrag:** Uppgift saknas.
+*   **Åldersgränser:** Uppgift saknas.
+*   **Krav på sammankomst:** Uppgift saknas.
+*   **Antal ledare:** Uppgift saknas.
+*   **Ansökningsperioder:** Uppgift saknas.
+*   **Redovisningssystem:** Uppgift saknas.
+*   **Sista ansökningsdag:** Uppgift saknas.
+
+### Lovbidrag
+
+*   **Belopp per deltagare/sammankomst:** 200 kronor/timme/dag samt ytterligare 500 kronor/dag.
+*   **Belopp per ledare:** Uppgift saknas.
+*   **Grundbidrag:** Uppgift saknas.
+*   **Åldersgränser:** Uppgift saknas.
+*   **Krav på sammankomst:** Måste pågå minst 2 timmar per dag. Aktiviteterna ska vara öppna för allmänheten och kostnadsfria samt publiceras i kommunens lovannons.
+*   **Antal ledare:** Uppgift saknas.
+*   **Ansökningsperioder:** Ansökan sker i efterhand och när nästa ansökningsperiod infaller.
+*   **Redovisningssystem:** Uppgift saknas.
+*   **Sista ansökningsdag:** Uppgift saknas.
+
+### Utbildningsbidrag
+
+*   **Belopp per deltagare/sammankomst:** Högst 80 procent av redovisade kostnader, dock högst 800 kronor per deltagare/kurs och högst totalt 10 000 kronor förening/år.
+*   **Belopp per ledare:** Uppgift saknas.
+*   **Grundbidrag:** Uppgift saknas.
+*   **Åldersgränser:** Uppgift saknas.
+*   **Krav på sammankomst:** Uppgift saknas.
+*   **Antal ledare:** Uppgift saknas.
+*   **Ansökningsperioder:** Ansökan sker i efterhand och när nästa ansökningsperiod infaller.
+*   **Redovisningssystem:** Uppgift saknas.
+*   **Sista ansökningsdag:** Uppgift saknas.
+
+### Jubileumsbidrag
+
+*   **Belopp per deltagare/sammankomst:** Max 10 000 kronor.
+*   **Belopp per ledare:** Uppgift saknas.
+*   **Grundbidrag:** Uppgift saknas.
+*   **Åldersgränser:** Uppgift saknas.
+*   **Krav på sammankomst:** Uppgift saknas.
+*   **Antal ledare:** Uppgift saknas.
+*   **Ansökningsperioder:** Ansökan sker i efterhand och när nästa ansökningsperiod infaller.
+*   **Redovisningssystem:** Uppgift saknas.
+*   **Sista ansökningsdag:** Uppgift saknas.
+
+### Driftbidrag (Föreningar med barn- och ungdomsverksamhet)
+
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
+*   **Belopp per ledare:** Uppgift saknas.
+*   **Grundbidrag:** Uppgift saknas.
+*   **Åldersgränser:** Uppgift saknas.
+*   **Krav på sammankomst:** Kan inte sökas för lokal/anläggning som används för kommersiell verksamhet, bingo, läger, tävlingar, fester eller andra arrangemang där entréavgift eller andra avgifter tas ut.
+*   **Antal ledare:** Uppgift saknas.
+*   **Ansökningsperioder:** Ansökan ska baseras på föregående års kostnader.
+*   **Redovisningssystem:** Uppgift saknas.
+*   **Sista ansökningsdag:** Uppgift saknas.
+
+### Driftbidrag (Föreningar med samlingslokal/bygdegård)
+
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
+*   **Belopp per ledare:** Uppgift saknas.
+*   **Grundbidrag:** Uppgift saknas.
+*   **Åldersgränser:** Uppgift saknas.
+*   **Krav på sammankomst:** Uppgift saknas.
+*   **Antal ledare:** Uppgift saknas.
+*   **Ansökningsperioder:** Uppgift saknas.
+*   **Redovisningssystem:** Uppgift saknas.
+*   **Sista ansökningsdag:** Uppgift saknas.
 
 ---
 
 ## Laholm
 
 Webbplats: http://www.laholm.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 150 sidor besökta
 
-_Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
+Källor:
+- [LFS 7.8 (2).pdf, sidan 3](https://laholm.se/download/18.4325347919d9a4b4c3b83edb/1777459680138/LFS%207.8%20(2).pdf#page=3) (poäng 85)
+- [Boka lokal och anläggning - Laholms kommun](https://laholm.se/uppleva-och-gora/idrott-motion-och-friluftsliv/boka-lokal-och-anlaggning) (poäng 40)
+
+### Kommunalt lokalt aktivitetsbidrag
+
+*   **Belopp per deltagare/sammankomst:** Bidragets storlek per deltagare beslutas årligen av kultur- och folkhälsonämnden.
+*   **Belopp per ledare:** Uppgift saknas.
+*   **Grundbidrag:** Uppgift saknas.
+*   **Åldersgränser:**
+    *   Personer 7–25 år.
+    *   Personer med funktionsvariationer oavsett ålder.
+    *   Personer ≥ 65 år (kräver särskilt aktivitetsbidrag och anslutning till Riksidrottsförbundet).
+*   **Krav på sammankomst:**
+    *   Minst 45 minuter.
+    *   Minst 3 deltagare och max 30 deltagare.
+*   **Antal ledare:** Minst 1 ledare som är minst 13 år.
+*   **Ansökningsperioder:**
+    *   För perioden juli–december föregående år: senast 25 februari.
+    *   För perioden januari–juni innevarande år: senast 25 augusti.
+*   **Redovisningssystem:** Uppgift saknas.
+*   **Sista ansökningsdag:** Varierar beroende på period (se ovan).
+
+***
+
+*Observera: För föreningar som bedriver verksamhet för ≥ 65 år och är anslutna till Riksidrottsförbundet kan det finnas särskilda bidrag baserat på antalet sammankomster och deltagare per vecka under minst sex månader per år, med maximala belopp på 15 000 kronor, 10 000 kronor eller 5 000 kronor beroende på omfattningen.*
 
 ---
 
@@ -4685,7 +4805,7 @@ Källor:
 ## Leksand
 
 Webbplats: http://www.leksand.se/  
-Insamlat: 2026-12-23, 8 sidor besökta
+Insamlat: 2026-12-24, 178 sidor besökta
 
 Källor:
 - [Föreningsbidrag - Leksands kommun](https://leksand.se/foretag-och-foreningsliv/foreningar-och-foreningsliv/foreningsbidrag) (poäng 140)
@@ -4705,7 +4825,7 @@ Källor:
 
 ***
 
-**Observera:** Texten anger att LOK-stöd för idrottsföreningar behandlas separat via ansökningsförfarande genom riksidrottsförbundet, och att de riktlinjer som presenteras inte omfattar denna typ av stöd för idrottsföreningar.
+*Observera: Texten innehåller även information om att LOK-stöd för idrottsföreningar behandlas separat via ansökningsförfarande genom riksidrottsförbundet, och att de aktuella riktlinjerna inte omfattar detta stöd.*
 
 ---
 
@@ -4862,7 +4982,7 @@ Källor:
 ## Lidköping
 
 Webbplats: http://www.lidkoping.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 
@@ -4930,58 +5050,64 @@ Här är en sammanfattning av reglerna för kommunens aktivitetsbidrag/LOK-stöd
 ## Lindesberg
 
 Webbplats: http://www.lindesberg.se/  
-Insamlat: 2026-12-23, 12 sidor besökta
+Insamlat: 2026-12-24, 66 sidor besökta
 
 Källor:
-- [Regler och villkor för föreningsbidrag 2023.pdf, sidan 9](https://www.lindesberg.se/download/18.29379d6718f0fb6dbc54fd6/1714052459934/Regler%20och%20villkor%20f%C3%B6r%20f%C3%B6reningsbidrag%202023.pdf#page=9) (poäng 90)
 - [Regler och villkor för föreningsbidrag.pdf, sidan 9](https://www.lindesberg.se/download/18.4089c5481870839f4e9b55d/1679648136904/Regler%20och%20villkor%20f%C3%B6r%20f%C3%B6reningsbidrag.pdf#page=9) (poäng 90)
-- [Regler och villkor för föreningsbidrag inklusive social verksamhet.pdf, sidan 7](https://www.lindesberg.se/download/18.7fd2599f15f7bce516c289c/1555319551835/Regler%20och%20villkor%20f%C3%B6r%20f%C3%B6reningsbidrag%20inklusive%20social%20verksamhet.pdf#page=7) (poäng 80)
+- [Regler och villkor för föreningsbidrag 2023.pdf, sidan 9](https://www.lindesberg.se/download/18.29379d6718f0fb6dbc54fd6/1714052459934/Regler%20och%20villkor%20f%C3%B6r%20f%C3%B6reningsbidrag%202023.pdf#page=9) (poäng 90)
+- [För föreningar - ekonomiskt stöd vid feriearbete med anmälan - Lindesbergs kommun](https://www.lindesberg.se/jobb-och-foretagande/jobba-hos-oss/feriejobb/for-foreningar---ekonomiskt-stod-vid-feriearbete-med-anmalan) (poäng 40)
 
 ### Aktivitetsbidrag
 
-**Syfte och målgrupp**
-*   Syftet är att stödja och stimulera fler aktiviteter för barn och ungdomar 3-20 år.
-*   Bidraget baseras på ledarledda sammankomster och deltagartillfällen.
+**Syfte:**
+Att stödja och stimulera fler aktiviteter för barn och ungdomar i åldern 3–20 år.
 
-**Belopp och differentiering**
+**Grundläggande principer:**
+*   Bidraget baseras på ledarledda sammankomster och deltagartillfällen.
 *   Bidragets storlek fastställs av tillväxtnämnden efter varje ansökningstillfälle.
-*   Tillväxtnämnden kan besluta att differentiera bidragets storlek mellan ålder och/eller kön.
-*   Belopp per deltagare/sammankomst: Uppgift saknas (Bidrag baseras på maximalt antal sammankomster per barn/aktivitet och kalenderår).
+*   Tillväxtnämnden kan differentiera bidragets storlek mellan ålder och/eller kön.
+
+**Belopp per deltagare/sammankomst:**
+*   Belopp per deltagare/sammankomst: Uppgift saknas (Baseras på maximalt antal sammankomster per barn/aktivitet och kalenderår).
+
+**Belopp per ledare:**
 *   Belopp per ledare: Uppgift saknas.
+
+**Grundbidrag:**
 *   Grundbidrag: Uppgift saknas.
 
-**Åldersgränser och sammankomster**
-*   **Åldersgrupp 3-6 år:** Högst 40 sammankomster per barn/aktivitet och år.
-*   **Åldersgrupp 7-12 år:** Högst 80 sammankomster per barn/aktivitet och år.
-*   **Åldersgrupp 13-16 år:** Högst 120 sammankomster per barn/aktivitet och år.
-*   **Åldersgrupp 17-20 år:** Högst 160 sammankomster per barn/aktivitet och år.
+**Åldersgränser:**
+*   Målgrupp: 3–20 år.
+*   Maximalt antal sammankomster per år:
+    *   3–6 år: Högst 40 sammankomster.
+    *   7–12 år: Högst 80 sammankomster.
+    *   13–16 år: Högst 120 sammankomster.
+    *   17–20 år: Högst 160 sammankomster.
 
-**Villkor för sammankomster**
-*   **Min/max antal deltagare:** Minst 3 och högst 30 deltagare i bidragsberättigad ålder.
-*   **Minsta längd:** Minst 60 minuter.
-*   **Antal ledare:** Minst 1 ledare (ledaren ska vara lägst 15 år och kan inte vara ansvarig för flera grupper samtidigt).
-*   **Krav på sammankomst:** Ska omfatta en naturlig grupp, genomföras i föreningens regi, innehålla en gemensam start och avslutning, vara ledarledd, ligga i linje med föreningens ändamål för målgruppen, och närvaron ska registreras.
+**Krav på sammankomst:**
+*   Min/max antal deltagare: Minst 3 och högst 30 deltagare i bidragsberättigad ålder.
+*   Minsta längd: Minst 60 minuter.
+*   Andra krav:
+    *   Ska omfatta en naturlig grupp.
+    *   Ska genomföras i föreningens regi.
+    *   Ska innehålla en gemensam start och avslutning.
+    *   Ska vara ledarledd med en ledare som är lägst 15 år.
+    *   Ledare kan inte vara ansvarig för flera grupper samtidigt.
+    *   Ska ligga i linje med föreningens ändamål för målgruppen.
+    *   Närvaron måste registreras.
 
-**Villkor för deltagare**
-*   Ska vara medlem i föreningen.
-*   Ska redovisas med personnummer.
-*   Kan bara räknas en gång per dag och verksamhet i samma förening.
+**Antal ledare:**
+*   Minst 1 ledare (som är lägst 15 år).
 
-**Ej bidragsberättigade aktiviteter och sammankomster**
-*   Sammankomster under skoltid.
-*   Entrébelagda tävlingar och matcher eller fester, årsmöten, styrelsemöten, planeringsmöten eller kommersiella arrangemang (t.ex. danser, bingo och basarer).
-*   Sammankomster som redovisas till studieförbund eller som får särskild finansiering på annat sätt (med undantag av Riksidrottsförbundets LOK-stöd).
+**Ansökningsperioder:**
+*   Ansökan sker digitalt via aktivitetskort på nätet (ApN).
+*   Föreningsadministratören ska godkänna samtliga närvarokort innan ansökningstiden gått ut.
 
-**Ansökningsprocess och redovisning**
-*   **Ansökningssystem:** Digitalt via aktivitetskort på nätet (ApN).
-*   **Ansökningsperioder/Sista ansökningsdag:**
-    *   För perioden 1/1 – 30/6: Senast den 25 augusti.
-    *   För perioden 1/7 – 31/12: Senast den 25 februari.
-*   **Redovisningssystem:** Uppgift saknas (Det nämns "aktivitetskort på nätet (ApN)").
+**Redovisningssystem:**
+*   Digitalt via aktivitetskort på nätet (ApN).
 
-**Övrigt**
-*   Den av föreningen utsedda föreningsadministratören ska godkänna föreningens samtliga närvarokort innan ansökningstiden gått ut.
-*   Lämnande av oriktiga uppgifter eller uteblivna handlingar kan medföra att föreningen avstängs från bidrag.
+**Sista ansökningsdag:**
+*   Uppgift saknas (Endast att godkännande av närvarokort måste ske innan ansökningstiden gått ut).
 
 ---
 
@@ -5042,11 +5168,12 @@ Här är sammanfattningen av reglerna för kommunala aktivitetsbidrag/LOK-stöd 
 ## Ljungby
 
 Webbplats: http://www.ljungby.se/  
-Insamlat: 2026-12-23, 12 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [Bidrag och stöd | Ljungby kommun](https://www.ljungby.se/uppleva-och-gora/foreningar-foreningsliv/bidrag-och-stod) (poäng 118)
-- [Ljungby kommun - Stöd till föreningar och arrangemang](https://fri.ljungby.se/bidrag/default.aspx) (poäng 115)
+- [Bidrag och stöd | Ljungby kommun](https://www.ljungby.se/uppleva-och-gora/foreningar-foreningsliv/bidrag-och-stod?open.12_3ea48b7318e65ad1c7135498=true) (poäng 118)
+- [Bidrag och stöd | Ljungby kommun](https://www.ljungby.se/uppleva-och-gora/foreningar-foreningsliv/bidrag-och-stod?) (poäng 118)
 
 ### Lokalt aktivitetsstöd (LOK-stöd)
 
@@ -5055,12 +5182,10 @@ Källor:
 *   **Belopp per deltagare/sammankomst:** Uppgift saknas.
 *   **Belopp per ledare:** Uppgift saknas.
 *   **Grundbidrag:** Uppgift saknas.
-*   **Åldersgränser:** 6-25 år.
+*   **Åldersgränser:** 6-25 år (för medlemmar och sammankomster).
 *   **Krav på sammankomst:** Minst 15 sammankomster.
 *   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:**
-    *   För föregående hösttermin: Senast 25 februari.
-    *   För föregående vårtermin: Senast 25 augusti.
+*   **Ansökningsperioder:** Sista ansökningsdatum 25 februari för föregående hösttermin och 25 augusti för föregående vårtermin.
 *   **Redovisningssystem:** Uppgift saknas.
 *   **Sista ansökningsdag:** 25 februari (för hösttermin) och 25 augusti (för vårtermin).
 
@@ -5127,16 +5252,19 @@ _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 ## Lomma
 
 Webbplats: http://www.lomma.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
-_Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
+Källor:
+- [Ledarstipendier - Lomma kommun](https://lomma.se/upplevaochgora/foreningarforeningsliv/stodbidragochstipendier/ledarstipendier.1157.html) (poäng 40)
+
+Ingen information om aktivitetsbidrag hittades.
 
 ---
 
 ## Ludvika
 
 Webbplats: http://www.ludvika.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 
@@ -5266,7 +5394,7 @@ Källor:
 ## Lycksele
 
 Webbplats: http://www.lycksele.se/  
-Insamlat: 2026-12-23, 6 sidor besökta
+Insamlat: 2026-12-24, 6 sidor besökta
 
 _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 
@@ -5275,27 +5403,45 @@ _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 ## Lysekil
 
 Webbplats: http://www.lysekil.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [Regler för föreningsstöd i Lysekils kommun.pdf, sidan 7](https://lysekil.se/download/18.4238e10118c6050f88aaf2fe/1773999849216/Regler%20f%C3%B6r%20f%C3%B6reningsst%C3%B6d%20i%20Lysekils%20kommun.pdf#page=7) (poäng 106)
+- [Regler för föreningsbidrag i Lysekils kommun.pdf, sidan 3](https://lysekil.se/download/18.3b27c4bc154bd8be45c9c3d2/1464175357562/Regler%20f%C3%B6r%20f%C3%B6reningsbidrag%20i%20Lysekils%20kommun.pdf#page=3) (poäng 93)
 - [Bidrag, stöd och stipendier - Lysekils kommun](https://lysekil.se/uppleva-och-gora/foreningar-foreningsliv/bidrag-stod-och-stipendier) (poäng 40)
 
 ### Lokalt aktivitetsstöd (LOK-stöd)
 
-*   **Belopp per deltagare/sammankomst:** Bidrag utgår beräknat på antal bidragsberättigade sammankomster och närvaro och följer på Riksidrottsförbundets riktlinjer för LOK-stöd. (Inga specifika belopp per ålder/kön anges).
+*   **Belopp per deltagare/sammankomst:**
+    *   Barn och unga: Bidrag utgår beräknat på antal bidragsberättigade sammankomster och närvaro och följer på Riksidrottsförbundets riktlinjer för LOK-stöd.
+    *   Belopp per deltagare/sammankomst (per ålder och kön): Uppgift saknas.
 *   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Ja, det finns ett årligt grundbidrag till de föreningar som uppfyller kraven för att beviljas lokalt aktivitetsstöd.
+*   **Grundbidrag:**
+    *   Årligt grundbidrag till de föreningar som uppfyller kraven för att beviljas lokalt aktivitetsstöd.
 *   **Åldersgränser:**
     *   Barn och unga: 7–25 år.
     *   Funktionsnedsättning: Ingen övre åldersgräns.
 *   **Krav på sammankomst:**
     *   Minst 15 sammankomster per år.
-    *   Minst 10 medlemmar i bidragsberättigad ålder.
+    *   Minst 1 bidragsberättigad sammankomst (planerad aktivitet som pågår minst en timma med minst tre personer i åldern 7-25 år).
 *   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:** Uppgifter saknas (Det anges att ansökningsdatum och övriga förutsättningar presenteras på hemsidan).
-*   **Redovisningssystem:** Följer på Riksidrottsförbundets riktlinjer och regelverk.
-*   **Sista ansökningsdag:** Uppgifter saknas.
+*   **Ansökningsperioder:**
+    *   Ansökningsdatum och övriga förutsättningar för respektive bidrag presenteras på hemsidan.
+*   **Redovisningssystem:**
+    *   Följer på Riksidrottsförbundets riktlinjer och regelverk.
+*   **Sista ansökningsdag:** Uppgift saknas.
+
+***
+
+### Övriga bidrag (Generella villkor för bidragsberättigande)
+
+*   **Krav för bidragsberättigad förening (generellt):**
+    *   Minst 10 medlemmar i åldrarna 7–25 år.
+    *   Minst 15 sammankomster per år.
+    *   Verksamheten ska vara öppen för alla kommuninvånare.
+    *   Föreningen bör vara ansluten till riksorganisation som är berättigad till stadsbidrag för sin centrala verksamhet.
+    *   Föreningen skall ha antagit stadgar, ha stadgeenligt vald styrelse och revisorer, hålla årsmöte där verksamhets-, kassa- och revisionsberättelser föredras och godkännes.
+    *   Förening som erhåller bidrag skall senast 31 mars varje år inkomma med verksamhets-, ekonomisk- och revisionsberättelse.
 
 ---
 
@@ -5369,7 +5515,7 @@ Aktivitetsstödet godkänns inte för:
 ## Malung-Sälen
 
 Webbplats: https://malung-salen.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 
@@ -5406,54 +5552,84 @@ Källor:
 ## Mariestad
 
 Webbplats: http://www.mariestad.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 150 sidor besökta
 
 Källor:
 - [Regelverk för kommunalt bidrag, lotterier och stipendier.pdf, sidan 11](https://mariestad.se/download/18.4c63de6f18c8ad0610eacc7/1797932609220/Regelverk%20f%C3%B6r%20kommunalt%20bidrag,%20lotterier%20och%20stipendier.pdf#page=11) (poäng 60)
 - [Närvarorapportering och aktivitetsstöd - Mariestad](https://mariestad.se/uppleva-och-gora/idrott-motion-och-friluftsliv/foreningsliv-och-foreningar/guider-rbok/narvarorapportering-och-aktivitetsstod) (poäng 45)
 
-### Aktivitetsbidrag för barn och unga (6–25 år)
+### Aktivitetsbidrag/LOK-stöd (Lokalt Aktivitetsstöd)
 
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Verksamhetsbidragets grundbelopp fastställs av kommunstyrelsen.
-*   **Åldersgränser:** 6–25 år.
-*   **Krav på sammankomst:**
-    *   Minst 3 deltagare i bidragsberättigad ålder ska delta vid varje aktivitetstillfälle.
-    *   Aktiviteten ska vara ledarledd och pågå i minst 60 minuter.
-    *   Minst 3 deltagare i bidragsberättigad ålder ska delta vid varje aktivitetstillfälle (för motorsport).
-    *   Minst 3 deltagare ska närvara (för seniorverksamhet, se nedan).
-*   **Antal ledare:** En ledare får inte samtidigt vara ansvarig för flera grupper.
-*   **Ansökningsperioder:** Uppgift saknas (Ansökan ska lämnas via Rbok senast den 30 september).
-*   **Redovisningssystem:** Närvarorapport ska föras för varje aktivitet (och registreras i Rbok).
-*   **Sista ansökningsdag:** Senast den 30 september.
+**Syfte och målgrupp**
+*   Bidraget syftar till att stödja föreningars verksamhet för barn och unga i åldern 6–25 år samt personer inom parasport.
+*   Det ska stimulera ett aktivt föreningsliv som bidrar till gemenskap, delaktighet, hälsa och en meningsfull fritid.
 
-### Aktivitetsbidrag för parasport
+**Villkor för aktiviteter**
+*   Aktiviteten ska vara planerad, beslutad och ekonomiskt ansvarad av föreningen.
+*   Aktiviteten ska vara ledarledd och pågå i minst 60 minuter.
+*   Minst tre (3) deltagare i bidragsberättigad ålder ska delta vid varje aktivitetstillfälle.
+*   En ledare får inte samtidigt vara ansvarig för flera grupper.
+*   Närvarorapport ska föras för varje aktivitet (och registreras i Rbok).
+*   Föreningen ska under föregående kalenderår ha genomfört minst 15 bidragsberättigade sammankomster.
+*   Vid organiserad lägerverksamhet under mer än ett dygn kan högst tre (3) sammankomster per dag räknas som bidragsberättigade.
 
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Uppgift saknas
-*   **Åldersgränser:** Deltagare är bidragsberättigade oavsett ålder.
-*   **Krav på sammankomst:**
-    *   En sammankomst är bidragsberättigad med minst 3 deltagare.
-*   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** Uppgift saknas
-*   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** Uppgift saknas
+**Särskilda regler för parasport**
+*   Deltagare är bidragsberättigade oavsett ålder.
+*   En sammankomst är bidragsberättigad med minst tre (3) deltagare.
+*   Sammankomster inom parasport ges dubbelt vägningstal vid beräkning av verksamhetsbidrag.
+*   Aktiva medlemmar inom parasport ges dubbelt vägningstal vid beräkning av verksamhetsbidrag.
 
-### Aktivitetsbidrag för seniorverksamhet (60 år och äldre)
+**Särskilda regler för motorsport**
+*   Träningstillfällen får redovisas som en sammankomst oavsett antal körpass under samma dag.
+*   Sammankomst ska omfatta minst tre (3) deltagare i bidragsberättigad ålder.
+*   Tävlingsverksamhet berättigar till aktivitetsstöd om den är föreningsorganiserad.
 
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Uppgift saknas
-*   **Åldersgränser:** 60 år och äldre.
-*   **Krav på sammankomst:**
-    *   Aktiviteten ska pågå i minst 60 minuter.
-    *   Minst 3 deltagare ska närvara.
-*   **Antal ledare:** Aktiviteten ska vara planerad av föreningen och ledas av utsedd ledare eller aktivitetsansvarig.
-*   **Ansökningsperioder:** Uppgift saknas (Ansökan ska ske senast den 30 september).
-*   **Redovisningssystem:** Närvarorapport ska föras för varje aktivitetstillfälle. Rapportering ska ske via Rbok.
-*   **Sista ansökningsdag:** Senast den 30 september.
+**Aktiviteter som inte är bidragsgrundande**
+*   Styrelsemöten
+*   Årsmöten
+*   Planeringsmöten
+*   Fester och sociala sammankomster utan verksamhetsinnehåll
+*   Arbetsdagar och underhållsarbete
+*   Kommersiella arrangemang
+*   Enskild tävling, match eller uppvisning utan ordinarie föreningsverksamhet
+
+**Beräkningsgrund**
+*   Verksamhetsbidraget fördelas utifrån två parametrar:
+    *   Antal bidragsberättigade sammankomster (50 %)
+    *   Antal aktiva medlemmar 6–25 år (50 %)
+*   Kommunstyrelsen fastställer årligen den totala bidragsramen samt grundbelopp för bidragsberäkningen.
+*   Fördelningen sker proportionellt mellan samtliga bidragsberättigade föreningar utifrån föreningarnas andel av det totala antalet sammankomster respektive aktiva medlemmar.
+
+**Belopp per deltagare/sammankomst**
+*   Uppgift saknas
+
+**Belopp per ledare**
+*   Uppgift saknas
+
+**Grundbidrag**
+*   Verksamhetsbidragets grundbelopp fastställs av kommunstyrelsen.
+
+**Åldersgränser**
+*   Huvudfokus: 6–25 år.
+*   Parasport: Bidragsberättigad oavsett ålder.
+*   Seniorverksamhet (separat bidrag): 60 år och äldre.
+
+**Krav på sammankomst**
+*   Minst 3 deltagare (generellt).
+*   Minst 60 minuter (längd).
+
+**Antal ledare**
+*   Minst 1 ledare (en ledare får inte vara ansvarig för flera grupper).
+
+**Ansökningsperioder**
+*   Ansökan ska lämnas senast den 30 september.
+
+**Redovisningssystem**
+*   Närvarorapport ska föras och registreras i Rbok.
+*   Kan importeras via DAK-fil eller IdrottOnline (RF).
+
+**Sista ansökningsdag**
+*   Senast den 30 september.
 
 ---
 
@@ -5585,50 +5761,24 @@ Här är en sammanställning av reglerna för kommunala föreningsbidrag/LOK-st�
 ## Mellerud
 
 Webbplats: http://www.mellerud.se/  
-Insamlat: 2026-12-23, 14 sidor besökta
+Insamlat: 2026-12-24, 150 sidor besökta
 
 Källor:
 - [Lokalt aktivitetsstöd - Melleruds kommun](https://www.mellerud.se/kommun-och-politik/blanketter/lokalt-aktivitetsstod/) (poäng 120)
-- [Barn- och ungdomsverksamhet - Melleruds kommun](https://www.mellerud.se/uppleva-och-gora/foreningar/foreningsliv/foreningsbidrag/barn-och-ungdomsverksamhet/) (poäng 98)
-- [Ansökan om kommunalt lokalt aktivitetsstöd - Melleruds kommun](https://sjalvservice.mellerud.se/oversikt/overview/33) (poäng 65)
+- [Tjänster - Melleruds kommun](https://sjalvservice.mellerud.se/) (poäng 120)
+- [Lokalt aktivitetsstöd - Melleruds kommun](https://mellerud.se/kommun-och-politik/blanketter/lokalt-aktivitetsstod/) (poäng 120)
 
-### Kommunalt lokalt aktivitetsstöd (LOK-stöd)
+### Lokalt aktivitetsstöd
 
-**Målgrupp för bidrag:**
-*   **Åldersspann:** Barn och unga mellan 6–25 år.
-*   **Funktionsnedsättning:** Ingen övre åldersgräns för personer med funktionsnedsättning.
-*   **Krav på föreningen:** Föreningen ska vara ansluten till en statsbidragsberättigad riksorganisation (Kommunstyrelsen kan besluta om undantag).
-
-**Villkor för bidrag:**
-*   Föreningen ska vara tvungen att bokföra samtliga aktiviteter som bidraget avser.
-*   Redovisningen måste innehålla aktivitetens art, datum för aktiviteten, deltagarnas namn, kön och födelsedatum, samt vilka deltagare som deltagit vid varje tillfälle.
-*   Redovisningen ska ske på närvarokort eller annat underlag som innehåller motsvarande uppgifter.
-*   Närvarokort eller sammanställning ska vara numrerade för att kunna identifieras på ansökningsblanketten.
-
-**Belopp per deltagare/sammankomst:**
-*   Uppgift saknas.
-
-**Belopp per ledare:**
-*   Uppgift saknas.
-
-**Grundbidrag:**
-*   Uppgift saknas.
-
-**Krav på sammankomst:**
-*   **Min/max antal deltagare:** Uppgift saknas (Krav på att redovisa deltagare, men inget min/max antal anges).
-*   **Minsta längd:** Uppgift saknas.
-*   **Antal ledare:** Uppgift saknas.
-
-**Ansökningsperioder:**
-*   Period 1 januari – 30 juni: Sista ansökningsdatum den 25 augusti.
-*   Period 1 juli – 31 december: Sista ansökningsdatum den 25 februari.
-
-**Redovisningssystem:**
-*   Redovisning ska ske på närvarokort eller annat underlag som innehåller motsvarande uppgifter.
-
-**Sista ansökningsdag:**
-*   För perioden 1 januari – 30 juni: Senast den 25 augusti.
-*   För perioden 1 juli – 31 december: Senast den 25 februari.
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas
+*   **Belopp per ledare:** Uppgift saknas
+*   **Grundbidrag:** Uppgift saknas
+*   **Åldersgränser:** Uppgift saknas
+*   **Krav på sammankomst:** Uppgift saknas
+*   **Antal ledare:** Uppgift saknas
+*   **Ansökningsperioder:** Uppgift saknas
+*   **Redovisningssystem:** Uppgift saknas
+*   **Sista ansökningsdag:** Uppgift saknas
 
 ---
 
@@ -5806,33 +5956,12 @@ Källor:
 ## Mora
 
 Webbplats: https://morakommun.se/  
-Insamlat: 2026-12-23, 35 sidor besökta
+Insamlat: 2026-12-24, 150 sidor besökta
 
 Källor:
-- [Förstärkt lokalt aktivitetsstöd för 2023 - Mora kommun](https://morakommun.se/uppleva-och-gora/foreningar-och-foreningsstod/nyheter-och-aktuellt-for-foreningar/nyhetsarkiv-foreningar/2023-12-07-forstarkt-lokalt-aktivitetsstod-for-2023.html) (poäng 140)
-- [Regler för föreningsbidrag.pdf, sidan 5](https://morakommun.se/download/18.5d83b9df19395cea2ad1ac3b/1733919540047/Regler%20f%C3%B6r%20f%C3%B6reningsbidrag.pdf#page=5) (poäng 90)
-- [Ansökan om kommunalt lokalt aktivitetsstöd.pdf, sidan 1](https://morakommun.se/download/18.20b464581773ed65887236f8/1612339196663/Ans%C3%B6kan%20om%20kommunalt%20lokalt%20aktivitetsst%C3%B6d.pdf#page=1) (poäng 70)
+- [Stöd och service enligt LSS - Mora kommun](https://morakommun.se/stod-och-omsorg/funktionsnedsattning/stod-och-service-enligt-lss.html) (poäng 40)
 
-### Aktivitetsbidrag (Kommunalt lokalt aktivitetsstöd)
-
-**Ändamål**
-*   Bidraget syftar till att stödja och stimulera föreningars verksamhet för barn och ungdomar.
-
-**Bidragets utformning**
-*   **Belopp per deltagare/sammankomst:** Fast belopp per redovisad bidragsberättigad deltagare.
-*   **Belopp per ledare:** Inkluderat i deltagarbeloppet (Bidragsberättigad ledare får räknas som deltagare).
-*   **Grundbidrag:** Uppgift saknas.
-*   **Åldersgränser:** Verksamhet för åldersgruppen 5 – 20 år (kalenderår). För aktiviteter för funktionsnedsatta finns ingen övre åldersgräns.
-*   **Krav på sammankomst:**
-    *   Minst 60 minuter.
-    *   Minst 3 bidragsberättigade deltagare utöver ledare.
-    *   Maximalt 30 deltagare per sammankomst.
-*   **Antal ledare:** Uppgift saknas (men ledare räknas som deltagare).
-*   **Ansökningsperioder:**
-    *   För verksamhet genomförd under tiden 1 januari – 30 juni: Senast 25 augusti.
-    *   För verksamhet genomförd under tiden 1 juli – 31 december: Senast 25 februari.
-*   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:** Varierar beroende på period (25 augusti eller 25 februari).
+Ingen information om aktivitetsbidrag hittades.
 
 ---
 
@@ -5878,28 +6007,35 @@ Källor:
 ## Mullsjö
 
 Webbplats: http://www.mullsjo.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
+- [Föreningsstöd - Bidragsbelopp.pdf, sidan 1](https://www.mullsjo.se/download/18.67fd55f16b98feab949edbf/1567499714648/F%C3%B6reningsst%C3%B6d%20-%20Bidragsbelopp.pdf#page=1) (poäng 60)
 - [Bidragsnormer för föreningar.pdf, sidan 5](https://www.mullsjo.se/download/18.93f508818e5a765bd516c2f/1711537373728/Bidragsnormer%20f%C3%B6r%20f%C3%B6reningar.pdf#page=5) (poäng 45)
 
 ### Verksamhetsbidrag
 
-*   **Belopp per deltagare/sammankomst:** X kr per sammankomst plus X kr per aktiv deltagare vid varje bidragsberättigad sammankomst.
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Bidraget avser att täcka baskostnaderna för föreningens administration och verksamhet.
-*   **Åldersgränser:** Bidragsberättigad ålder är 7-20 år. För handikappföreningar gäller medlemmar i alla åldrar.
+*   **Belopp per deltagare/sammankomst:**
+    *   Per sammankomst: X kr
+    *   Per aktiv deltagare: X kr
+*   **Belopp per ledare:** Uppgift saknas
+*   **Grundbidrag:** Uppgift saknas
+*   **Åldersgränser:**
+    *   Bidragsberättigad ålder: 7-20 år
+    *   Ledare: Minst 13 år
 *   **Krav på sammankomst:**
-    *   Minst 3 deltagare i åldern 7-20 år.
-    *   Varar minst 1 timme (60 minuter), inklusive samling - aktivitet - återsamling.
-    *   Måste vara beslutad och ekonomiskt planerad av styrelse, sektion, medlemsmöte eller motsvarande.
-    *   Måste genomföras av lokalavdelningen.
-*   **Antal ledare:** Ledaren ska vara 13 år el. äldre.
-*   **Ansökningsperioder:** Två gånger per år:
-    *   15/2 för perioden 1/7 - 31/12.
-    *   15/8 för perioden 1/1 – 30/6.
-*   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:** För perioden 1/7 - 31/12 är sista ansökningsdag 15/2. För perioden 1/1 – 30/6 är sista ansökningsdag 15/8.
+    *   Minsta antal deltagare: Minst 3 deltagare i åldern 7-20 år.
+    *   Minsta längd: Minst 1 timme (60 minuter), inklusive samling - aktivitet - återsamling.
+    *   Antal aktiviteter: Minst 15 bidragsberättigade aktiviteter/år.
+*   **Antal ledare:** Uppgift saknas
+*   **Ansökningsperioder:**
+    *   För perioden 1/7 - 31/12: 15/2
+    *   För perioden 1/1 – 30/6: 15/8
+*   **Redovisningssystem:** Uppgift saknas
+
+***
+
+*Observera: Texten nämner även "Verksemhetsbidrag: Per sammankomst 23:-" och "Per deltagartillfälle 5:-" från en annan källa/kontext, men de specifika detaljerna för aktivitetsbidrag (som täcker baskostnader) specificerar belopp med "X kr" och hänvisar till att dessa fastställs årligen.*
 
 ---
 
@@ -5970,7 +6106,7 @@ Källor:
 ## Mölndal
 
 Webbplats: http://www.molndal.se/  
-Insamlat: 2026-12-23, 36 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [Stöd till barn- och ungdomsverksamhet | Mölndals stad](https://www.molndal.se/uppleva-och-gora/foreningar-och-foreningsliv/foreningsbidrag-och-stipendier/stod-till-barn--och-ungdomsverksamhet) (poäng 90)
@@ -5980,12 +6116,12 @@ Källor:
 
 *   **Belopp per deltagare/sammankomst:** Beloppet utgår som ett belopp per godkänd aktivitet och deltagare beroende på medlemmens ålder.
 *   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Nej.
+*   **Grundbidrag:** Nej, det är ett aktivitetsbidrag.
 *   **Åldersgränser:** 7–20 år.
 *   **Krav på sammankomst:** Föreningen måste uppvisa minst 8 aktiviteter per kalenderhalvår (baserat på deltagartillfällen i ApN). Varje aktivitet måste vara i minst 45 minuter.
 *   **Antal ledare:** Uppgift saknas.
 *   **Ansökningsperioder:** Två gånger per år.
-*   **Redovisningssystem:** ApN (Aktivitetskort på Nätet).
+*   **Redovisningssystem:** Aktivitetskort på Nätet (ApN).
 *   **Sista ansökningsdag:** Senast 28 februari för andra halvårets sammankomster. Senast 31 augusti för första halvårets sammankomster.
 
 ***
@@ -5994,25 +6130,25 @@ Källor:
 
 *   **Belopp per deltagare/sammankomst:** Beloppet utgår som ett fast belopp för varje aktiv medlem i åldern 7–20 år. Beloppet är lägre för idrottsföreningar och högre för övriga föreningar.
 *   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Ja, ger en grundtrygghet för verksamheter.
+*   **Grundbidrag:** Ja, det är ett grundstöd.
 *   **Åldersgränser:** 7–20 år.
 *   **Krav på sammankomst:** Föreningen måste uppvisa minst 16 aktiviteter per kalenderår för de medlemmar föreningen söker stöd för (minst 8 aktiviteter per kalenderhalvår).
 *   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:** Uppgift saknas (men ansökan kan vara en gång om året).
-*   **Redovisningssystem:** Uppgift saknas (Idrottsföreningar använder e-tjänsten, övriga föreningar ansöker via blankett).
-*   **Sista ansökningsdag:** Idrottsföreningar: Senast 28 februari. Övriga föreningar: Senast 31 mars.
+*   **Ansökningsperioder:** Uppgift saknas (Idrottsföreningar ansöker senast 28 februari; Övriga föreningar ansöker senast 31 mars).
+*   **Redovisningssystem:** Uppgift saknas (Idrottsföreningar använder e-tjänsten; övriga föreningar ansöker via blankett).
+*   **Sista ansökningsdag:** Idrottsföreningar: senast 28 februari. Övriga föreningar: senast 31 mars.
 
 ***
 
 ### Lokalbidrag
 
-*   **Belopp per deltagare/sammankomst:** Bidraget ska stå i proportion till verksamhetens storlek och behov.
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
 *   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Ja, ger en grundersättning för lokalkostnader.
+*   **Grundbidrag:** Ja, det är ett grundstöd.
 *   **Åldersgränser:** 7–20 år.
 *   **Krav på sammankomst:** Uppgift saknas.
 *   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:** Uppgift saknas (men kan sökas en gång om året).
+*   **Ansökningsperioder:** Uppgift saknas.
 *   **Redovisningssystem:** Uppgift saknas (Föreningar ansöker via Rbok).
 *   **Sista ansökningsdag:** Senast 31 augusti.
 
@@ -6021,28 +6157,38 @@ Källor:
 ## Mönsterås
 
 Webbplats: http://www.monsteras.se/  
-Insamlat: 2026-12-23, 6 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [Stöd till fritidsföreningar - Mönsterås kommun](https://www.monsteras.se/uppleva-och-gora/foreningar-foreningsliv/foreningsbidrag-stod/stod-till-fritidsforeningar/) (poäng 216)
 - [Föreningsbidrag, stöd - Mönsterås kommun](https://www.monsteras.se/uppleva-och-gora/foreningar-foreningsliv/foreningsbidrag-stod/) (poäng 161)
+- [Lokalt aktivitetsstöd (LOK-stöd) - Mönsterås kommun](https://minasidor.monsteras.se/oversikt/overview/376) (poäng 120)
 
 ### Lokalt aktivitetsstöd (LOK-stöd)
 
-*   **Belopp per deltagare/sammankomst:** Fast belopp per godkänd sammankomst för åldersgrupperna 7-25 år, samt ett belopp per deltagare i sammankomst, utöver ledaren.
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas.
-*   **Åldersgränser:** Bidrag kan utgå för åldersgruppen 7-25 år. För funktionshinderverksamhet finns ingen åldersgräns.
+*   **Belopp per deltagare/sammankomst:**
+    *   Uppgift saknas (Betalas ut per träff och deltagare, men specifika belopp per ålder/kön saknas).
+*   **Belopp per ledare:**
+    *   Uppgift saknas.
+*   **Grundbidrag:**
+    *   Uppgift saknas.
+*   **Åldersgränser:**
+    *   För sammankomst: 7–25 år (för deltagare).
+    *   För funktionshinderverksamhet: Ingen åldersgräns.
 *   **Krav på sammankomst:**
-    *   Minimiantal deltagare: minst tre (3) deltagare (utöver ledaren).
-    *   Maximiantal deltagare: Uppgift saknas.
-    *   Minsta längd: minst en (1) timme.
-*   **Antal ledare:** Uppgift saknas.
+    *   Minst: 3 deltagare utöver ledaren.
+    *   Mäx: 30 deltagare utöver ledaren.
+    *   Minsta längd: Uppgift saknas (Men det nämns att det ska vara minst en (1) timme i en annan del av texten).
+*   **Antal ledare:**
+    *   Uppgift saknas.
 *   **Ansökningsperioder:**
-    *   Vårsäsong (1 januari – 30 juni): 25 augusti.
-    *   Höstsäsong (1 juli – 31 december): 25 februari.
-*   **Redovisningssystem:** Närvarokort ska föras av samtliga föreningar och erhålls utan kostnad via Kultur- och fritidskontoret.
-*   **Sista ansökningsdag:** 25 augusti (för vårsäsong) och 25 februari (för höstsäsong).
+    *   Vårsäsong: Senast den 15 augusti.
+    *   Höstsäsong: Senast den 25 februari.
+*   **Redovisningssystem:**
+    *   Närvarokort ska skickas in tillsammans med ansökan.
+*   **Sista ansökningsdag:**
+    *   Vårsäsong: 15 augusti.
+    *   Höstsäsong: 25 februari.
 
 ---
 
@@ -6108,33 +6254,53 @@ Källor:
 ## Nacka
 
 Webbplats: http://www.nacka.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 24 sidor besökta
 
 Källor:
 - [Aktivitetsbidrag | Nacka kommun](https://www.nacka.se/uppleva--gora/idrottsanlaggningar/boka-anlaggning/bokningochbidrag/aktivitetsbidrag/) (poäng 105)
-- [Bilda en ny förening | Nacka kommun](https://www.nacka.se/uppleva--gora/foreningar/starta-en-ny-forening/) (poäng 85)
+- [riktlinjer-for-foreningsbidrag.pdf, sidan 5](https://www.nacka.se/48e389/globalassets/kommun-politik/dokument/styrdokument/riktlinjer/riktlinjer-for-foreningsbidrag.pdf#page=5) (poäng 100)
 - [Föreningsbidrag för idrott och fritid för barn och ungdomar | Nacka kommun](https://www.nacka.se/uppleva--gora/foreningar/foreningsbidrag/bidrag-for-fritidsverksamhet/) (poäng 80)
 
-### Aktivitetsbidrag (LOK-stöd)
+### Aktivitetsbidrag
 
-*   **Belopp per deltagare/sammankomst:** Beläggningen beräknas utifrån inrapporterad närvaro för deltagare 7-20 år. Exakta belopp per deltagare/sammankomst, per ålder och kön, uppgift saknas.
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas.
-*   **Åldersgränser:** Barn och ungdomar 7–20 år. Bidraget kan även gälla för personer med funktionsnedsättning.
-*   **Krav på sammankomst:**
-    *   Minst 15 godkända aktiviteter under ett år.
-    *   Föreningen måste genomföra minst 15 godkända aktiviteter under ett år.
-    *   Minst 15 bidragsberättigade sammankomster per verksamhetsår (vid krav för att vara bidragsberättigad förening).
-*   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:**
-    *   **För perioden juli-december föregående år:** Ansökan senast 25 februari.
-    *   **För perioden januari-juni innevarande år:** Ansökan senast 25 augusti.
-*   **Redovisningssystem:**
-    *   **Föreningar med RF-anslutning:** Ansökan görs via IdrottOnline (kräver att skapa en kommunfil).
-    *   **Föreningar utan RF-anslutning:** Närvarorapportering och ansökan sker i Rbok.
-*   **Sista ansökningsdag:**
-    *   25 februari (för perioden juli-december föregående år).
-    *   25 augusti (för perioden januari-juni innevarande år).
+**Belopp per deltagare/sammankomst:**
+*   Deltagare 7–11 år: 7 kronor per närvaromarkering
+*   Deltagare 12–16 år: 10 kronor per närvaromarkering
+*   Deltagare 17–20 år: 12 kronor per närvaromarkering
+*   Deltagare med funktionsnedsättning oavsett ålder: 12 kronor per närvaromarkering
+
+**Belopp per ledare:**
+*   Ledare: 12 kronor per aktivitetstillfälle
+
+**Grundbidrag:**
+*   Uppgift saknas
+
+**Åldersgränser:**
+*   Deltagare: 7–20 år
+*   Gruppledare: Ska ha fyllt 13 år
+
+**Krav på sammankomst:**
+*   Minst 3 och max 30 deltagare (mellan 7–20 år)
+*   Aktiviteten ska pågå i minst 45 minuter
+
+**Antal ledare:**
+*   Generellt: 1 ledare per aktivitetstillfälle.
+*   Undantag: Vid aktiviteter med fler än 15 deltagare eller för personer med funktionsnedsättning kan ersättning utgå för två ledare.
+
+**Ansökningsperioder:**
+*   Ansökan 1: 25 februari (för aktiviteter genomförda perioden juli-december föregående år).
+*   Ansökan 2: 25 augusti (för aktiviteter genomförda perioden januari-juni innevarande år).
+
+**Redovisningssystem:**
+*   Kan hanteras via:
+    *   Rbok (kommunens boknings- och bidragssystem).
+    *   Idrott Online (RF) (kräver att man skapar en kommunfil).
+    *   DAK-fil (kan exporteras/tas ut från föreningssystem).
+    *   Direktintegration från föreningssystem (t.ex. Sport Admin, Zoezi, Gym Control).
+
+**Sista ansökningsdag:**
+*   För perioden juli-december föregående år: 25 februari.
+*   För perioden januari-juni innevarande år: 25 augusti.
 
 ---
 
@@ -6177,7 +6343,7 @@ Här är sammanfattningen av reglerna för kommunens aktivitetsbidrag/LOK-stöd 
 ## Norberg
 
 Webbplats: http://www.norberg.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 226 sidor besökta
 
 _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 
@@ -6312,57 +6478,96 @@ Källor:
 ## Norrköping
 
 Webbplats: http://www.norrkoping.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
+- [bidragsregler-kulturofritid.pdf, sidan 8](https://norrkoping.se/download/18.5ff942e1184b3f255e231379/1489736968993/bidragsregler-kulturofritid.pdf#page=8) (poäng 75)
 - [Medlemsbidrag - Norrköpings kommun](https://norrkoping.se/se-och-gora/stod-bidrag-och-stipendier/bidrag-till-foreningar-och-andra-aktorer/medlemsbidrag) (poäng 40)
 
-### Aktivitetsbidrag/LOK-stöd (Lokalt Aktivitetsstöd)
+Här är en sammanfattning av reglerna för aktivitetsbidrag/LOK-stöd baserat på de angivna källorna:
 
-**Belopp per deltagare/sammankomst:**
-*   Uppgift saknas
+### Ungdomsstöd: Aktivitetsmedlemsbidrag
 
-**Belopp per ledare:**
-*   Uppgift saknas
+*   **Belopp per deltagare/sammankomst:**
+    *   Ålder 7–9 år: Ett lägre belopp per år.
+    *   Ålder 10–20 år: Ett högre belopp per år.
+*   **Belopp per ledare:** Uppgift saknas.
+*   **Grundbidrag:** Uppgift saknas.
+*   **Åldersgränser:**
+    *   Bidragsberättigad medlem: Fyllde lägst 7 år till och med att medlem fyllde högst 20 år.
+    *   *Undantag:* För deltagare med funktionsvariation och stöd enligt LSS, som deltar i verksamhet inom en förening ansluten till Riksidrottsförbundet, finns ingen övre åldersgräns.
+*   **Krav på sammankomst:**
+    *   Minst 20 dokumenterade sammankomster (Krav för ungdomsstöd, se nedan).
+    *   Bidragsberättigad medlem måste ha varit aktiv genom att finnas med på närvarokort vid minst åtta tillfällen under minst åtta veckor.
+*   **Antal ledare:** Uppgift saknas.
+*   **Ansökningsperioder:**
+    *   Senast den 1 mars bidragsåret (för ansökan baserad på föregående verksamhetsår).
+*   **Redovisningssystem:** Kommunens närvarokort kan användas som underlag vid ansökan om aktivitetsmedlemsbidrag om föreningen inte uppbär statligt lokalt aktivitetsbidrag eller inte tillhör godkänd riksorganisation.
+*   **Sista ansökningsdag:** Senast den 1 mars bidragsåret.
 
-**Grundbidrag:**
-*   Uppgift saknas
+***
 
-**Åldersgränser:**
-*   Deltagare: 7–20 år (för deltagare med funktionsvariation och stöd enligt LSS, som deltar i verksamhet inom en förening ansluten till Riksidrottsförbundet, finns ingen övre åldersgräns).
+### Medlemsbidrag (Generellt)
 
-**Krav på sammankomst:**
-*   Minst 3 deltagare i åldern 7–20 år.
-*   Minst 45 minuter.
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
+*   **Belopp per ledare:** Uppgift saknas.
+*   **Grundbidrag:** Uppgift saknas.
+*   **Åldersgränser:**
+    *   Bidragsberättigad medlem: Åldern 7–20 år.
+    *   *Undantag:* För deltagare med funktionsvariation och stöd enligt LSS, som deltar i verksamhet inom en förening ansluten till Riksidrottsförbundet, finns ingen övre åldersgräns.
+*   **Krav på sammankomst:**
+    *   Minst 20 gruppaktiviteter under föregående verksamhetsår.
+    *   Varje gruppaktivitet ska ha minst tre deltagare i åldern 7–20 år och pågå i minst 45 minuter.
+*   **Antal ledare:** Uppgift saknas.
+*   **Ansökningsperioder:** Mellan den 15 januari och 1 mars (avser föregående verksamhetsår).
+*   **Redovisningssystem:** Närvaroregistrering (t.ex. Idrott Online eller annan form av närvaroregistrering).
+*   **Sista ansökningsdag:** Senast 1 mars.
 
-**Antal ledare:**
-*   Uppgift saknas
+***
 
-**Ansökningsperioder:**
-*   Mellan den 15 januari och 1 mars (och avser föregående verksamhetsår).
+### Ledarutbildningsbidrag (Ungdomsstöd)
 
-**Redovisningssystem:**
-*   Uppgift saknas (Krav på närvaroregistrering nämns, men inget specifikt system som DAK, Interbook Go eller RBOK anges).
+*   **Belopp per deltagare/sammankomst:** 200 kronor per deltagare och kurs, dock högst redovisad kurskostnad.
+*   **Belopp per ledare:** Uppgift saknas.
+*   **Grundbidrag:** Uppgift saknas.
+*   **Åldersgränser:** Medlem som är minst 15 år med ledaruppdrag.
+*   **Krav på sammankomst:** Kursen ska genomföras under minst sex timmar och innehålla fyra specifika block (Barns utveckling, Etik och moral, Ledarskap, Föreningskunskap).
+*   **Antal ledare:** Uppgift saknas.
+*   **Ansökningsperioder:** Senast 1 månad efter avslutat utbildningstillfälle.
+*   **Redovisningssystem:** Särskild blankett tillsammans med intyg om genomförd utbildning.
+*   **Sista ansökningsdag:** Senast 1 månad efter avslutat utbildningstillfälle.
 
-**Sista ansökningsdag:**
-*   Uppgift saknas (Ansökningsperioden avslutas den 1 mars).
+***
+
+### Utvecklingsbidrag (Ungdomsstöd)
+
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
+*   **Belopp per ledare:** Uppgift saknas.
+*   **Grundbidrag:** Uppgift saknas.
+*   **Åldersgränser:** Verksamheten ska vända sig till ungdomar i åldern 10–20 år.
+*   **Krav på sammankomst:** Verksamheten ska bedrivas i projektform och inriktas på prioriterade områden (t.ex. vidga deltagandet hos ungdomsgrupper som står utanför föreningslivet).
+*   **Antal ledare:** Uppgift saknas.
+*   **Ansökningsperioder:** Senast tre månader innan projektstart.
+*   **Redovisningssystem:** Särskild blankett.
+*   **Sista ansökningsdag:** Senast tre månader innan projektstart.
 
 ---
 
 ## Norrtälje
 
 Webbplats: https://www.norrtalje.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 150 sidor besökta
 
 Källor:
 - [Bidrag, stipendier och kulturpris | Norrtälje kommun](https://www.norrtalje.se/info/kultur-och-fritid/bidrag-och-stipendier/) (poäng 80)
+- [, sidan 13](https://www.norrtalje.se/globalassets/dokument/dokument-kommun--politik/dokument-organisation-och-styrning/dokument-forfattningssamling/dokument-avgifter-och-taxor/taxor-och-avgifter-kultur--och-fritidskontoret/#page=13) (poäng 40)
 
 ### Aktivitetsbidrag för barn- och ungdomsföreningar
 
 *   **Belopp per deltagare/sammankomst:** Uppgift saknas
 *   **Belopp per ledare:** Uppgift saknas
 *   **Grundbidrag:** Uppgift saknas
-*   **Åldersgränser:** Barn och unga (4–20 år). För personer i behov av särskilt stöd finns ingen övre åldersgräns. Vid aktiviteter för deltagare i behov av särskilt stöd utgår dubbel ersättning.
+*   **Åldersgränser:** Barn och unga (4–20 år). För personer i behov av särskilt stöd: Ingen övre åldersgräns.
 *   **Krav på sammankomst:** Uppgift saknas
 *   **Antal ledare:** Uppgift saknas
 *   **Ansökningsperioder:** 1 februari – 1 april
@@ -6371,97 +6576,105 @@ Källor:
 
 ***
 
-### Aktivitetsbidrag för pensionärsföreningar
+**Sammanfattning av andra bidrag (för kontext):**
 
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Uppgift saknas
-*   **Åldersgränser:** Seniorer, 65+. För personer med intyg från Försäkringskassan om berättigad pension finns ingen åldersgräns.
-*   **Krav på sammankomst:** Uppgift saknas
-*   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** 1 feb – 1 april
-*   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** 1 april
+*   **Anläggningsbidrag:**
+    *   **Ansökningsperiod:** 15 augusti–15 september.
+    *   **Belopp:** Stödet täcker 2/3 delar av ansökt och godkänd investering (Investeringsbidrag).
+*   **Pensionärsföreningar:**
+    *   **Aktivitetsbidrag:** Ansökningsperiod 1 feb – 1 april.
+*   **Övrigt:**
+    *   **Programbidrag:** Ansökningsperiod 15 feb, 15 maj, 15 sep, 15 dec.
 
 ---
 
 ## Norsjö
 
 Webbplats: http://www.norsjo.se/  
-Insamlat: 2026-12-23, 41 sidor besökta
+Insamlat: 2026-12-24, 43 sidor besökta
 
 Källor:
 - [Tjänster - Norsjö kommun](https://minasidor.norsjo.se/) (poäng 120)
 - [-219-bidragsnormer-2027-2030.pdf, sidan 7](https://norsjo.se/wp-content/uploads/2023/04/-219-bidragsnormer-2027-2030.pdf#page=7) (poäng 110)
-- [Ansökan om Lokalt Aktivitetsstöd Barn-och ungdomsverksamhet. - Norsjö kommun](https://minasidor.norsjo.se/oversikt/overview/119) (poäng 80)
+- [-219-bilaga-2-bidragsnormer-fordelning-av-bidrag.pdf, sidan 2](https://norsjo.se/wp-content/uploads/2026/12/-219-bilaga-2-bidragsnormer-fordelning-av-bidrag.pdf#page=2) (poäng 110)
 
 ### Lokalt aktivitetsstöd
 
-*   **Målgrupper:**
-    *   Barn och ungdomar i åldern 6–25 år.
-    *   Pensionärsföreningar (från 65 år och uppåt).
-    *   Föreningar med verksamhetsinriktning för personer med funktionsnedsättning.
-    *   Byastugor/samlingslokaler.
 *   **Belopp per deltagare/sammankomst:**
-    *   Bidraget utgår endast en gång per dag och grupp oavsett aktivitetens längd.
-    *   Belopp per deltagare/sammankomst: Uppgift saknas.
-*   **Belopp per ledare:**
-    *   Uppgift saknas.
-*   **Grundbidrag:**
-    *   Uppgift saknas.
+    *   Barn och ungdomar (6–25 år): 50 kr/sammankomst
+    *   Aktiviteter för Funktionsnedsatta: 60 kr/sammankomst
+    *   Pensionärsföreningar: 50 kr/sammankomst
+    *   Byastugor/samlingslokaler: 50 kr
+    *   Maxbelopp: 3 000 kr/förening (för Funktionsnedsatta och Pensionärsföreningar)
+*   **Belopp per ledare:** Uppgift saknas
+*   **Grundbidrag:** Uppgift saknas
 *   **Åldersgränser:**
-    *   Barn och ungdomar: 6–25 år.
-    *   Pensionärsföreningar: Från 65 år och uppåt.
+    *   Barn och ungdomar: 6–25 år
+    *   Pensionärsföreningar: Från 65 år och uppåt
 *   **Krav på sammankomst:**
-    *   **För barn- och ungdomsverksamhet:**
-        *   Minst 5 deltagare.
-        *   Aktiviteten ska vara planerad, ledarledd och pågå minst 60 minuter.
-    *   **För andra föreningar (utan barn- och ungdomsverksamhet):**
-        *   Minst 5 deltagare.
-        *   Aktiviteten ska vara ledarledd och pågå minst 60 minuter.
-*   **Antal ledare:**
-    *   Uppgift saknas.
+    *   **För barn och ungdomar (6–25 år):**
+        *   Minst 5 deltagare
+        *   Minst 60 minuter
+        *   Måste vara planerad och ledarledd.
+    *   **För andra föreningar (utan barn/ungdomsverksamhet):**
+        *   Minst 5 deltagare
+        *   Minst 60 minuter
+        *   Måste vara ledarledd.
+*   **Antal ledare:** Uppgift saknas
 *   **Ansökningsperioder:**
-    *   **För barn- och ungdomsverksamhet:**
-        *   Senast 25 februari (för perioden 1/7–31/12 föregående år).
-        *   Senast 25 augusti (för perioden 1/1–30/6 innevarande år).
-    *   **Generellt (Årliga föreningsuppgifter):**
-        *   31 mars eller 31 augusti.
-*   **Redovisningssystem:**
-    *   Uppgift saknas.
+    *   För barn och ungdomar: 25 februari (för perioden 1/7 – 31/12) och 25 augusti (för perioden 1/1 – 30/6).
+    *   Utbetalning sker 1 gång/ år i efterskott efter sammanräknade och redovisade sammankomster i samband med årsredovisning.
+*   **Redovisningssystem:** Uppgift saknas
 *   **Sista ansökningsdag:**
-    *   Varierar beroende på målgrupp och period (se ovan).
+    *   För barn och ungdomar: 25 februari / 25 augusti (beroende på period).
+    *   För andra föreningar: Uppgift saknas (men det nämns att ansökan ska skickas in tillsammans med årliga föreningsuppgifter).
 
 ---
 
 ## Nybro
 
 Webbplats: http://www.nybro.se/  
-Insamlat: 2026-12-23, 12 sidor besökta
+Insamlat: 2026-12-24, 25 sidor besökta
 
 Källor:
 - [Nybro kommun » Lokalt aktivitetsbidrag | Föreningsbidrag](https://nybro.se/uppleva-gora/foreningsverksamhet/foreningsbidrag/lokalt-aktivitetsbidrag/) (poäng 148)
 - [Förening - Ansökan om lokalt aktivitetsstöd (LOK) - Nybro kommun](https://minasidor.nybro.se/oversikt/overview/276) (poäng 120)
-- [Nybro kommun » Föreningsbidrag | Föreningar & Föreningsliv](https://nybro.se/uppleva-gora/foreningsverksamhet/foreningsbidrag/) (poäng 40)
+- [Riktlinje-for-bidrag-till-ideella-foreningar.pdf, sidan 9](https://nybro.se/wp-content/uploads/2025/05/Riktlinje-for-bidrag-till-ideella-foreningar.pdf#page=9) (poäng 110)
 
 ### Lokalt aktivitetsbidrag (LOK)
 
-*   **Bidragsberättigade föreningar:** Föreningar som hanteras av samhällsbyggnadsnämnden och som bedriver barn- och ungdomsverksamhet för barn och ungdomar 7-25 år.
-*   **Ansökningsperioder:**
-    *   För perioden 1 januari – 30 juni: Sista ansökningsdatum är 25 augusti det aktuella året.
-    *   För perioden 1 juli – 31 december: Sista ansökningsdatum är 25 februari året därpå.
-*   **Ansökningsprocess:**
-    *   Föreningar anslutna till Riksidrottsförbundet (RF) ansöker via IdrottOnline.
-    *   Övriga föreningar som ej är anslutna till RF ansöker via kommunens boknings- och bidragsystem Interbook GO genom att fylla i det formulär (ansökan) som avser lokalt aktivitetsstöd samt bifoga det underlag kommunen behöver för att handlägga ärendet.
-*   **Redovisningssystem:**
-    *   För övriga föreningar: Interbook GO.
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
+**Bidragsberättigade föreningar:**
+*   Föreningar som bedriver barn- och ungdomsverksamhet.
+*   Föreningar måste vara anslutna till Riksidrottsförbundet (RF) eller ansöka via kommunens boknings- och bidragsystem Interbook GO.
+
+**Åldersgränser:**
+*   **Deltagare:** 7–25 år. För deltagare med funktionsnedsättning finns ingen övre åldersgräns.
+*   **Ledare:** Aktiviteten ska ledas av en ledare som har fyllt 13 år. Deltagarstöd utgår även för ledare som fyllt 13 år och högst 25 år.
+
+**Krav på sammankomst:**
+*   **Min/max antal deltagare:** Minst 3 aktiva deltagare.
+*   **Minsta längd:** Minst 60 minuter.
+*   **Antal godkända sammankomster:** Minst 10 godkända sammankomster för varje period.
+*   **Krav på aktivitet:** Aktiviteten ska ha gemensam samling och avslutning.
+
+**Belopp:**
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas (Bidraget utgår med en summa per stödberättigad aktivitet, men specifika belopp per deltagare/sammankomst saknas).
 *   **Belopp per ledare:** Uppgift saknas.
 *   **Grundbidrag:** Uppgift saknas.
-*   **Åldersgränser:** 7-25 år.
-*   **Krav på sammankomst (min/max antal deltagare, minsta längd):** Uppgift saknas.
-*   **Antal ledare:** Uppgift saknas.
-*   **Sista ansökningsdag:** Se ovan (beroende på period).
+
+**Antal ledare:**
+*   Minst 1 ledare.
+
+**Ansökningsperioder:**
+*   **Period 1 januari – 30 juni:** Sista ansökningsdag är 25 augusti.
+*   **Period 1 juli – 31 december:** Sista ansökningsdag är 25 februari.
+
+**Redovisningssystem:**
+*   **RF-ansökande:** IdrottOnline.
+*   **Övriga föreningar:** Interbook GO.
+
+**Utbetalning:**
+*   Utbetalning sker under april och oktober månad, eller senare så snart kommunen mottagit efterfrågade årsmöteshandlingar.
 
 ---
 
@@ -6510,7 +6723,7 @@ Källor:
 ## Nyköping
 
 Webbplats: https://www.nykoping.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [Sök bidrag till din förening – nykoping.se](https://www.nykoping.se/uppleva--gora/foreningar-och-foreningsliv/sok-bidrag-till-din-forening/) (poäng 60)
@@ -6518,110 +6731,109 @@ Källor:
 
 ### Aktivitetsbidrag
 
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Uppgift saknas
-*   **Åldersgränser:** Uppgift saknas
-*   **Krav på sammankomst (min/max antal deltagare, minsta längd):** Uppgift saknas
-*   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** Mellan 1 januari och 31 december.
-*   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** Uppgift saknas
-
-**Ytterligare information:**
-*   **Max bidrag:** Föreningen kan söka max 20 000 kronor.
+*   **Syfte:** Stärka föreningar som satsar på bred inkludering eller ny verksamhet för prioriterade grupper.
 *   **Prioriterat område:** Aktiviteter som ökar att personer går med i föreningslivet i socioekonomiska utsatta områden.
-*   **Beslutstid:** Beslut tas inom 2 veckor.
-*   **Utbetalning:** Utbetalning sker efter att ni redovisat utfallet och bifogat kopior på kvitton/fakturor.
+*   **Belopp:** Föreningen kan söka max 20 000 kronor.
+*   **Ansökningsperiod:** Mellan 1 januari och 31 december.
+*   **Ansökningssystem:** Kommunens bidragssystem genom formuläret för Aktivitetsbidrag.
+*   **Beslutstid:** Inom 2 veckor.
+*   **Utbetalning:** Efter att ni redovisat utfallet och bifogat kopior på kvitton/fakturor.
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
+*   **Belopp per ledare:** Uppgift saknas.
+*   **Grundbidrag:** Uppgift saknas.
+*   **Åldersgränser:** Uppgift saknas.
+*   **Krav på sammankomst (min/max antal deltagare, minsta längd):** Uppgift saknas.
+*   **Antal ledare:** Uppgift saknas.
+*   **Redovisningssystem:** Uppgift saknas.
+*   **Sista ansökningsdag:** Uppgift saknas (perioden är till 31 december).
 
 ---
 
 ## Nynäshamn
 
 Webbplats: http://www.nynashamn.se/  
-Insamlat: 2026-12-23, 8 sidor besökta
+Insamlat: 2026-12-24, 29 sidor besökta
 
 Källor:
+- [Riktlinjer för stöd till kultur och fritidsverksamheter i Nynäshamns kommun.pdf, sidan 9](https://nynashamn.se/download/18.2cb62a9619b081ae16b2a5c8/1765973350558/Riktlinjer%20f%C3%B6r%20st%C3%B6d%20till%20kultur%20och%20fritidsverksamheter%20i%20Nyn%C3%A4shamns%20kommun.pdf#page=9) (poäng 145)
 - [Föreningsbidrag inom kultur och fritid - Nynäshamns kommun](https://nynashamn.se/service/kultur--fritid/foreningsliv/foreningsbidrag-inom-kultur-och-fritid) (poäng 95)
-- [Föreningsbidrag inom kultur och fritid - Nynäshamns kommun](https://nynashamn.se/service/kultur--fritid/foreningsliv/foreningsbidrag-inom-kultur-och-fritid?open.12_61fe449e19752f13833d627=true) (poäng 95)
+- [Föreningsbidrag inom kultur och fritid - Nynäshamns kommun](https://nynashamn.se/service/kultur--fritid/foreningsliv/foreningsbidrag-inom-kultur-och-fritid.printable) (poäng 95)
 
-### Lokalt aktivitetsstöd
+### Kommunalt lokalt aktivitetsstöd
 
-**Syfte**
-Kommunens grundläggande stöd till föreningar med barn- och ungdomsverksamhet samt till verksamhet med personer med funktionsnedsättning oavsett ålder. Stödet utgår från antal deltagare på föreningens aktiviteter.
+**Bidragets syfte**
+Det lokala aktivitetsstödet är kommunens grundläggande stöd till föreningar med barn- och ungdomsverksamhet samt till verksamhet med personer med funktionsnedsättning oavsett ålder. Stödet utgår från antal deltagare på föreningens aktiviteter.
 
-**Krav för bidrag**
-*   **Åldersgränser:** Deltagarna ska vara mellan 6–20 år.
-*   **Minsta antal deltagare:** Minst tre deltagare i rätt ålder ska delta på aktiviteten.
-*   **Ledare:** En ansvarig ledare över 15 år måste vara närvarande.
-*   **Aktivitetens längd:** Aktiviteten ska vara planerad, pågå i minst 60 minuter och ha tydlig start och avslut.
-*   **Deltagare:** Deltagarna måste vara medlemmar i föreningen.
-*   **Dokumentation:** Närvaro måste registreras och deltagandet måste rapporteras.
+**Vem kan söka bidraget?**
+*   Ideella föreningar som bedriver ungdomsverksamhet för barn och unga mellan 6 och 20 år.
+*   Verksamhet med personer med funktionsnedsättning oavsett ålder.
 
-**Belopp**
-*   Belopp per deltagare/sammankomst: Uppgift saknas
-*   Belopp per ledare: Uppgift saknas
-*   Grundbidrag: Uppgift saknas
+**Ålder, fördelningsprinciper och ersättningsnivå**
+*   **Bidragsberättigad medlem:** Personen som fyller 6 år men inte fyller 21 år under det bidragsgrundande året som ansökan avser.
+*   **Bidragsberättigade medlemmar:** Även personer med funktionsvariation över 20 år.
+*   **Grundbidrag/Ersättningsnivå:** Föreningar erhåller en ersättningsnivå för redovisade deltagartillfällen.
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas (Stödet utgår från antal deltagare, men specifika belopp per deltagare/sammankomst saknas).
+*   **Belopp per ledare:** Uppgift saknas.
 
-**Rapportering och ansökan**
+**Stödberättigad gruppaktivitet**
+*   **Krav på sammankomst (min/max antal deltagare):** Minst tre deltagare i åldern 6–20 år.
+*   **Krav på sammankomst (minsta längd):** Minst 60 minuter.
+*   **Krav på sammankomst (andra):** Ska innehålla en gemensam samling och avslutning.
+*   **Ansvarig ledare:** Ska ha fyllt 15 år.
+*   **Antal ledare:** Ledaren får inte vara ansvarig för flera gruppaktiviteter samtidigt.
+*   **Åldersgränser:** Deltagare ska vara mellan 6–20 år.
+*   **Deltagare:** Deltagare ska vara medlemmar i föreningen som bedriver gruppaktiviteten.
+
+**Ansökan**
+*   **Ansökningsperioder:**
+    *   För aktiviteter under perioden 1 juli–31 december: Senast 25 februari.
+    *   För aktiviteter under perioden 1 januari–30 juni: Senast 25 augusti.
 *   **Redovisningssystem:** Aktivitetskort på nätet (ApN).
-*   **Ansökningsperioder (Inrapportering):**
-    *   25 februari – för aktiviteter under perioden 1 juli–31 december.
-    *   25 augusti – för aktiviteter under perioden 1 januari–30 juni.
-*   **Sista ansökningsdag:** Uppgift saknas (rapporteringen är löpande med specifika deadlines för perioder).
+*   **Sista ansökningsdag:** 25 februari (för period 1 juli-31 dec) och 25 augusti (för period 1 jan-30 jun).
+
+**Redovisning**
+*   Närvaron ska registreras vid varje sammankomst.
+*   Rapporteringen ska ske löpande och vara inrapporterad senast de angivna datumen.
 
 ---
 
 ## Nässjö
 
 Webbplats: http://www.nassjo.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 79 sidor besökta
 
 Källor:
+- [Nässjö_kommun_föreningsbidrag_2018.pdf, sidan 7](https://nassjo.se/download/18.68f76f00163d8f4d6ebae36/1528703626538/N%C3%A4ssj%C3%B6_kommun_f%C3%B6reningsbidrag_2018.pdf#page=7) (poäng 176)
 - [Allmänna bestämmelser och generella regler för Nässjö kommuns bidrag till föreningslivet.pdf, sidan 4](https://nassjo.se/download/18.5db66e4e170e76ba8a769653/1587039116241/Allm%C3%A4nna%20best%C3%A4mmelser%20och%20generella%20regler%20f%C3%B6r%20N%C3%A4ssj%C3%B6%20kommuns%20bidrag%20till%20f%C3%B6reningslivet.pdf#page=4) (poäng 100)
+- [Närvarokort aktivitetsbidrag.pdf, sidan 1](https://nassjo.se/download/18.1d1960cb166a54dca4c2c8c3/1547018420847/N%C3%A4rvarokort%20aktivitetsbidrag.pdf#page=1) (poäng 80)
 
-### Kommunalt LOK-stöd (Aktivitetsbidrag)
+### Aktivitetsbidrag (Kommunalt LOK-stöd)
 
-**Deltagartillfälle**
-*   **Definition:** Enskild medlem i åldern 7 – 25 år (för personer med funktionsnedsättning tillämpas inte någon övre åldersgräns) som deltar i godkänd aktivitet.
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
-*   **Belopp per ledare:** Uppgift saknas.
+*   **Syfte:** Att stötta föreningars aktiviteter för barn och ungdomar i åldrarna 7–25 år.
+*   **Belopp per deltagare/sammankomst:**
+    *   Deltagartillfällen 13-20 år, samt deltagartillfällen för funktionsnedsatta: 3 poäng
+    *   Deltagartillfällen 7-12 år, 21-25 år och ledartillfällen: 1 poäng
+    *   Sammankomster: 1 poäng
+    *   *Notera: Bidraget är rörligt och poängbaserat. Exempel på poängvärden nämns, men exakta belopp per deltagare/sammankomst är inte fastställda utan baseras på poäng.*
+*   **Belopp per ledare:** Ledartillfällen räknas som 1 poäng.
 *   **Grundbidrag:** Uppgift saknas.
-*   **Åldersgränser:** 7–25 år (ingen övre gräns för personer med funktionsnedsättning).
+*   **Åldersgränser:**
+    *   Deltagartillfälle: 7–25 år (för personer med funktionsnedsättning tillämpas ej någon övre åldersgräns).
+    *   Medlem: Fyllt 7 år.
+    *   Ledare: 13 år eller äldre (enligt en källa) eller 15 år eller äldre (enligt en annan källa).
 *   **Krav på sammankomst:**
-    *   Minst/max antal deltagare: 3–20 deltagare.
-    *   Minsta längd: Minst 60 minuter.
-    *   Krav: Ska vara beslutad av föreningens medlemsmöte, styrelse, sektion eller motsvarande och genomföras av föreningen. Ska vara ledarledd.
-*   **Antal ledare:** Uppgift saknas (men det nämns att sammankomsten ska vara ledarledd).
-*   **Ansökningsperioder:** Uppgift saknas.
-*   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:** Uppgift saknas.
-
-**Medlem**
-*   **Definition:** Person som fyllt 7 år, som är upptagen i föreningens medlemsmatrikel och har betalt årlig medlemsavgift (minimum 25 kronor), samt i övrigt uppfyller krav i enlighet med föreningens stadgar och årsmötesbeslut.
-
-**Bidragsberättigad medlem**
-*   **Definition:** Person 7-25 år (för personer med funktionsnedsättning tillämpas inte någon övre åldersgräns) som deltar aktivt i föreningens verksamhet och i övrigt uppfyller kraven som medlem.
-
-**Ledartillfälle**
-*   **Definition:** Person som är 13 år eller äldre och utsedd av föreningen att leda verksamhet.
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas.
-*   **Åldersgränser:** Ledare måste vara 13 år eller äldre.
-*   **Krav på sammankomst:**
-    *   Minst/max antal deltagare: Uppgift saknas.
-    *   Minsta längd: Uppgift saknas.
-    *   Krav: Flera ledare kan dela på ansvaret, men endast två ledare per sammankomst är bidragsberättigade.
-*   **Antal ledare:** Uppgift saknas (max 2 bidragsberättigade ledare per sammankomst).
-*   **Ansökningsperioder:** Uppgift saknas.
-*   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:** Uppgift saknas.
-
-**Allmänna krav för bidrag**
-*   **Föreningshandlingar:** För att erhålla bidrag krävs inlämning av samtliga föreningshandlingar: verksamhetsberättelse, resultat- och balansrapport, revisionsberättelse, årsmötesprotokoll samt verksamhetsplan.
-*   **Inlämningsfrist:** Senast en månad efter årsmötet.
-*   **Krav på personal:** Föreningen måste ha en utsedd person med fullmakt från styrelsen som hanterar bidragsansökningarna och en fungerande e-postadress som bevakas kontinuerligt.
+    *   Minst 3 deltagare (generationsövergripande).
+    *   Bestå av 3–20 deltagare.
+    *   Ska vara ledarledd och pågå i minst 60 minuter.
+    *   Bidrag utgår endast för deltagaren/deltagarna i åldersgruppen 7-25 år och ledaren.
+    *   Bidragsbundet kriterium: Föreningen måste ha genomfört minst 15 sammankomster.
+*   **Antal ledare:** Maximalt två ledare per sammankomst är bidragsberättigade.
+*   **Ansökningsperioder:**
+    *   För att erhålla 100 % av godkänt bidrag: Ansökan ska vara inne senast 25 februari.
+    *   Mellan 25 februari och 31 mars: Erhåller endast 70 % av godkänt bidrag.
+    *   Efter 31 mars: Behandlas ej.
+*   **Redovisningssystem:** Uppgift saknas (Det nämns krav på att ställa räkenskaper och redovisningshandlingar till förfogande för granskning, men inget specifikt system som DAK eller Interbook Go nämns i samband med bidraget).
+*   **Sista ansökningsdag:** För 100 % av godkänt bidrag: 25 februari.
 
 ---
 
@@ -6698,37 +6910,31 @@ Bidraget stödjer föreningar anslutna till Riksidrottsförbundet eller Riksorga
 ## Orsa
 
 Webbplats: http://www.orsa.se/  
-Insamlat: 2026-12-23, 37 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
+- [Bidrag, stöd och stipendier - Orsa kommun](https://www.orsa.se/uppleva-och-gora/foreningar/bidrag-stod-och-stipendier.html) (poäng 120)
 - [Policy för föreningsstöd 171127.pdf, sidan 6](https://orsa.se/download/18.136bf378168518149898e628/1548230417864/Policy%20f%C3%B6r%20f%C3%B6reningsst%C3%B6d%20171127.pdf#page=6) (poäng 120)
-- [Lokalt aktivitetsstödLOK.pdf, sidan 1](https://orsa.se/download/18.51b3e496167c5f8673235f4b/1548675712698/Lokalt%20aktivitetsst%C3%B6dLOK.pdf#page=1) (poäng 110)
-- [Policy för föreningsbidrag.pdf, sidan 6](https://orsa.se/download/18.9c614721791c5fc1fc228a7/1744788977009/Policy%20f%C3%B6r%20f%C3%B6reningsbidrag.pdf#page=6) (poäng 60)
+- [Bidrag, stöd och stipendier - Orsa kommun](https://orsa.se/uppleva-och-gora/foreningar/bidrag-stod-och-stipendier.html) (poäng 120)
 
 ### Lokalt aktivitetsstöd (LOK-stöd)
 
-*   **Målgrupp:** Idrottsföreningar som bedriver barn- och ungdomsverksamhet.
-*   **Syfte:** Att underlätta för föreningarna att hålla ner kostnaderna för barns och ungdomars idrottande.
-*   **Belopp per deltagare/sammankomst:** Beräknas med schablonbelopp per träningstillfälle och deltagare. (Inga specifika belopp per ålder/kön anges).
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas.
-*   **Åldersgränser:** Barn- och ungdomsverksamhet.
-*   **Krav på sammankomst:** Uppgift saknas (Stödet beräknas med schablonbelopp per träningstillfälle och deltagare).
-*   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:**
-    *   För föregående hösttermin: 28 februari.
-    *   För föregående vårtermin: 28 augusti.
-*   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:**
-    *   För föregående hösttermin: 28 februari.
-    *   För föregående vårtermin: 28 augusti.
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas
+*   **Belopp per ledare:** Uppgift saknas
+*   **Grundbidrag:** Uppgift saknas
+*   **Åldersgränser:** Uppgift saknas
+*   **Krav på sammankomst (min/max antal deltagare, minsta längd):** Uppgift saknas
+*   **Antal ledare:** Uppgift saknas
+*   **Ansökningsperioder:** Ansökan sker i februari för föregående hösttermin och i augusti för föregående vårtermin.
+*   **Redovisningssystem:** Uppgift saknas
+*   **Sista ansökningsdag:** 25 augusti/25 februari
 
 ---
 
 ## Orust
 
 Webbplats: http://www.orust.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 150 sidor besökta
 
 Källor:
 - [Föreningsstöd till ideella föreningar - regler.pdf, sidan 8](https://www.orust.se/download/18.3b6a0a6619c933b3ffc64c5b/1774270338236/F%C3%B6reningsst%C3%B6d%20till%20ideella%20f%C3%B6reningar%20-%20regler.pdf#page=8) (poäng 179)
@@ -6737,21 +6943,25 @@ Källor:
 
 ### Aktivitetsstöd (LOK-stöd)
 
-*   **Syfte:** Stödja idrottsföreningar som anordnar aktiviteter för barn och unga.
-*   **Åldersgrupp:** 7–25 år.
 *   **Belopp per deltagare/sammankomst:** Betalas ut per deltagare 1 gång per dag och grupp. (Inga specifika belopp per ålder/kön angivna).
 *   **Belopp per ledare:** Uppgift saknas.
 *   **Grundbidrag:** Uppgift saknas.
+*   **Åldersgränser:** Stödet avser aktiviteter för barn och unga i åldersgruppen 7–25 år.
 *   **Krav på sammankomst:**
-    *   Minst 10 stödberättigade sammankomster för deltagare i åldersgruppen 7–25 år under varje aktivitetsperiod.
-    *   En stödberättigad sammankomst definieras som en ledarledd aktivitet med minst 3 deltagare i åldern 7–25 år utöver en ledare.
-    *   Sammankomsten ska vara minst 45 minuter och planerad av styrelse eller motsvarande.
-*   **Antal ledare:** Uppgift saknas (Kravet är att det ska finnas minst en ledare utöver de 3 deltagarna).
-*   **Ansökningsperioder:**
-    *   Årligen senast 25 februari och 25 augusti.
-    *   **Sista ansökningsdag:** 25 februari och 25 augusti.
+    *   **Min/max antal deltagare:** Minst 3 deltagare i åldern 7–25 år utöver en ledare.
+    *   **Minsta längd:** Sammankomsten ska vara minst 45 minuter.
+    *   **Antal ledare:** Minst en ledare (som räknas som deltagare).
+*   **Antal ledare:** Uppgift saknas (men minst en ledare krävs).
+*   **Ansökningsperioder:** Årligen senast 25 februari och 25 augusti.
 *   **Redovisningssystem:** Uppgift saknas.
-*   **Avdrag vid sen ansökan:**
+*   **Sista ansökningsdag:** 25 februari och 25 augusti.
+
+**Ytterligare villkor:**
+*   Föreningen måste under varje aktivitetsperiod ha genomfört minst 10 stödberättigade sammankomster.
+*   Medlemmarna ska till största delen vara kommuninvånare.
+*   Stöd beviljas inte till entrébelagda tävlingar eller kommersiella arrangemang.
+*   För studiecirklar anordnade av studieförbund eller sammankomster i samarbete med skolan under skoltid betalas inget stöd ut.
+*   **Avdrag vid försenad ansökan:**
     *   26 februari–1 mars respektive 26 augusti–1 september: reduceras med 25 procent.
     *   2 mars–15 mars respektive 2 september–15 september: reduceras med 50 procent.
     *   16 mars–31 mars respektive 16 september–30 september: reduceras med 75 procent.
@@ -6762,11 +6972,12 @@ Källor:
 ## Osby
 
 Webbplats: http://www.osby.se/  
-Insamlat: 2026-12-23, 25 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [Blankett_Ansökan_Extra LOK-stöd.pdf, sidan 1](https://www.osby.se/download/18.38399fa21768410c03a5a86/1608625368063/Blankett_Ans%C3%B6kan_Extra%20LOK-st%C3%B6d.pdf#page=1) (poäng 160)
 - [Blankett_Ansökan_Extra LOK-stöd.pdf, sidan 1](https://www.osby.se/download/18.5931ca5117c6cfb9c9b996de/1634286991016/Blankett_Ans%C3%B6kan_Extra%20LOK-st%C3%B6d.pdf#page=1) (poäng 160)
+- [Blankett Extra LOK-stöd - 2022.pdf, sidan 1](https://www.osby.se/download/18.465ede0317dfd7f25802e6a4/1640777200797/Blankett%20Extra%20LOK-st%C3%B6d%20-%202022.pdf#page=1) (poäng 160)
 
 ### Extra Lokalt Aktivitetsstöd (LOK-stöd)
 
@@ -6776,66 +6987,66 @@ Källor:
 *   **Åldersgränser:** Uppgift saknas
 *   **Krav på sammankomst:** Uppgift saknas
 *   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** Ansökan är öppen 7 till 21 januari 2021.
+*   **Ansökningsperioder:**
+    *   Första källan: 7 till 21 januari 2021
+    *   Andra källan: 1 till 31 januari 2022
 *   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** 21 januari 2021
+*   **Sista ansökningsdag:**
+    *   Första källan: 21 januari 2021
+    *   Andra källan: 31 januari 2022
 
-### Allmänna villkor för bidrag
+**Övrig information:**
 
-*   Föreningen ska bedriva allmännyttig ideell verksamhet och vara öppen för alla som delar föreningens målsättning och följer föreningens stadgar.
-*   Föreningen ska vara uppbyggd och fungera enligt demokratiska principer och öppet ta ställning för demokrati samt arbeta för att motverka kränkningar och diskriminering.
-*   Föreningen ska bedriva verksamhet i Osby kommun som huvudsakligen gynnar boende i Osby kommun.
-*   Föreningen ska bedriva barn och ungdomsverksamhet i drog- och alkoholfri miljö inklusive verksamhet som innebär samlingsplatser för barn och ungdomar så som tävlingar och matcher.
-*   Föreningen ska ha i konstituerande möte eller årsmöte antagit skriftligt utformade stadgar, ha en stadgeenligt vald styrelse samt medlemsregister.
-*   Föreningen ska vara ansluten till riksorganisation om sådan finns.
-*   Föreningen ska ha minst 5 aktiva medlemmar.
-*   Föreningen ska vara registrerad hos skatteverket och ha ett organisationsnummer.
-*   Föreningen ska vara registrerad i kommunens föreningsregister och uppdatera kontaktuppgifter efter årsmöte.
-*   Föreningen ska sträva efter en jämn fördelning av inflytande i föreningen och dess verksamhet.
-*   Föreningen ska ha en alkohol, narkotika och drogpolicy som godkänts av kultur- och fritidsförvaltningen.
-
-**Ytterligare information om bidraget:**
-*   Extra stöd till varje aktiv ungdomsförening som har fått lokalt aktivitetsstöd (LOK-stöd) 2019.
-*   Storleken på bidraget utgörs av halva det LOK-stöd som föreningen haft rätt till enligt beräkningar på aktiviteter genomförda år 2019.
-
-**Ansökningshantering:**
-*   Ansökan skickas i första hand via e-post till: osbyfritid@osby.se
-*   I undantagsfall via post till: Kultur och fritid, Box 13, 283 21 Osby.
+*   **Stödets syfte:** Extra stöd till varje aktiv ungdomsförening som har fått lokalt aktivitetsstöd (LOK-stöd) 2019. Storleken på bidraget utgörs av halva det LOK-stöd som föreningen haft rätt till enligt beräkningar på aktiviteter genomförda år 2019.
+*   **Allmänna villkor:**
+    *   Föreningen ska bedriva allmännyttig ideell verksamhet och vara öppen för alla som delar föreningens målsättning och följer föreningens stadgar.
+    *   Föreningen ska vara uppbyggd och fungera enligt demokratiska principer och öppet ta ställning för demokrati samt arbeta för att motverka kränkningar och diskriminering.
+    *   Föreningen ska bedriva verksamhet i Osby kommun som huvudsakligen gynnar boende i Osby kommun.
+    *   Föreningen ska bedriva barn och ungdomsverksamhet i drog- och alkoholfri miljö inklusive verksamhet som innebär samlingsplatser för barn och ungdomar så som tävlingar och matcher.
+    *   Föreningen ska ha i konstituerande möte eller årsmöte antagit skriftligt utformade stadgar, ha en stadgeenligt vald styrelse samt medlemsregister.
+    *   Föreningen ska vara ansluten till riksorganisation om sådan finns.
+    *   Ha minst 5 aktiva medlemmar.
+    *   Vara registrerad hos skatteverket och ha ett organisationsnummer.
+    *   Vara registrerad i kommunens föreningsregister och uppdatera kontaktuppgifter efter årsmöte.
+    *   Sträva efter en jämn fördelning av inflytande i föreningen och dess verksamhet.
+    *   Ha en alkohol, narkotika och drogpolicy som godkänts av kultur- och fritidsförvaltningen.
+*   **Ansökningshantering:**
+    *   Ansökan skickas i första hand via e-post till: osbyfritid@osby.se
+    *   I undantagsfall via post till: Kultur och fritid, Box 13, 283 21 Osby.
 
 ---
 
 ## Oskarshamn
 
 Webbplats: https://www.oskarshamn.se/  
-Insamlat: 2026-12-23, 10 sidor besökta
+Insamlat: 2026-12-24, 12 sidor besökta
 
 Källor:
+- [Bidragsbestämmelser för kultur- och fritidsföreningar i Oskarshamns kommun - Oskarshamns kommun](https://www.oskarshamn.se/kommun-och-politik/politik-och-forvaltning/forfattningssamling-och-styrande-dokument/bidragsbestammelser-for-kultur--och-fritidsforeningar-i-oskarshamns-kommun/) (poäng 220)
 - [LOK-stöd regler - Oskarshamns kommun](https://www.oskarshamn.se/kultur-och-fritid/foreningsliv/foreningsbidrag/lok-stod-regler/) (poäng 161)
 - [LOK-stöd regler - Oskarshamns kommun](https://www.oskarshamn.se/kultur-och-fritid/foreningsliv/foreningsbidrag/lok-stod-regler/?showCookieInfo=true) (poäng 161)
 
-### Aktivitetsstöd (LOK-stöd)
+### Lokalt aktivitetsstöd (LOK-stöd)
 
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Uppgift saknas
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas (Stödet grundar sig på deltagartillfällen).
+*   **Belopp per ledare:** Uppgift saknas.
+*   **Grundbidrag:** Uppgift saknas.
 *   **Åldersgränser:**
-    *   Barn och ungdomar: 7–25 år
-    *   Funktionshindrade: Äldre än 25 år
-    *   Ledare: Minst 13 år
+    *   Barn och ungdomar: 7–25 år.
+    *   Funktionshindrade: Äldre än 25 år.
+    *   Ledare: Måste vara ≥ 13 år.
 *   **Krav på sammankomst:**
-    *   Minsta längd: Minst 60 min (inklusive omklädning)
-    *   Minsta antal deltagare: Minst tre deltagare i åldern 7–25 år (max 30 i en grupp).
-    *   Handikappföreningar får även räkna deltagare som är 26 år eller äldre.
+    *   Minsta längd: Minst 60 min (inklusive omklädning).
+    *   Min/max antal deltagare: Minst 3 deltagare (max 30 i en grupp).
 *   **Antal ledare:** Uppgift saknas (Kravet är att aktiviteten måste vara ledarledd).
-*   **Ansökningsperioder:** Uppgift saknas
-*   **Redovisningssystem:** Närvarokorten sammanställs på en särskild redovisningsblankett.
-*   **Sista ansökningsdag:** Senast den 1 mars ska redovisning vara Oskarshamns kommun tillhanda.
+*   **Ansökningsperioder:** Redovisning ska vara till Oskarshamns kommun senast den 1 mars.
+*   **Redovisningssystem:** Närvarokort sammanställs på en särskild redovisningsblankett.
+*   **Sista ansökningsdag:** Senast den 1 mars.
 
 **Ytterligare villkor:**
 *   Aktiviteten måste vara ledarledd.
 *   Deltagaren måste vara medlem i föreningen (undantag görs för "prova på" aktiviteter i rekryteringssyfte).
 *   Föreningen kan bli ålagd en kontroll.
-*   Förvaringstid för närvarokort och ansökan: Åtta år.
 *   Utbetalning sker i samband med föreningsbidraget under april/maj.
 
 ---
@@ -6893,7 +7104,7 @@ Källor:
 ## Oxelösund
 
 Webbplats: http://www.oxelosund.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 
@@ -6902,7 +7113,7 @@ _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 ## Pajala
 
 Webbplats: http://www.pajala.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 150 sidor besökta
 
 _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 
@@ -6955,7 +7166,7 @@ Källor:
 ## Perstorp
 
 Webbplats: http://www.perstorp.se/  
-Insamlat: 2026-12-23, 8 sidor besökta
+Insamlat: 2026-12-24, 150 sidor besökta
 
 Källor:
 - [Verksamhetsbidrag till studieförbund_Familjen Helsingborg.pdf, sidan 1](https://www.perstorp.se/download/18.bbcdfa172274bb5b457f7/1607431798133/Verksamhetsbidrag%20till%20studief%C3%B6rbund_Familjen%20Helsingborg.pdf#page=1) (poäng 40)
@@ -6972,11 +7183,6 @@ Källor:
 *   **Ansökningsperioder:** Ansökan lämnas senast den 1 april.
 *   **Redovisningssystem:** Uppgift saknas
 *   **Sista ansökningsdag:** 1 april
-
-**Ytterligare information:**
-*   Tilldelning av aktivitetsbidrag sker baserat på studieförbundens planerade verksamhet skild från studiecirklar under det kommande verksamhetsåret.
-*   Det kan handla om planerade kulturaktiviteter, särskilda projekt, verksamhet mot prioriterade grupper eller annan bildningsverksamhet skild från cirkelverksamheten.
-*   Fördelningen av medel avgörs via beslut i ansvarig nämnd.
 
 ---
 
@@ -7030,7 +7236,7 @@ Aktivitetsstöd utgår ej till:
 ## Ragunda
 
 Webbplats: http://www.ragunda.se/  
-Insamlat: 2026-12-23, 54 sidor besökta
+Insamlat: 2026-12-24, 103 sidor besökta
 
 Källor:
 - [Föreningsstöd och lotterier - Ragunda kommun](https://www.ragunda.se/upplevaochgora/foreningsstodochlotterier.763.html) (poäng 113)
@@ -7038,31 +7244,35 @@ Källor:
 
 ### LOK - Lokalt kommunalt aktivitetsstöd
 
-*   **Belopp per deltagare/sammankomst:** Stöd kan fås per sammankomst och per deltagare. (Inga specifika belopp angivna)
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Uppgift saknas
-*   **Åldersgränser:** 7–25 år
-*   **Krav på sammankomst:** Måste vara ledarledd och pågå i minst 45 minuter.
-*   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** Två gånger per år.
+*   **Belopp per deltagare/sammankomst:** Stöd kan fås per sammankomst och per deltagare. (Inga specifika belopp angivna).
+*   **Belopp per ledare:** Uppgift saknas.
+*   **Grundbidrag:** Uppgift saknas.
+*   **Åldersgränser:** 7–25 år.
+*   **Krav på sammankomst:**
+    *   Minsta längd: Minst 45 minuter.
+    *   Min/max antal deltagare: Uppgift saknas.
+*   **Antal ledare:** Uppgift saknas.
+*   **Ansökningsperioder:** Kan sökas två gånger per år.
     *   Första ansökan: Senast 1 mars (rapporterar för perioden 1 juli till 31 december).
     *   Andra ansökan: Senast 1 september (rapporterar för perioden 1 januari till 30 juni).
-*   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** 1 mars och 1 september
+*   **Redovisningssystem:** Uppgift saknas.
+*   **Sista ansökningsdag:** 1 mars och 1 september.
 
 ### Lokalt kommunalt aktivitetsstöd till pensionärs- och funktionsrättsföreningar
 
-*   **Belopp per deltagare/sammankomst:** Stöd kan fås per sammankomst och per deltagare. (Inga specifika belopp angivna)
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Uppgift saknas
+*   **Belopp per deltagare/sammankomst:** Stöd kan fås per sammankomst och per deltagare. (Inga specifika belopp angivna).
+*   **Belopp per ledare:** Uppgift saknas.
+*   **Grundbidrag:** Uppgift saknas.
 *   **Åldersgränser:** Stödet riktar sig till pensionärs- och funktionsrättsföreningar.
-*   **Krav på sammankomst:** Måste vara ledarledd och pågå i minst 45 minuter.
-*   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** Två gånger per år.
+*   **Krav på sammankomst:**
+    *   Minsta längd: Minst 45 minuter.
+    *   Min/max antal deltagare: Uppgift saknas.
+*   **Antal ledare:** Uppgift saknas.
+*   **Ansökningsperioder:** Kan sökas två gånger per år.
     *   Första ansökan: Senast 1 mars (rapporterar för perioden 1 juli till 31 december).
     *   Andra ansökan: Senast 1 september (rapporterar för perioden 1 januari till 30 juni).
-*   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** 1 mars och 1 september
+*   **Redovisningssystem:** Uppgift saknas.
+*   **Sista ansökningsdag:** 1 mars och 1 september.
 
 ---
 
@@ -7116,50 +7326,21 @@ Källor:
 ## Ronneby
 
 Webbplats: http://www.ronneby.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 79 sidor besökta
 
 Källor:
+- [Bidragsregler KF §422 2017.12.14.pdf, sidan 7](https://www.ronneby.se/download/18.2467a4fd161230b4ac91641f/1516861615674/Bidragsregler%20KF%20%C2%A7422%202017.12.14.pdf#page=7) (poäng 130)
 - [Bidragsregler för föreningar och studieförbund_antagna241031.pdf, sidan 12](https://www.ronneby.se/download/18.5863f3119367d215ca15fc/1732616202220/Bidragsregler%20f%C3%B6r%20f%C3%B6reningar%20och%20studief%C3%B6rbund_antagna241031.pdf#page=12) (poäng 105)
+- [Bidragsregler för föreningar och studieförbund.pdf, sidan 12](https://www.ronneby.se/download/18.1e91e2f91947ca23052e77d0/1737645640056/Bidragsregler%20f%C3%B6r%20f%C3%B6reningar%20och%20studief%C3%B6rbund.pdf#page=12) (poäng 105)
 
-### Aktivitetsstöd – idrott- och friluftsföreningar för åldersgruppen 7-25 år
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Uppgift saknas
-*   **Åldersgränser:** 7-25 år (Deltagare ska vara i åldern 7-25 år)
-*   **Krav på sammankomst:** Minst 3 och högst 20 deltagare, varar minst 45 minuter
-*   **Antal ledare:** Måste vara ledarledd
-*   **Ansökningsperioder:** 25 februari och 25 augusti
-*   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** Uppgift saknas
-
-### Aktivitetsstöd – idrott- och friluftsföreningar för åldersgruppen 0-6 år
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Uppgift saknas
-*   **Åldersgränser:** 0-6 år (Deltagare ska vara i åldern 0-6 år)
-*   **Krav på sammankomst:** Minst 3 och högst 20 deltagare, varar minst 45 minuter
-*   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** 25 februari och 25 augusti
-*   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** Uppgift saknas
-
-### Aktivitetsstöd – kulturföreningar, samhälls- och hembygdsföreningar för åldersgruppen 0-25 år
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Uppgift saknas
-*   **Åldersgränser:** 0-25 år (Deltagare ska vara i åldern 0-25 år. För personer med funktionsnedsättning gäller ingen övre åldersgräns.)
-*   **Krav på sammankomst:** Minst 3 och högst 20 deltagare, varar minst 45 minuter
-*   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** 25 februari och 25 augusti
-*   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** Uppgift saknas
+Ingen information om aktivitetsbidrag hittades.
 
 ---
 
 ## Rättvik
 
 Webbplats: http://www.rattvik.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 
@@ -7168,7 +7349,7 @@ _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 ## Sala
 
 Webbplats: http://www.sala.se/  
-Insamlat: 2026-12-23, 36 sidor besökta
+Insamlat: 2026-12-24, 37 sidor besökta
 
 _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 
@@ -7177,55 +7358,61 @@ _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 ## Salem
 
 Webbplats: http://www.salem.se/  
-Insamlat: 2026-12-23, 6 sidor besökta
+Insamlat: 2026-12-24, 96 sidor besökta
 
 Källor:
 - [Föreningsbidrag - Salems kommun](https://salem.se/fritidochkultur/foreningarochforeningsliv/foreningsbidrag.4.47083fea1932977dcc43ca05.html) (poäng 130)
 - [Föreningsbidrag regler - Kultur- och fritidsförvaltningen.pdf, sidan 5](https://salem.se/download/18.74e34ace19545e0fec2daf7/1741691695262/F%C3%B6reningsbidrag%20regler%20-%20Kultur-%20och%20fritidsf%C3%B6rvaltningen.pdf#page=5) (poäng 110)
+- [Handlingar Kultur- och fritidsnämnden 24-10-10.pdf, sidan 42](https://salem.se/download/18.4f445405193dec056fb10b/1734615227423/Handlingar%20Kultur-%20och%20fritidsn%C3%A4mnden%2024-10-10.pdf#page=42) (poäng 60)
 
 ### Aktivitetsbidrag
 
-*   **Belopp per deltagare/sammankomst:** Ett belopp per deltagare i bidragsberättigad ålder vid bidragsberättigad sammankomst. (Inga specifika belopp per ålder/kön angivna).
+*   **Belopp per deltagare/sammankomst:** Utgår med ett belopp per deltagare i bidragsberättigad ålder vid bidragsberättigad sammankomst. (Exakt belopp saknas).
 *   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas (Detta avsnitt beskriver aktivitetsbidrag).
-*   **Åldersgränser:** Bidragsberättigad ålder (specifik åldersgräns saknas, men barn och ungdom 5-20 år nämns).
+*   **Grundbidrag:** Uppgift saknas (Detta avsnitt behandlar aktivitetsbidrag).
+*   **Åldersgränser:** Bidragsberättigad ålder (specifikt för aktivitetsbidrag) är 5-20 år.
 *   **Krav på sammankomst:**
-    *   Aktiviteten måste vara beslutad och planerad av styrelse, sektion, medlemsmöte eller motsvarande och ledare måste vara utsedd.
+    *   Aktiviteten måste vara beslutad och planerad av styrelse, sektion, medlemsmöte eller motsvarande, och ledare för aktiviteten måste vara utsedd.
     *   Den sammanlagda tiden för aktiviteten måste vara minst 45 minuter.
     *   Endast ett (1) deltagartillfälle får räknas per person, dag och förening.
     *   Närvarokort måste föras, och ledare eller biträdande ledare måste vara närvarande under hela sammankomsten.
-    *   Barn och ungdom 5-20 år boende i annan kommun kan erhålla bidrag om 65% av medlemmarna i åldern 5-20 år i föreningen är boende i Salems kommun.
+    *   Barn och ungdom 5-20 år boende i annan kommun men verksamma i förening i Salems kommun kan erhålla bidrag, förutsatt att 65% av medlemmarna i åldern 5-20 år i föreningen är boende i Salems kommun.
     *   Bidrag kan erhållas för matchspel/turnering/tävling inom Salems kommun, men inte utanför kommunen.
-    *   Aktiviteter utgår ej för entrébelagda tävlingar eller kommersiella arrangemang (t.ex. danser, bingo eller basarer) eller studiecirkelsammankomster.
+    *   Aktiviteter utgår ej för entrébelagda tävlingar eller kommersiella arrangemang (exempelvis danser, bingo eller basarer), och inte heller till studiecirkelsammankomster.
 *   **Antal ledare:** Ledare eller biträdande ledare måste vara närvarande under hela sammankomsten. Ledare t.o.m 20 år kan även räknas som aktiv.
 *   **Ansökningsperioder:**
-    *   1 januari - 30 juni: Sista datum för ansökan 25 augusti.
-    *   1 juli - 31 december: Sista datum för ansökan 25 februari.
-*   **Redovisningssystem:** Uppgift saknas (Det nämns att närvarokort ska förvaras minst fyra (4) år och lämnas in vid anmälan).
+    *   1 januari - 30 juni: Sista datum för ansökan är 25 augusti.
+    *   1 juli - 31 december: Sista datum för ansökan är 25 februari.
+*   **Redovisningssystem:** Uppgift saknas (Det nämns att ansökan lämnas in via Salems kommuns bidrags- och bokningssystem, och att närvarokort ska förvaras minst fyra (4) år).
 *   **Sista ansökningsdag:** Varierar beroende på period (25 augusti eller 25 februari).
+
+***
 
 ### Grundbidrag
 
-*   **Belopp per deltagare/sammankomst:** Ett belopp per medlem i bidragsberättigad ålder.
+*   **Belopp per deltagare/sammankomst:** Ett belopp per medlem i bidragsberättigad ålder. (Exakt belopp saknas).
 *   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Ja, bidrag utgår med ett belopp per medlem i bidragsberättigad ålder.
-*   **Åldersgränser:** Bidragsberättigad ålder (specifik åldersgräns saknas).
-*   **Krav på sammankomst:** Uppgift saknas (Kravet är att föreningen ska ha minst 10 st bidragsberättigade sammankomster per verksamhetsår).
+*   **Grundbidrag:** Bidragsberättigade föreningar erhåller grundbidrag med ett belopp per medlem i bidragsberättigad ålder.
+*   **Åldersgränser:** Bidragsberättigad ålder (specifikt för grundbidrag) är 5-20 år.
+*   **Krav på sammankomst:** Uppgift saknas (Kravet är att föreningen ska ha regelbunden verksamhet i Salems kommun och minst 10 st bidragsberättigade sammankomster per verksamhetsår).
 *   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:** Uppgift saknas (Ansökan ska lämnas in senast den 31 mars).
-*   **Redovisningssystem:** Uppgift saknas.
+*   **Ansökningsperioder:**
+    *   Ansökan ska lämnas in senast den 31 mars.
+*   **Redovisningssystem:** Uppgift saknas (Ansökan ska lämnas in via Salems kommuns bidrags- och bokningssystem).
 *   **Sista ansökningsdag:** 31 mars.
+
+***
 
 ### Särskilt bidrag
 
 *   **Belopp per deltagare/sammankomst:** Uppgift saknas.
 *   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas.
+*   **Grundbidrag:** Uppgift saknas (Detta avsnitt behandlar särskilt bidrag).
 *   **Åldersgränser:** Uppgift saknas.
-*   **Krav på sammankomst:** Uppgift saknas (Kan utgå för verksamhet eller projekt som syftar till att utveckla föreningens ordinarie verksamhet eller utveckla nya verksamheter).
+*   **Krav på sammankomst:** Uppgift saknas (Kan utgå för verksamhet eller projekt som avser att utveckla föreningens ordinarie verksamhet eller utveckla nya verksamheter).
 *   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:** Uppgift saknas (Ansökan ska lämnas in senast den 31 mars).
-*   **Redovisningssystem:** Uppgift saknas (Beviljat belopp utbetalas 75% i förskott och resterande 25% efter redovisning, redovisning senast den 30 november).
+*   **Ansökningsperioder:** Ansökan ska lämnas in senast den 31 mars.
+*   **Redovisningssystem:** Uppgift saknas (Beviljat belopp utbetalas 75% i förskott och resterande 25% efter redovisning).
 *   **Sista ansökningsdag:** 31 mars.
 
 ---
@@ -7233,7 +7420,7 @@ Källor:
 ## Sandviken
 
 Webbplats: http://www.sandviken.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 
@@ -7241,115 +7428,88 @@ _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 
 ## Sigtuna
 
-Webbplats: http://www.sigtuna.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Webbplats: http://www.sigtuna.se/
 
-Källor:
-- [Föreningsbidrag inom kultur och fritid - Sigtuna kommun](https://www.sigtuna.se/foretag-och-foreningar/information-for-foreningar/foreningsbidrag/foreningsbidrag-inom-kultur-och-fritid.html) (poäng 93)
-
-### Grundbidrag – kultur
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Ja, kan sökas av kulturföreningar med säte och verksamhet i Sigtuna kommun. Avser att täcka delar av föreningens baskostnader för administration (t.ex. förbrukningsmaterial, bankkostnader, kommunikation). Storleken beror på antalet föreningar som beviljas bidraget.
-*   **Åldersgränser:** Uppgift saknas
-*   **Krav på sammankomst:** Uppgift saknas
-*   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** 15 mars till och med 15 april.
-*   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** 15 april
-
-### Bidrag till offentliga kulturprogram
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Nej (Det är ett bidrag för program/aktiviteter).
-*   **Åldersgränser:** Uppgift saknas
-*   **Krav på sammankomst:** Arrangemanget ska vara tillgängligt för allmänheten och genomföras inom Sigtuna kommun, eller utgå ifrån kommunen.
-*   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** Två gånger per år.
-    *   Ansökningsomgång 1: 15 mars - 15 april
-    *   Ansökningsomgång 2: 15 sept - 15 oktober
-*   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** 15 april (för omgång 1) och 15 oktober (för omgång 2).
-
-### Årligt verksamhetsbidrag – fritid
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Ja, avser att täcka föreningens baskostnader för administration och verksamhet vad gäller ungdomsverksamhet. Storleken beror på antalet sammankomster som redovisats enligt lokalt aktivitetsstöd under föregående kalenderår.
-*   **Åldersgränser:** Barn och unga mellan 7-25 år.
-*   **Krav på sammankomst:** Minst tre deltagare och ledare ska delta per sammankomst.
-*   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** Årligen, senast 31 oktober, för verksamhet genomförd föregående kalenderår.
-*   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** 31 oktober
-
-### Ledarutbildningsbidrag - fritid
-*   **Belopp per deltagare/sammankomst:** 100 % av total kostnad för kursen inklusive resa upp till tre grundbelopp per deltagare och kalenderår.
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Nej (Det är ett bidrag för utbildning).
-*   **Åldersgränser:** Uppgift saknas
-*   **Krav på sammankomst:** Uppgift saknas
-*   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** Uppgift saknas
-*   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** Senast sex månader efter genomförd utbildning.
-
-### Bidrag till projekt eller övrig verksamhet - fritid
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Nej (Det är ett bidrag för projekt/övrig verksamhet).
-*   **Åldersgränser:** Uppgift saknas
-*   **Krav på sammankomst:** Om ansökan avser ett arrangemang ska det rikta sig till allmänheten och vara offentligt.
-*   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** Under hela året och vid flera tillfällen.
-*   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** För ansökan efter avslutad aktivitet: senast en månad efter genomförandet.
+**Fel:** Webbplatsen kunde inte nås.
 
 ---
 
 ## Simrishamn
 
-Webbplats: http://www.simrishamn.se/  
-Insamlat: 2026-12-23, 52 sidor besökta
+Webbplats: http://www.simrishamn.se/
 
-Källor:
-- [Föreningsbidrag - Simrishamns kommun](https://www.simrishamn.se/kultur/fritid-och-forening/forening-och-foreningsliv/foreningsbidrag) (poäng 155)
-
-### LOK-stöd för idrotts- och friluftsföreningar
-
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Uppgift saknas
-*   **Åldersgränser:** Uppgift saknas
-*   **Krav på sammankomst (min/max antal deltagare, minsta längd):** Uppgift saknas
-*   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** 25 januari–25 februari och 25 juli–25 augusti
-*   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** Uppgift saknas
+**Fel:** Webbplatsen kunde inte nås.
 
 ---
 
 ## Sjöbo
 
 Webbplats: http://www.sjobo.se/  
-Insamlat: 2026-12-23, 40 sidor besökta
+Insamlat: 2026-12-24, 54 sidor besökta
 
 Källor:
+- [Regler för föreningsstöd.pdf, sidan 6](https://www.sjobo.se/download/18.316b12881a0fb6784a6811/1791177100622/Regler%20f%C3%B6r%20f%C3%B6reningsst%C3%B6d.pdf#page=6) (poäng 165)
 - [För dig som driver förening - Sjöbo kommun](https://www.sjobo.se/uppleva-och-gora/idrott-motion-och-aktiviteter/for-dig-som-driver-forening.html) (poäng 120)
 - [Riksidrottsförbundets lokala aktivitetsstöd - Sjöbo kommun](https://www.sjobo.se/uppleva-och-gora/idrott-motion-och-aktiviteter/for-dig-som-driver-forening/riksidrottsforbundets-lokala-aktivitetsstod.html) (poäng 95)
 
-### Riksidrottsförbundets lokala aktivitetsstöd
+### Lokalt aktivitetsstöd
 
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Uppgift saknas
-*   **Åldersgränser:** Uppgift saknas
-*   **Krav på sammankomst:** Uppgift saknas
-*   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** Uppgift saknas
-*   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** Uppgift saknas
+**Ändamål**
+Stödet avser att främja föreningarnas gruppverksamheter.
 
-**Observera:** Texten anger att föreningar som är anslutna till Riksidrottsförbundet ska söka lokalt aktivitetsstöd via Idrottonline. Inga specifika regler, belopp eller datum nämns i den tillhandahållna texten.
+**Villkor**
+*   **Åldersgrupper:** Stöd kan beviljas för verksamhet för åldrarna 3 – 25 år och + 65 år samt för personer med funktionsnedsättning.
+*   **Stödberättigad aktivitet:**
+    *   Ledarlädd sammankomst med minst 3 medlemmar i åldrarna 3 – 25 år, + 65 år och/eller personer med funktionsnedsättning.
+    *   Stöd kan också utgå för föreningens ”prova på verksamhet” och andra aktiviteter i rekryteringssyfte.
+*   **Ledare:**
+    *   Måste vara närvarande under hela sammankomsten.
+    *   Måste ha rimliga kvalifikationer och vara utsedd av föreningen.
+    *   Måste vara lägst 13 år.
+    *   Kan inte redovisningsmässigt vara ansvarig för flera sammankomster samtidigt.
+*   **Sammankomstkrav:**
+    *   Måste pågå minst 45 minuter.
+    *   Måste innehålla gemensam samling och avslutning.
+    *   Måste vara planerad och beslutad av föreningens styrelse och framgå i verksamhetsplanen samt vara genomförd av föreningen.
+*   **Deltagare:**
+    *   En deltagare får endast räknas som deltagare i en sammankomst per dag i samma förening.
+*   **Dokumentation:**
+    *   Sammankomsten ska dokumenteras och förvaras under minst sju år.
+    *   Dokumentationen ska innehålla: typ av sammankomst, datum och tid för sammankomst, deltagarens namn, kön och personnummer, ledarens namn, kön och personnummer.
+
+**Belopp per deltagare/sammankomst:**
+*   3 – 6 år: 4,50 kr/deltagartillfälle
+*   7 – 20 år: 6 kr/deltagartillfälle
+*   21 – 25 år: 4,50 kr/deltagartillfälle
+*   + 65 år: 6 kr/deltagartillfälle
+*   Personer med funktionsnedsättning: 12 kr/deltagartillfälle
+
+**Belopp per ledare:**
+Uppgift saknas
+
+**Grundbidrag:**
+Uppgift saknas
+
+**Åldersgränser:**
+3 – 25 år, + 65 år, personer med funktionsnedsättning.
+
+**Krav på sammankomst:**
+*   Minsta antal deltagare: minst 3 medlemmar.
+*   Minsta längd: minst 45 minuter.
+
+**Antal ledare:**
+Uppgift saknas (Krav på att ledare ska vara närvarande under hela sammankomsten).
+
+**Ansökningsperioder:**
+*   Period 1: 1 januari – 30 juni, senast den 25 augusti.
+*   Period 2: 1 juli – 31 december, senast den 25 februari.
+
+**Redovisningssystem:**
+Uppgift saknas (Ansökan sker digitalt via Aktivitetskort på Nätet (ApN)).
+
+**Sista ansökningsdag:**
+*   Period 1: senast den 25 augusti.
+*   Period 2: senast den 25 februari.
 
 ---
 
@@ -7512,7 +7672,7 @@ Källor:
 ## Skurup
 
 Webbplats: http://www.skurup.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 150 sidor besökta
 
 Källor:
 - [Sök föreningsstöd - platsen för det goda livet](https://www.skurup.se/uppleva-och-gora/foreningar/sok-foreningsstod) (poäng 80)
@@ -7522,30 +7682,15 @@ Källor:
 ### Lokalt aktivitetsstöd (LOK-stöd)
 
 *   **Syfte:** Vill främja föreningarnas gruppverksamhet för åldrarna 6-20 år och + 65 år.
-*   **Ansökningsperioder:** 25 februari och 25 augusti.
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas.
-*   **Åldersgränser:** 6-20 år och + 65 år.
-*   **Krav på sammankomst:** Uppgift saknas.
-*   **Antal ledare:** Uppgift saknas.
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas
+*   **Belopp per ledare:** Uppgift saknas
+*   **Grundbidrag:** Uppgift saknas
+*   **Åldersgränser:** 6-20 år och + 65 år
+*   **Krav på sammankomst:** Uppgift saknas
+*   **Antal ledare:** Uppgift saknas
+*   **Ansökningsperioder:** Kan ansöka för perioden 1 juli-31 december.
+*   **Sista ansökningsdag:** 25 februari
 *   **Redovisningssystem:** Med start 1 juli 2026 ska närvarorapportering skötas via kommunens nya system, Rbok.
-*   **Sista ansökningsdag:** 25 februari (för perioden 1 juli-31 december, enligt en annan sektion).
-
-***
-
-### Lokalt aktivitetsstöd (Generellt)
-
-*   **Ansökningsperioder:** Kan ansökas om för perioden 1 juli-31 december.
-*   **Sista ansökningsdag:** 25 februari.
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas.
-*   **Åldersgränser:** Uppgift saknas.
-*   **Krav på sammankomst:** Uppgift saknas.
-*   **Antal ledare:** Uppgift saknas.
-*   **Redovisningssystem:** Uppgift saknas (men nämns att närvarorapportering ska skötas via Rbok från 1 juli 2026).
-*   **Sista ansökningsdag:** 25 februari.
 
 ---
 
@@ -7663,7 +7808,7 @@ Källor:
 ## Smedjebacken
 
 Webbplats: http://www.smedjebacken.se/  
-Insamlat: 2026-12-23, 6 sidor besökta
+Insamlat: 2026-12-24, 6 sidor besökta
 
 _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 
@@ -7672,12 +7817,12 @@ _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 ## Sollefteå
 
 Webbplats: https://www.solleftea.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 150 sidor besökta
 
 Källor:
 - [Lokalbokning / Bidrag - Sollefteå kommun](https://www.solleftea.se/Uppleva--gora/lokalbokning---bidrag) (poäng 40)
 - [Manual boknings-och bidragssystem Actor SmartBook.pdf, sidan 4](https://www.solleftea.se/download/18.61b51ad41938db45546459/1734942505163/Manual%20boknings-och%20bidragssystem%20Actor%20SmartBook.pdf#page=4) (poäng 40)
-- [Stöd och bidrag - Sollefteå kommun](https://www.solleftea.se/Uppleva--gora/fritid/foreningar/stod-och-bidrag) (poäng 40)
+- [Idrottsstipendier och utmärkelser - Sollefteå kommun](https://www.solleftea.se/Uppleva--gora/fritid/idrottsstipendier-och-utmarkelser) (poäng 40)
 
 ### Lokalt aktivitetsstöd (LOK-stöd)
 
@@ -7685,7 +7830,7 @@ Källor:
 *   **Belopp per ledare:** Uppgift saknas
 *   **Grundbidrag:** Uppgift saknas
 *   **Åldersgränser:** Uppgift saknas
-*   **Krav på sammankomst (min/max antal deltagare, minsta längd):** Uppgift saknas
+*   **Krav på sammankomst:** Uppgift saknas
 *   **Antal ledare:** Uppgift saknas
 *   **Ansökningsperioder:** Uppgift saknas
 *   **Redovisningssystem:** Uppgift saknas
@@ -7699,10 +7844,8 @@ Källor:
 *   Föreningen ska kunna ställa räkenskaper, redovisningshandlingar och medlemsregister till förfogande för granskning och skicka in till kommunen när så begärs.
 *   Föreningen ska kunna redovisa erhållet bidrag vid begäran.
 
-**Ytterligare information:**
-*   Mer bidragsspecifika normer finns samlade under bidragsnormerna och dessa gäller från 1 juni 2022.
-*   För lokalbokning och bidragsansökningar hänvisas till en länk till annan webbplats.
-*   Närvaroregistrering för aktivitetsbidrag gäller endast för övriga föreningar som söker aktivitetsbidrag, men inte för föreningar anslutna till Riksidrottsförbundet som söker och beviljas LOK-stöd.
+**Observera:**
+*   Närvaroregistrering för föreningar som söker aktivitetsbidrag sker via en specifik funktion i systemet, men detta gäller inte för föreningar som är anslutna till Riksidrottsförbundet och som söker och beviljas LOK-stöd.
 
 ---
 
@@ -7738,46 +7881,53 @@ Källor:
 ## Solna
 
 Webbplats: http://www.solna.se/  
-Insamlat: 2026-12-23, 4 sidor besökta
+Insamlat: 2026-12-24, 150 sidor besökta
 
 Källor:
 - [Förenings- och bidrags­­regler - Solna stad](https://www.solna.se/uppleva--gora/kultur--och-foreningsstod/forenings--och-bidragsregler) (poäng 250)
 - [Lokalt aktivitets­stöd - Solna stad](https://www.solna.se/uppleva--gora/kultur--och-foreningsstod/soka-bidrag/lokalt-aktivitetsstod) (poäng 190)
+- [Söka bidrag - Solna stad](https://www.solna.se/uppleva--gora/kultur--och-foreningsstod/soka-bidrag) (poäng 55)
 
-### Aktivitetsbidrag (LOK-stöd)
+### Aktivitetsbidrag (LOK-stöd) för ungdomsverksamhet (7–20 år)
 
-**Belopp per deltagare/sammankomst:**
-*   Belopp per deltagare: "x kronor per deltagare" (Bidragets storlek beror på den totala ekonomiska ramen och på det totala antalet ansökningar.)
-*   Belopp per ledare: Uppgift saknas
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas (Det anges att bidrag utgår med "x kronor per deltagare", men ett exakt belopp saknas).
+*   **Belopp per ledare:** Uppgift saknas.
+*   **Grundbidrag:** Uppgift saknas.
+*   **Åldersgränser:**
+    *   Minst 7 år.
+    *   Mindre än 21 år (upp till 20 år).
+    *   För handikappad ledare eller handikappad deltagare: Ingen övre åldersgräns.
+*   **Krav på sammankomst:**
+    *   **Minst antal deltagare:** Minst 3 deltagare.
+    *   **Max antal deltagare:** Max 30 deltagare.
+    *   **Minsta längd:** Uppgift saknas.
+*   **Antal ledare:** Ledaren får endast leda en grupp per sammankomst.
+*   **Ansökningsperioder:**
+    *   Första halvåret (1/1–30/6): Senast den 27 augusti.
+    *   Andra halvåret (1/7–31/12): Senast den 27 februari.
+*   **Redovisningssystem:**
+    *   Idrottsföreningar: IdrottOnline (och sedan filimport till IBGO).
+    *   Övriga föreningar: Närvaro GO (och sedan signering i IBGO).
+*   **Sista ansökningsdag:**
+    *   Första halvåret: Senast den 27 augusti.
+    *   Andra halvåret: Senast den 27 februari.
 
-**Grundbidrag:**
-*   Uppgift saknas
+***
 
-**Åldersgränser:**
-*   Deltagare: 7–20 år (för ungdomsverksamhet).
-*   Ledare: Ledare i bidragsberättigad ålder (ingen specifik lägsta ålder nämns för att räknas som deltagare, men ledaren får räknas som deltagare).
-*   Handikappad ledare eller handikappad deltagare: Ingen övre åldersgräns.
+### Övriga allmänna krav för bidragsberättigad organisation (Gäller även aktivitetsbidrag)
 
-**Krav på sammankomst:**
-*   Minsta antal deltagare: Minst tre deltagare (för en bidragsberättigad aktivitet).
-*   Maximala antal deltagare: Max trettio deltagare (för en bidragsberättigad aktivitet).
-*   Minsta längd: Uppgift saknas.
-
-**Antal ledare:**
-*   Uppgift saknas (Kravet är att ledaren inte är under tretton år).
-
-**Ansökningsperioder:**
-*   Första halvåret (1/1–30/6): Senast den 27 augusti.
-*   Andra halvåret (1/7-31/12): Senast den 27 februari.
-*   *Notera:* För deltagartillfällen hösten 2025 ska ansökan vara inskickad senast söndagen den 8 mars.
-
-**Redovisningssystem:**
-*   Idrottsföreningar: IdrottOnline (filen importeras till kommunens system, IBGO).
-*   Övriga föreningar: Närvaro GO (genererar en exportfil till IBGO).
-
-**Sista ansökningsdag:**
-*   Första halvåret: Senast den 27 augusti.
-*   Andra halvåret: Senast den 27 februari.
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
+*   **Belopp per ledare:** Uppgift saknas.
+*   **Grundbidrag:** Uppgift saknas.
+*   **Åldersgränser:** Uppgift saknas (Generella krav gäller för föreningen som helhet).
+*   **Krav på sammankomst:** Uppgift saknas.
+*   **Antal ledare:** Uppgift saknas.
+*   **Ansökningsperioder:** Uppgift saknas (Generellt krav på att senaste årsredovisning bifogas till årets första bidragsansökan).
+*   **Redovisningssystem:**
+    *   Årsredovisning ska insändas via IBGO.
+    *   Idrottsföreningar använder IdrottOnline/IBGO.
+    *   Övriga föreningar använder Närvaro GO/IBGO.
+*   **Sista ansökningsdag:** Uppgift saknas (Specifika datum ges för aktivitetsstöd, men inte ett övergripande sista datum för alla bidrag).
 
 ---
 
@@ -7935,69 +8085,38 @@ Källor:
 ## Stenungsund
 
 Webbplats: http://www.stenungsund.se/  
-Insamlat: 2026-12-23, 37 sidor besökta
+Insamlat: 2026-12-24, 28 sidor besökta
 
 Källor:
 - [Riktlinjer för bidrag till ungdoms-  pensionärs- och funktionsrättsföreningar (från och med 2025-01-01).pdf, sidan 9](https://www.stenungsund.se/download/18.3ee1479219207b67ae6261c3/1726751265548/Riktlinjer%20f%C3%B6r%20bidrag%20till%20ungdoms-%20%20pension%C3%A4rs-%20och%20funktionsr%C3%A4ttsf%C3%B6reningar%20(fr%C3%A5n%20och%20med%202025-01-01).pdf#page=9) (poäng 198)
 - [Regler för handläggning av bidrag ungdoms- pensionär och funktionsrätt.pdf, sidan 14](https://www.stenungsund.se/download/18.6db7ae9a194f6150747f099f/1781187756501/Regler%20f%C3%B6r%20handl%C3%A4ggning%20av%20bidrag%20ungdoms-%20pension%C3%A4r%20och%20funktionsr%C3%A4tt.pdf#page=14) (poäng 140)
 
-### Kommunalt lokalt aktivitetsstöd (kommunalt LOK-stöd)
+### Kommunalt lokalt aktivitetsstöd (LOK-stöd)
 
-**Syfte:**
-*   Att stimulera till aktivitet i ungdomsföreningar och Riksidrottsförbundet (RF) anslutna funktionsrättsföreningar.
-
-**Grundförutsättning:**
-*   Att villkoren i allmänna bestämmelser är uppfyllda.
-
-**Belopp per deltagare/sammankomst:**
-*   **Idrottsföreningar anslutna till RF:** Baseras på närvarostatistik för deltagare 7–25 år. Ett medeltal av antal kr per deltagartillfälle sammanställs.
-*   **Föreningar som inte är idrottsföreningar samt till föreningar som bedriver simskola utomhus:** Medeltalet antal kr per deltagartillfälle från sammanställningen i avsnitt 4.1.1 används för att beräkna bidraget per förening.
-
-**Belopp per ledare:**
-*   Uppgift saknas (Det räknas att ledare är en del av stödberättigade deltagartillfällen).
-
-**Grundbidrag:**
-*   Uppgift saknas (Stödet beräknas utifrån närvarostatistik och procentuell fördelning/medeltal).
-
-**Åldersgränser:**
-*   **Deltagare:** 7–20 år (för idrottsföreningar anslutna till RF).
-*   **Deltagare (Simskola utomhus):** 5–20 år (om simskolan sker i samverkan med kommunen).
-*   **Ledare:** 13–20 år.
-*   **Funktionshindrad:** Inga övre åldersgränser (för deltagare).
-
-**Krav på sammankomst:**
-*   **Min/max antal deltagare:** Minst 3 samtidigt.
-*   **Minsta längd:** Minst 45 minuter aktiva stödberättigade deltagare.
-*   **Krav på planering:** Gruppaktiviteten ska vara planerad av föreningen (spontanaktiviteter är inte godkända).
-
-**Antal ledare:**
-*   Minst 1 ledare utsedd av föreningen.
-*   Stöd ges för högst 20 deltagare per närvarande ledare.
-
-**Ansökningsperioder:**
-*   **Redovisning (RF-anslutna föreningar):**
-    *   Senast 25 februari och 25 augusti, eller så snart det är tekniskt möjligt (om det tar ett dygn innan filen skapas gäller 26 februari och 26 augusti).
-    *   **Förseningsavdrag:**
-        *   från den 26 augusti t.o.m. den 1 september: reduceras med 25 procent.
-        *   från den 2 september t.o.m. den 15 september: reduceras med 50 procent.
-        *   från den 16 september t.o.m. den 30 september: reduceras med 75 procent.
-        *   den 1 oktober eller senare: avslås i sin helhet.
-        *   från den 26 februari t.o.m. den 1 mars: reduceras med 25 procent.
-        *   från den 2 mars t.o.m. den 15 mars: reduceras med 50 procent.
-        *   från den 16 mars t.o.m. den 31 mars: reduceras med 75 procent.
-        *   den 1 april eller senare: avslås i sin helhet.
-*   **Redovisning (Övriga föreningar):**
-    *   Senast 25 februari och 25 augusti.
-    *   **Förseningsavdrag:** (Samma procentuella avdrag som ovan, baserat på RF:s principer).
-
-**Redovisningssystem:**
-*   **RF-anslutna föreningar:** Kommunfil (hämtas i RF:s system) som importeras i Rbok.
-*   **Equmenia och scouterna:** DAK-fil importeras i Rbok.
-*   **Ej RF-anslutna simskolor, friluftsfrämjandet m.m:** Excelfil efter överenskommelse.
-
-**Sista ansökningsdag:**
-*   För RF-anslutna föreningar: Senast 25 februari och 25 augusti (för inlämning av fil).
-*   För övriga föreningar: Senast 25 februari och 25 augusti (för inlämning av fil).
+*   **Syfte:** Att stimulera aktivitet i ungdomsföreningar och Riksidrottsförbundet (RF) anslutna funktionsrättsföreningar.
+*   **Grundförutsättning:** Villkoren i allmänna bestämmelser måste vara uppfyllda.
+*   **Belopp per deltagare/sammankomst:**
+    *   **Idrottsföreningar (7–20 år):** Baseras på närvarostatistik för deltagare i åldern 7–25 år. Ett medeltal av antal kr per deltagartillfälle sammanställs.
+    *   **Övriga föreningar (ej idrottsföreningar/simskola utomhus):** Medeltalet antal kr per deltagartillfälle från sammanställningen i avsnitt 4.1.1 används för att beräkna bidraget per förening.
+    *   **Ledare:** Stöd ges för högst 20 deltagare per närvarande ledare.
+*   **Åldersgränser:**
+    *   **Deltagare:** 7–20 år eller funktionshindrad utan övre åldersgräns.
+    *   **Simskola utomhus:** 5–20 år.
+    *   **Ledare:** 13–20 år (för räkning som stödberättigad deltagare).
+*   **Krav på sammankomst:**
+    *   **Min/max antal deltagare:** Minst 3 samtidigt.
+    *   **Minsta längd:** Minst 45 minuter aktiva stödberättigade deltagare.
+    *   **Max antal deltagare per ledare:** Högst 20 deltagare per närvarande ledare.
+*   **Antal ledare:** Minst en ledare utsedd av föreningen.
+*   **Ansökningsperioder:**
+    *   **RF-anslutna föreningar:** Föreningen ska ha beviljats statligt LOK-stöd föregående år.
+    *   **Redovisning:**
+        *   RF-anslutna föreningar: Senast 25 februari och 25 augusti (eller 26 februari och 26 augusti om det tar ett dygn innan filen skapas).
+        *   Övriga föreningar: Senast 25 februari och 25 aug.
+*   **Redovisningssystem:**
+    *   **RF-anslutna föreningar:** Kommunfil i RFs system, importeras i Rbok.
+    *   **Övriga föreningar:** DAK-fil importeras i Rbok alternativt Excelfil laddas upp i Rbok.
+*   **Sista ansökningsdag:** Uppgift saknas (men redovisningsdatum nämns som 25/2 och 25/8).
 
 ---
 
@@ -8109,7 +8228,7 @@ Källor:
 ## Strömstad
 
 Webbplats: http://www.stromstad.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [Kultur- och fritidsbidrag till föreningar - Strömstad](https://www.stromstad.se/upplevaochgora/foreningarforeningsliv/kulturochfritidsbidragtillforeningar.4.38084632163626cc4502b40c.html) (poäng 75)
@@ -8183,19 +8302,19 @@ Webbplats: http://www.stromsund.se/
 ## Sundbyberg
 
 Webbplats: http://www.sundbyberg.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [Kultur- och fritidsnämndens riktlinjer för föreningsbidrag.pdf, sidan 7](https://www.sundbyberg.se/download/18.524ceef019ed44a7dc31d721/1785482260791/Kultur-%20och%20fritidsn%C3%A4mndens%20riktlinjer%20f%C3%B6r%20f%C3%B6reningsbidrag.pdf#page=7) (poäng 120)
 - [Bidrag till föreningar – idrott, friluftsliv, fritid och kultur | Sundbybergs stad](https://www.sundbyberg.se/uppleva-och-gora/foreningar-och-foreningsliv/bidrag-stod-och-stipendier/bidrag-till-foreningar---idrott-friluftsliv-fritid-och-kultur) (poäng 60)
-- [Bidrag till föreningar – idrott, friluftsliv, fritid och kultur | Sundbybergs stad](https://www.sundbyberg.se/uppleva-och-gora/konst-och-kultur-i-sundbybergs-stad/bidrag-stod-och-stipendier/bidrag-till-foreningar---idrott-friluftsliv-fritid-och-kultur) (poäng 60)
+- [Grundskole- och gymnasienämndens riktlinjer för ersättning vid gymnasiestudier på folkhögskola - tillgänglighetsanpassad.pdf, sidan 2](https://www.sundbyberg.se/download/18.2e6195c8190a64a78d416b7a/1722342462526/Grundskole-%20och%20gymnasien%C3%A4mndens%20riktlinjer%20f%C3%B6r%20ers%C3%A4ttning%20vid%20gymnasiestudier%20p%C3%A5%20folkh%C3%B6gskola%20-%20tillg%C3%A4nglighetsanpassad.pdf#page=2) (poäng 40)
 
 ### Aktivitetsbidrag
 
 *   **Belopp per deltagare/sammankomst:**
-    *   Beloppet fastställs varje år i budget.
-    *   För deltagare i åldern 7 till och med 12 år: Bidrag för maximalt 2 sammankomster/vecka (max 80 ggr/år) inom samma förening/sektion.
-    *   För övriga bidragsberättigade deltagare: Bidrag för maximalt 3 sammankomster/vecka (max 120 ggr/år) inom samma förening/sektion.
+    *   Aktivetsbidraget per deltagare och sammankomst fastställs varje år i budget.
+    *   För deltagare i åldern 7 till och med 12 år: maximalt 2 sammankomster/vecka (max 80 ggr/år) inom samma förening/sektion.
+    *   För övriga bidragsberättigade deltagare: maximalt 3 sammankomster/vecka (max 120 ggr/år) inom samma förening/sektion.
 *   **Belopp per ledare:** Uppgift saknas.
 *   **Grundbidrag:** Uppgift saknas.
 *   **Åldersgränser:**
@@ -8207,94 +8326,10 @@ Källor:
     *   Föreningen ska genomföra minst 10 sammankomster för de bidragsberättigade medlemmarna under året.
 *   **Antal ledare:** Uppgift saknas.
 *   **Ansökningsperioder:**
-    *   För aktiviteter under perioden 1 januari–30 juni: Senast 25 augusti samma år.
-    *   För aktiviteter under perioden 1 juli–31 december: Senast 25 februari efterföljande år.
-*   **Redovisningssystem:** Uppgift saknas (Redovisningen sker i samma system som ansökan).
+    *   För aktiviteter under perioden 1 januari–30 juni: senast 25 augusti samma år.
+    *   För aktiviteter under perioden 1 juli–31 december: senast 25 februari efterföljande år.
+*   **Redovisningssystem:** Uppgift saknas (Vid efterhandsansökan räknas själva ansökan som fullständig redovisning).
 *   **Sista ansökningsdag:** Varierar beroende på period (se ovan).
-
-***
-
-### Verksamhetsbidrag
-
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas.
-*   **Åldersgränser:**
-    *   Stöd till lokal för verksamhet riktad till barn och unga 7–20 år: 75 procent av hyran.
-    *   Stöd till lokal för verksamhet riktad till pensionärer: 75 procent av hyran.
-    *   Stöd till lokal för verksamhet riktad till personer med funktionsnedsättning: 100 procent av hyran.
-    *   Föreningen kan max beviljas 150 000 kronor per år i verksamhetsbidrag för stöd till lokal.
-*   **Krav på sammankomst:** Uppgift saknas.
-*   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:**
-    *   För sociala eller stödjande aktiviteter: Sista dag att ansöka är 1 oktober.
-*   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:** Varierar beroende på typ av verksamhet (se ovan).
-
-***
-
-### Evenemangsbidrag
-
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas.
-*   **Åldersgränser:** Uppgift saknas.
-*   **Krav på sammankomst:** Uppgift saknas.
-*   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:**
-    *   Söker under 30 000 kronor: Löpande under året, senast sex veckor före evenemanget.
-    *   Söker 30 000 kronor eller mer: Senast 1 oktober.
-*   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:** Varierar beroende på storlek (se ovan).
-
-***
-
-### Utvecklingsbidrag
-
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas.
-*   **Åldersgränser:** Uppgift saknas.
-*   **Krav på sammankomst:** Uppgift saknas.
-*   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:**
-    *   Söker under 30 000 kronor: Löpande under året, senast sex veckor före start.
-    *   Söker 30 000 kronor eller mer: Senast 1 oktober.
-*   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:** Varierar beroende på storlek (se ovan).
-
-***
-
-### Lovbidrag
-
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas.
-*   **Åldersgränser:** Aktiviteterna ska rikta sig till barn och unga mellan 7 och 20 år.
-*   **Krav på sammankomst:** Uppgift saknas.
-*   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:**
-    *   Sportlov: 5 januari.
-    *   Påsklov: 5 februari.
-    *   Sommarlov: 31 december.
-    *   Höstlov: 5 september.
-    *   Jullov: 5 november.
-*   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:** Varierar beroende på lov (se ovan).
-
-***
-
-### Bidrag till studieförbund
-
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas.
-*   **Åldersgränser:** Uppgift saknas.
-*   **Krav på sammankomst:** Uppgift saknas.
-*   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:** Sista datum för ansökan är den 31 mars.
-*   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:** 31 mars.
 
 ---
 
@@ -8431,7 +8466,7 @@ Källor:
 ## Surahammar
 
 Webbplats: http://www.surahammar.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 150 sidor besökta
 
 Källor:
 - [Riktlinje och fördelningsmodell för föreningsstöd till idrottsföreningar.pdf, sidan 9](https://surahammar.se/download/18.38bd8d3f18e5f95d6e07bd2/1712138584951/Riktlinje%20och%20f%C3%B6rdelningsmodell%20f%C3%B6r%20f%C3%B6reningsst%C3%B6d%20till%20idrottsf%C3%B6reningar.pdf#page=9) (poäng 140)
@@ -8455,16 +8490,17 @@ Källor:
 *   Bidragets storlek är proportionellt utefter statligt lokalt aktivitetsstöd, LOK-stödet, för föregående år.
 
 **Ansökan och redovisning**
-*   **Ansökningsperioder:** Grundbidrag, medlemsbidrag och aktivitetsbidrag söks senast 31 januari. Övrigt verksamhetsbidrag är möjligt att söka löpande under hela året.
-*   **Sista ansökningsdag:** 31 januari (för grund-, medlems- och aktivitetsbidrag).
+*   **Ansökningsperioder:** Grundbidrag, medlemsbidrag och aktivitetsbidrag söks senast 31 januari.
+*   **Sista ansökningsdag:** Senast 31 januari.
 *   **Ansökningsansvarig:** Bidragsansökan ska lämnas av föreningsadministratören. Bidragsansökan av flersektionsförening ska sökas av huvudföreningen.
-*   **Redovisningssystem:** Uppgift saknas (Det krävs inlämning av Verksamhetsberättelse, Ekonomisk redovisning med resultat- och balansräkning, Revisionsberättelse och Årsmötesprotokoll).
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas (Bidragets storlek är proportionell mot LOK-stödet).
+*   **Redovisningssystem:** Uppgift saknas (Kräver inlämning av Verksamhetsberättelse, Ekonomisk redovisning med resultat- och balansräkning, Revisionsberättelse, Årsmötesprotokoll).
+*   **Uppföljning:** Beviljade föreningsbidrag följs upp varje år.
+*   **Krav på sammankomst (min/max antal deltagare):** Minst 3 deltagare.
+*   **Krav på sammankomst (minsta längd):** Minst 45 minuter.
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
 *   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas (Aktivitetsbidraget är ett separat bidrag).
-*   **Åldersgränser:** 7–20 år (för deltagare).
-*   **Minsta antal deltagare:** Minst 3 deltagare.
-*   **Minsta längd:** Minst 45 minuter.
+*   **Grundbidrag:** Uppgift saknas (Detta är ett separat bidrag).
+*   **Åldersgränser:** 7–20 år.
 *   **Antal ledare:** Uppgift saknas (Ledaren ska vara utsedd av föreningen).
 
 ---
@@ -8629,52 +8665,57 @@ Ingen information om aktivitetsbidrag hittades.
 ## Säffle
 
 Webbplats: http://www.saffle.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
+- [Blankett - Ansökan om allmänt verksamhetsbidrag med närvarokort, sidan 2](https://saffle.se/download/18.1ba065bf18d827a0bece9d9/1740055349810/Blankett%20-%20Ans%C3%B6kan%20om%20allm%C3%A4nt%20verksamhetsbidrag%20med%20n%C3%A4rvarokort#page=2) (poäng 83)
 - [Riktlinjer för föreningsbidrag Säffle.pdf, sidan 7](https://saffle.se/download/18.6e7d48eb18c8ae18c9d36ea2/1749548249773/Riktlinjer%20fo%CC%88r%20fo%CC%88reningsbidrag%20S%C3%A4ffle.pdf#page=7) (poäng 53)
 
-### Allmänt verksamhetsbidrag (Aktivitetsbidrag)
+### Allmänt Verksamhetsbidrag (Aktivitetsbidrag)
 
 **Belopp per deltagare/sammankomst:**
-*   Deltagare 7-25 år: X kr
-*   Deltagare 65 år eller äldre: X kr
-*   Belopp per ledare: Y kr
-*   Extra ledartillfälle (vid 2 eller flera ledare): Z kr
+*   **Grundbidrag per deltagare:** X kr (för varje deltagare i aktiviteten).
+*   **Belopp per ledare:** Ett grundbidrag för ledare erhålls när aktiviteten leds av en ledare.
+*   **Ytterligare ledarstöd:** Ett ytterligare ledarstöd erhålls när aktiviteten leds av två eller flera ledare.
+*   **Deltagare 7-25 år:** X kr (grundbidrag per deltagare).
+*   **Deltagare 65 år eller äldre:** X kr (grundbidrag per deltagare).
+*   **Funktionsvariation:** Personer med funktionshinder får räknas som deltagare oavsett ålder.
 
 **Grundbidrag:**
-*   Grundbidrag per deltagare: Ett grundbidrag per deltagare.
-*   Grundbidrag för ledare: Ett grundbidrag för ledare.
+*   Grundbidrag per deltagare: X kr.
 
 **Åldersgränser:**
-*   Prioriterade målgrupper: Barn och ungdomar mellan 7-25 år, Funktionsnedsatta, Seniorer från 65 år och äldre.
-*   Ledare över 65 år: Får räknas som aktiv deltagare.
-*   Funktionshinder: Får räknas som deltagare oavsett ålder.
+*   **Prioriterade målgrupper:** Barn och ungdomar mellan 7-25 år, Funktionsnedsatta, Seniorer från 65 år och äldre.
+*   **Särskild regel:** När aktiviteten leds av en ledare över 65 år, får ledaren även räknas som aktiv deltagare.
+*   **Exkludering:** Om föreningen inte redovisar åldersgrupper, räknas alla deltagare som tillhörande åldersgruppen 26-64 år och är därmed inte bidragsberättigade.
 
 **Krav på sammankomst:**
-*   Minsta längd: Minst en timma.
-*   Minsta antal deltagare: Uppgift saknas (Kravet är att det ska vara organiserat och innefatta någon form av rörelse eller friluftsaktivitet).
-*   Minsta antal deltagartillfällen per år: Minst 10 deltagartillfällen per kalenderår.
+*   **Minsta längd:** Deltagartillfället skall omfatta minst en timma.
+*   **Minsta antal deltagare:** Uppgift saknas (Kravet är att det ska vara en rörelse/friluftsaktivitet, men ett specifikt minsta antal deltagare per tillfälle anges inte).
+*   **Minsta antal deltagartillfällen:** Föreningen måste hålla minst 10 deltagartillfällen per kalenderår.
 
 **Antal ledare:**
-*   Minsta antal ledare: Uppgift saknas (Ett grundbidrag erhålls när aktiviteten leds av en ledare. Ett ytterligare ledarstöd erhålls vid två eller flera ledare).
+*   **Ledare:** Ett grundbidrag för ledare erhålls vid en ansvarig ledare.
+*   **Extra ledare:** Ett ytterligare ledarstöd erhålls vid två eller flera ledare (utöver den ansvariga ledaren).
 
 **Ansökningsperioder:**
-*   Ansökan om bidrag lämnas senast den 31 mars.
-*   Sammanställningslistor över förda närvarokort ska inlämnas vid ett tillfälle under året, den 31 mars.
+*   **Årlig ansökan:** Ansökan om verksamhetsbidrag sker årligen.
+*   **Senaste ansökningsdag:** Senast den 31 mars.
+*   **Komplettering:** Om föreningens årsmöte infaller senare än den 31 mars, ska ansökan skickas in senast 31 mars och kompletteras med årsmöteshandlingarna efter att årsmötet genomförts.
 
 **Redovisningssystem:**
-*   Krav på sammanställningslistor över förda närvarokort enligt de statliga reglerna för aktivitetsstöd. Dessa kan hämtas via www.rf.se.
+*   **Närvarokort:** Sammanställningslista över förda närvarokort enligt de statliga reglerna för aktivitetsstöd ska bifogas.
+*   **System:** Uppgift saknas (Det nämns att man kan hämta sammanställningslistor via www.rf.se, men inget specifikt system som DAK eller Interbook Go nämns).
 
 **Sista ansökningsdag:**
-*   31 mars.
+*   Senast den 31 mars.
 
 ---
 
 ## Säter
 
 Webbplats: http://www.sater.se/  
-Insamlat: 2026-12-23, 27 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [Regler för föreningsbidrag | Säters kommun](https://sater.se/kommun-demokrati/planer-taxor-och-styrdokument/regler-och-foreskrifter/regler-for-foreningsbidrag/) (poäng 100)
@@ -8691,33 +8732,37 @@ Källor:
 *   **Åldersgränser:**
     *   Bidragsberättigade deltagare: 0–25 år.
     *   Ledare: 13–25 år.
-    *   Funktionsnedsatt idrott: Ingen övre åldersgräns.
+    *   Undantag (Handikappidrott): Ingen övre åldersgräns.
 *   **Krav på sammankomst:**
-    *   Min/max antal deltagare: Minst 3 bidragsberättigade deltagare utöver ledare; maximalt 30 deltagare.
-    *   Minsta längd: Minst 60 minuter (för allmän sammankomst).
-    *   Minsta längd (0–7 år): Minst 40 minuter.
-    *   Krav: Ska vara en ledarledd gruppaktivitet och innehålla gemensam samling och avslutning.
+    *   Min/max antal deltagare: Minst 3 bidragsberättigade deltagare utöver ledare. Maximalt 30 deltagare per sammankomst.
+    *   Minsta längd: Minst 60 minuter.
+    *   För åldersgruppen 0–7 år: Minst 40 minuter.
 *   **Antal ledare:** Ledare ska vara utsedd av föreningen och kan inte redovisningsmässigt vara ledare för flera grupper samtidigt.
-*   **Ansökningsperioder:** Senast 15 maj varje år (avseende föregående års verksamhet).
+*   **Ansökningsperioder:**
+    *   Senast 15 maj varje år (avseende föregående års verksamhet).
 *   **Redovisningssystem:** Uppgift saknas.
 *   **Sista ansökningsdag:** Senast 15 maj varje år.
 
 ***
 
-### Bidrag till organisationer som arbetar med funktionsnedsättning
+### Övriga bidrag (Sammanfattning av bidragstyper)
 
-*   **Belopp per deltagare/sammankomst:**
-    *   Belopp per deltagare: Ett medlemsbidrag (räknas ut genom prisomräknaren på SCB.se varje år).
-    *   Belopp per sammankomst: Uppgift saknas.
-    *   Belopp per ålder/kön: Uppgift saknas.
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Ja, lägsta bidrag skall motsvara ett så kallat grundbidrag (räknas ut genom prisomräknaren på SCB.se varje år).
-*   **Åldersgränser:** Uppgift saknas.
-*   **Krav på sammankomst:** Uppgift saknas.
-*   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:** Senast 15 maj varje år (avseende föregående års verksamhet).
-*   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:** Senast 15 maj varje år.
+*   **Bidrag för föreningslokal:**
+    *   Belopp: Maximalt 50 procent av kostnaden (för lokaler hyrda av annan aktör än kommunen).
+    *   Ansökningsperioder: Löpande under året.
+    *   Sista ansökningsdag: Uppgift saknas.
+*   **Bidrag till samlingslokal:**
+    *   Ansökningsperioder: Senast 15 maj varje år.
+    *   Sista ansökningsdag: Senast 15 maj varje år.
+*   **Bidrag till organisationer som arbetar med funktionsnedsättning:**
+    *   Grundbidrag: Lägsta bidrag skall motsvara ett så kallat grundbidrag (beräknas via SCB.se).
+    *   Medlemsbidrag: Ett medlemsbidrag betalas för varje medlem bosatt i Säters kommun (beräknas via SCB.se).
+    *   Ansökningsperioder: Senast 15 maj varje år (avseende föregående års verksamhet).
+    *   Sista ansökningsdag: Senast 15 maj varje år.
+*   **Bidrag till kulturarrangemang:**
+    *   Ansökningsperioder: Löpande under året till och med 15 oktober.
+    *   Redovisning: Skriftlig redovisning ska inlämnas senast två månader efter genomförandet.
+    *   Sista ansökningsdag: Senast 15 oktober.
 
 ---
 
@@ -8768,12 +8813,12 @@ Källor:
 ## Söderhamn
 
 Webbplats: http://www.soderhamn.se/  
-Insamlat: 2026-12-23, 58 sidor besökta
+Insamlat: 2026-12-24, 154 sidor besökta
 
 Källor:
 - [Granskning av internkontroll för föreningsbidrag.pdf, sidan 8](https://www.soderhamn.se/download/18.7c7702bd168341467b5c53d/1547202369570/Granskning%20av%20internkontroll%20f%C3%B6r%20f%C3%B6reningsbidrag.pdf#page=8) (poäng 100)
 - [Bidragsreglemente_allmän_remiss 2021.pdf, sidan 6](https://www.soderhamn.se/download/18.55d9c7b51786aa845851d71/1617194380256/Bidragsreglemente_allm%C3%A4n_remiss%202021.pdf#page=6) (poäng 95)
-- [Boknings- och bidragssystemet Rbok - Söderhamns kommun](https://www.soderhamn.se/sidor/uppleva-och-gora/foreningar-och-foreningsliv/boknings--och-bidragssystemet-rbok.html) (poäng 45)
+- [Årets föreningsledarutmärkelse - Söderhamns kommun](https://www.soderhamn.se/sidor/omsorg-och-stod/ekonomi-och-forsorjning/stipendier-och-fonder/arets-foreningsledarutmarkelse.html) (poäng 40)
 
 ### Aktivitetsstöd (Lokalt Aktivitetsstöd)
 
@@ -8782,62 +8827,50 @@ Källor:
 *   **Grundbidrag:** Uppgift saknas
 *   **Åldersgränser:**
     *   Fritidsföreningar: Minst 15 medlemmar i åldrarna 7 - 25 år. För medlem med konstaterad funktionsnedsättning gäller ingen övre åldersgräns.
+    *   Folkhälsobidrag: Aktiviteten ska bestå av minst tre personer.
 *   **Krav på sammankomst:**
-    *   Minsta antal deltagare: Uppgift saknas
-    *   Maximala antal deltagare: Uppgift saknas
-    *   Minsta längd: Uppgift saknas
+    *   Folkhälsobidrag: Aktiviteten ska pågå i minst 30 minuter.
+    *   Fritidsföreningar: Kan erhålla bidrag enligt samma principer vad gäller tid, ålder, antaldeltagare, ledare och antal sammankomster som idrottsföreningar från Riksidrottsförbundet.
 *   **Antal ledare:** Uppgift saknas
 *   **Ansökningsperioder:**
-    *   För perioden 1 januari – 31 december föregående år: Senast 25 februari.
+    *   Fritidsföreningar (generellt): Lämnas senast 25 februari för perioden 1 januari – 31 december föregående år.
+    *   Anläggningsbidrag: Senast den 25:e februari avseende föregående kalenderår.
+    *   Hyresbidrag: Senast den 25 februari.
+    *   Verksamhetsbidrag: Senast den 15:e maj året innan verksamhetsåret.
+    *   Investeringsbidrag: Senast 15:e oktober året före investeringsåret.
+    *   Arrangemangsbidrag: Kan lämnas löpande under året.
 *   **Redovisningssystem:**
-    *   För idrottsföreningar som rapporterar till Riksidrottsförbundet: Uppgifter överförs till kommunen.
-    *   För övriga föreningar: Via kommunens e-tjänst eller på fastställd blankett.
-*   **Sista ansökningsdag:** Senast 25 februari (för perioden 1 januari – 31 december föregående år).
+    *   Normgivna bidrag (lokalt aktivitetsstöd): Uppgifter kontrolleras av Riksidrottsförbundet och kommunens bestämmelser. Förvaltningen registrerar i ett separat föreningssystemstöd, FRI.
+    *   Övriga föreningar: Rapportering sker via kommunens e-tjänst eller på fastställd blankett.
+*   **Sista ansökningsdag:** Varierar beroende på bidragstyp (se ovan).
 
 ---
 
 ## Söderköping
 
 Webbplats: http://www.soderkoping.se/  
-Insamlat: 2026-12-23, 8 sidor besökta
+Insamlat: 2026-12-24, 150 sidor besökta
 
 Källor:
 - [Föreningsbidrag - Söderköpings kommun](https://www.soderkoping.se/kultur-fritid/foreningsliv/foreningsbidrag/) (poäng 179)
-- [reglemente-for-foreningsbidrag-och-verksamhetsstod.pdf, sidan 8](https://www.soderkoping.se/globalassets/documents/06-kommun-och-politik/06-styrande-dokument/ovriga-styrdokument/reglemente-for-foreningsbidrag-och-verksamhetsstod.pdf#page=8) (poäng 106)
+- [Föreningsbidrag - Söderköpings kommun](https://www.soderkoping.se/kultur-fritid/foreningsliv/foreningsbidrag/?view=search) (poäng 179)
+- [Föreningsbidrag - Söderköpings kommun](https://www.soderkoping.se/kultur-fritid/foreningsliv/foreningsbidrag/?view=map) (poäng 179)
 
-### Lokalt aktivitetsstöd
+### Lokalt aktivitetsstöd (LOK-stöd)
 
-**Syfte:**
-Bidraget syftar till att ge ideella föreningar uppmuntran för verksamhet i gruppform bland barn och ungdomar åldrarna 7-25 år.
-
-**Vem kan söka:**
-Ideella föreningar som uppfyller villkoren som bidragsberättigad förening under allmänna bestämmelser samt övriga villkor för bidraget.
-
-**Belopp:**
-*   **Belopp per deltagare/sammankomst:** Det belopp som fastställs årligen av Kommunstyrelsen, gäller per sammankomst.
+*   **Belopp per deltagare/sammankomst:** Beloppet fastställs årligen av Kommunstyrelsen, gäller per sammankomst. (Inga specifika belopp per ålder/kön nämnda).
 *   **Belopp per ledare:** Uppgift saknas.
 *   **Grundbidrag:** Uppgift saknas.
-
-**Åldersgränser:**
-*   **Deltagare:** 7–25 år.
-
-**Krav på sammankomst:**
-*   **Min/max antal deltagare:** Minst 3 deltagare.
-*   **Minsta längd:** Minst 45 minuter.
-
-**Antal ledare:**
-*   **Krav:** Sammankomsten ska vara ledarledd gruppaktivitet. Ledaren ska vara utsedd av föreningen och kan ej, redovisningsmässigt ansvara för flera grupper samtidigt.
-
-**Ansökningsperioder:**
-*   **Period 1/1–30/6:** Senast 25/8.
-*   **Period 1/7–31/12:** Senast 25/2.
-
-**Redovisningssystem:**
-*   **Underlag:** Sammankomster ska redovisas på numrerade närvarokort. Underlaget ska innehålla uppgifter om närvaro på deltagare och ledare, föreningens namn, typ av aktivitet, plats, tid samt födelsedata.
-*   **Förvaring:** Närvarokorten ska sparas av föreningen i minst 5 år.
-
-**Sista ansökningsdag:**
-*   Se ovan (25/8 eller 25/2).
+*   **Åldersgränser:** Barn och ungdomar åldrarna 7-25 år.
+*   **Krav på sammankomst:**
+    *   Min/max antal deltagare: Minst 3 deltagare.
+    *   Minsta längd: Minst 45 minuter.
+*   **Antal ledare:** Sammankomsten ska vara ledarledd gruppaktivitet. Ledaren ska vara utsedd av föreningen och kan ej, redovisningsmässigt ansvara för flera grupper samtidigt.
+*   **Ansökningsperioder:**
+    *   Period 1/1-30/6: Senast 25/8.
+    *   Period 1/7-31/12: Senast 25/2.
+*   **Redovisningssystem:** Sammankomster ska redoviseras på numrerade närvarokort.
+*   **Sista ansökningsdag:** 25/8 (för 1/1-30/6) och 25/2 (för 1/7-31/12).
 
 ---
 
@@ -9102,112 +9135,69 @@ Källor:
 ## Tierp
 
 Webbplats: http://www.tierp.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [Ansökan om föreningsbidrag - tierp.se](https://www.tierp.se/tierp.se/kultur-fritid-och-friluftsliv/foreningar-och-studieforbund/foreningsbidrag.html) (poäng 60)
 - [Regler för bidrag till föreningar och studieförbund.pdf, sidan 9](https://www.tierp.se/download/18.394d2748193956d4ecb2dbb/1772533778520/Regler%20f%C3%B6r%20bidrag%20till%20f%C3%B6reningar%20och%20studief%C3%B6rbund.pdf#page=9) (poäng 60)
-
-Här är en sammanfattning av reglerna för kommunala aktivitetsbidrag/LOK-stöd baserat på den tillhandahållna texten:
+- [Årshjul föreningsbidrag.pdf, sidan 1](https://www.tierp.se/download/18.7747f94f161c86a57e61074c/1520252821494/%C3%85rshjul%20f%C3%B6reningsbidrag.pdf#page=1) (poäng 45)
 
 ### Aktivitetsbidrag
 
-**Syfte:**
-Att stimulera och möjliggöra regelbunden verksamhet och aktiviteter för barn och unga, pensionärer samt personer med funktionsnedsättning. Bidraget ska främja gemenskap, delaktighet och en meningsfull fritid för alla invånare i kommunen.
-
-**Vem kan söka bidraget?**
-* Föreningar med aktiviteter för barn och unga 4-25 år
-* Pensionärsföreningar (anslutna till riksorganisation)
-* Föreningar för funktionsnedsatta (anslutna till riksorganisation)
-
-**Vad kan man söka bidrag för?**
-* Ledarledda aktiviteter som planerats och beslutats av föreningens/organisationens styrelse, medlemsmöte eller liknande beslutsorgan.
-* Kan inte ges för studiecirkelverksamhet.
-
-**Krav på sammankomst:**
-* Minst tre närvarande deltagare.
-* Aktiviteten måste pågå i minst 45 minuter.
-
-**Antal ledare:**
-* Minst en ledare måste hålla i aktiviteten.
-
-**Belopp per deltagare/sammankomst (per ålder och kön):**
-* Uppgift saknas
-
-**Belopp per ledare:**
-* Uppgift saknas
-
-**Grundbidrag:**
-* Uppgift saknas
-
-**Åldersgränser:**
-* Barn och unga: 4–25 år
-* Pensionärer
-* Personer med funktionsnedsättning
-
-**Ansökningsperioder:**
-* För aktiviteter genomförda juli – december föregående år: Senast 25 februari.
-* För aktiviteter genomförda januari – juni innevarande år: Senast 25 augusti.
-
-**Redovisningssystem:**
-* Uppgift saknas (Kräver närvarolista med datum, tid, ansvarig ledare, deltagares namn och personnummer).
-
-**Sista ansökningsdag:**
-* För aktiviteter genomförda juli – december föregående år: 25 februari.
-* För aktiviteter genomförda januari – juni innevarande år: 25 augusti.
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas
+*   **Belopp per ledare:** Uppgift saknas
+*   **Grundbidrag:** Uppgift saknas
+*   **Åldersgränser:** Barn och unga 4–25 år, Pensionärsföreningar, Föreningar för funktionsnedsatta.
+*   **Krav på sammankomst:**
+    *   Minst 3 närvarande deltagare.
+    *   Aktiviteten ska pågå i minst 45 minuter.
+*   **Antal ledare:** Minst 1 ledare.
+*   **Ansökningsperioder:**
+    *   För aktiviteter genomförda juli–december föregående år: Senast 25 februari.
+    *   För aktiviteter genomförda januari–juni innevarande år: Senast 25 augusti.
+*   **Redovisningssystem:** Uppgift saknas
+*   **Sista ansökningsdag:** Varierar beroende på period (se ovan).
 
 ---
 
 ## Timrå
 
 Webbplats: http://www.timra.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [Riktlinjer för föreningsbidrag, 2026-07-01.pdf, sidan 3](https://www.timra.se/download/18.ceb3dd19e4c5973bdca5/1781816088526/Riktlinjer%20f%C3%B6r%20f%C3%B6reningsbidrag,%202026-07-01.pdf#page=3) (poäng 185)
 
-### Barn- och ungdoms-föreningar (grund- och aktivitetsbidrag)
-
-**Grundbidrag**
-*   **Belopp per deltagare/sammankomst:** Ett rörligt bidrag per medlem. Beloppet varierar beroende på antalet bidragsberättigade medlemmar:
-    *   10-25 medlemmar: 25:-
-    *   26-50 medlemmar: 25:-
-    *   51-100 medlemmar: 25:-
-    *   101-150 medlemmar: 20:-
-    *   151-200 medlemmar: 20:-
-    *   201-300 medlemmar: 15:-
-    *   301+ medlemmar: 10:-
+### Grundbidrag
+*   **Belopp per deltagare/sammankomst:** Grundbidraget utgår med ett grundbidrag per förening samt ett rörligt bidrag, baserat på föreningens medlemmar i åldern 6-25 år, med ett bidrag per medlem.
+    *   **Antal bidragsberättigade medlemmar:**
+        *   10-25: Fast del 4.050:-; Rörlig del 25:-
+        *   26-50: Fast del 6.075:-; Rörlig del 25:-
+        *   51-100: Fast del 8.100:-; Rörlig del 25:-
+        *   101-150: Fast del 12.150:-; Rörlig del 20:-
+        *   151-200: Fast del 20.250:-; Rörlig del 20:-
+        *   201-300: Fast del 28.350:-; Rörlig del 15:-
+        *   301-: Fast del 40.500:-; Rörlig del 10:-
 *   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Ett fast bidrag per förening samt ett rörligt bidrag baserat på antalet medlemmar. Fast del:
-    *   10-25 medlemmar: 4.050:-
-    *   26-50 medlemmar: 6.075:-
-    *   51-100 medlemmar: 8.100:-
-    *   101-150 medlemmar: 12.150:-
-    *   151-200 medlemmar: 20.250:-
-    *   201-300 medlemmar: 28.350:-
-    *   301+ medlemmar: 40.500:-
+*   **Åldersgränser:** 6-25 år.
+*   **Krav på sammankomst:** Uppgift saknas.
+*   **Antal ledare:** Uppgift saknas.
+*   **Ansökningsperioder:** Uppgift saknas.
+*   **Redovisningssystem:** Uppgift saknas.
+*   **Sista ansökningsdag:** Uppgift saknas.
+
+### Aktivitetsbidrag (Lokalt Aktivitetsstöd)
+*   **Belopp per deltagare/sammankomst:**
+    *   10 - 750 sammankomster: 750
+    *   751 - 1500 sammankomster: 1500
+    *   1501 - 2500 sammankomster: 2500
+    *   2501-: Uppgift saknas
+*   **Belopp per ledare:** Uppgift saknas.
 *   **Åldersgränser:** 6–25 år.
 *   **Krav på sammankomst:**
     *   Minst 5 deltagare i åldern 6–25 år.
     *   Minst 10 bidragsberättigade sammankomster under verksamhetsåret.
-*   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:** Kan sökas för föregående års hösttermins och innevarande års vårtermins aktiviteter.
-*   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:** Uppgift saknas (Bidraget kan sökas för föregående års hösttermins och innevarande års vårtermins aktiviteter).
-
-**Aktivitetsbidrag**
-*   **Belopp per deltagare/sammankomst:** Beloppet varierar beroende på antalet sammankomster:
-    *   10-750 sammankomster: 10:-
-    *   751-1500 sammankomster: 8:-
-    *   1501-2500 sammankomster: 6:-
-    *   2501+ sammankomster: 4:-
-    *   Uppgift saknas (Det finns en rad med "2:-" men det är inte kopplat till ett intervall).
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas (Detta är ett aktivitetsbidrag).
-*   **Åldersgränser:** 6–25 år.
-*   **Krav på sammankomst:**
-    *   Minst 60 minuter.
-    *   Minst 5 deltagare i åldern 6–25 år.
+    *   Aktiviteten ska vara minst 60 minuter.
 *   **Antal ledare:** Uppgift saknas.
 *   **Ansökningsperioder:** Kan sökas för föregående års hösttermins och innevarande års vårtermins aktiviteter.
 *   **Redovisningssystem:** Uppgift saknas.
@@ -9218,7 +9208,7 @@ Källor:
 ## Tingsryd
 
 Webbplats: http://www.tingsryd.se/  
-Insamlat: 2026-12-23, 51 sidor besökta
+Insamlat: 2026-12-24, 172 sidor besökta
 
 _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 
@@ -9321,61 +9311,50 @@ Källor:
 ## Torsby
 
 Webbplats: http://www.torsby.se/  
-Insamlat: 2026-12-23, 16 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [Aktivitetsbidrag för föreningar, lokalt aktivitetsstöd - Torsby.se](https://torsby.se/upplevagora/stodochhjalptillforeningar/foreningsbidragstodochstipendierforforeningar/aktivitetsbidragforforeningarlokaltaktivitetsstod.4.7143cdc21924bc27be5117b.html) (poäng 150)
 - [Aktivitetsbidrag för föreningar, lokalt aktivitetsstöd - Torsby.se](https://torsby.se/upplevagora/stodochhjalptillforeningar/foreningsbidragstodochstipendierforforeningar/aktivitetsbidragforforeningarlokaltaktivitetsstod.4.7143cdc21924bc27be5117b.html?open.12_1c9cef7717ba76d0b1477a12=true) (poäng 150)
+- [Aktivitetsbidrag för föreningar, lokalt aktivitetsstöd - Torsby.se](https://torsby.se/upplevagora/stodochhjalptillforeningar/foreningsbidragstodochstipendierforforeningar/aktivitetsbidragforforeningarlokaltaktivitetsstod.4.7143cdc21924bc27be5117b.html?) (poäng 150)
 
 ### Aktivitetsbidrag och Lokalt Aktivitetsstöd
 
-**Målgrupp och verksamhet**
-*   Bidraget gäller föreningar som bedriver ungdomsverksamhet för deltagare mellan 6 - 25 år, eller verksamhet för seniorer +65 år.
+**Bidragsområde**
+*   **Målgrupper:** Ungdomsverksamhet för deltagare mellan 6 - 25 år, eller verksamhet för seniorer +65 år.
 
 **Krav för stödberättigad sammankomst**
-*   Måste pågå i minst 60 minuter.
-*   Måste ha minst fem stödberättigade deltagare.
-*   Måste vara planerad.
-*   Måste ledas av en ledare som är lägst 13 år och utsedd av föreningen.
-*   Ledaren får inte redovisningsmässigt vara ansvarig för flera grupper samtidigt.
+*   **Minsta varaktighet:** Minst 60 minuter.
+*   **Minsta antal deltagare:** Minst fem stödberättigade deltagare.
+*   **Planering:** Ska vara planerad.
+*   **Ledare:** Ska ledas av ledare som är lägst 13 år och utsedd av föreningen.
+    *   Ledaren kan inte redovisningsmässigt vara ansvarig för flera grupper samtidigt.
+    *   Ledare i åldern 13 – 25 är också stödberättigad.
+    *   För grupp med 5 – 10 deltagare: En ledare är stödberättigad.
+    *   För större grupper: Två ledare är stödberättigade.
+    *   För deltagare och ledare inom handikappföreningar: Ingen övre åldersgräns.
 
-**Ledarkrav**
-*   Ledare i åldern 13 – 25 är stödberättigad.
-*   För grupp med 5 – 10 deltagare är en ledare stödberättigad.
-*   För större grupper är två ledare stödberättigade.
-*   För deltagare och ledare inom handikappföreningar finns ingen övre åldersgräns.
+**Begränsningar**
+*   En deltagare får bara räknas en gång per dag och verksamhet.
+*   **Ej stödberättigade aktiviteter:** Fester, firande av högtid, publika arrangemang, sammankomster anordnande av samarbets-, distrikts- eller riksorganisation, aktiviteter i skolans regi, studiecirklar med mera.
 
-**Belopp per deltagare/sammankomst**
-*   Belopp per deltagare/sammankomst: Uppgift saknas.
-*   Belopp per ledare: Uppgift saknas.
-*   Grundbidrag: Uppgift saknas.
+**Ansökningsperioder och tidsfrister**
+*   **Period 1 (1 januari till och med 30 juni):** Ansökan ska vara inlämnad senast den 25 augusti.
+*   **Period 2 (1 juli till och med den 31 december):** Ansökan ska vara inlämnad senast den 25 februari.
+*   **Redovisningsbegränsning:** Det är inte tillåtet att redovisa aktiviteter från föregående redovisningsperiod.
 
-**Åldersgränser**
-*   Deltagare: 6 - 25 år (ungdomsverksamhet) eller +65 år (seniorverksamhet).
-*   Ledare: Lägst 13 år.
-*   Handikappföreningar: Ingen övre åldersgräns.
+**Redovisningssystem och dokumentation**
+*   **Redovisning av sammankomster:** Ska ske på särskild ansökningsblankett.
+*   **Närvarokort:** Ska sparas av föreningen i fem år och ska kunna visas upp vid en eventuell kontroll.
 
-**Krav på sammankomst**
-*   Minsta antal deltagare: Minst 5 stödberättigade deltagare.
-*   Minsta längd: Minst 60 minuter.
-*   Minsta antal ledare: Varierar beroende på gruppstorlek (1 ledare för 5–10 deltagare, 2 ledare för större grupper).
-
-**Antal ledare**
-*   Varierar beroende på gruppstorlek (se ovan).
-
-**Ansökningsperioder**
-*   Söks två gånger per år.
-*   Ansökan för perioden 1 januari till och med 30 juni ska vara inlämnad senast den 25 augusti.
-*   Ansökan för perioden 1 juli till och med den 31 december ska vara inlämnad senast den 25 februari.
-*   Det är inte tillåtet att redovisa aktiviteter från föregående redovisningsperiod.
-
-**Redovisningssystem**
-*   Redovisning av antalet sammankomster ska ske på särskild ansökningsblankett.
-*   Närvarokorten ska sparas av föreningen i fem år och ska kunna visas upp vid en eventuell kontroll.
-
-**Sista ansökningsdag**
-*   För perioden 1 januari till och med 30 juni: Senast den 25 augusti.
-*   För perioden 1 juli till och med den 31 december: Senast den 25 februari.
+**Belopp per deltagare/sammankomst, belopp per ledare, grundbidrag, åldersgränser, antal ledare, redovisningssystem, sista ansökningsdag:**
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas
+*   **Belopp per ledare:** Uppgift saknas
+*   **Grundbidrag:** Uppgift saknas
+*   **Åldersgränser:** 6–25 år (ungdom) eller +65 år (seniorer). För handikappföreningar: Ingen övre åldersgräns.
+*   **Antal ledare:** Varierar beroende på gruppstorlek (se ovan).
+*   **Redovisningssystem:** Uppgift saknas (Det nämns att redovisning ska ske på särskild ansökningsblankett).
+*   **Sista ansökningsdag:** 25 augusti (för period 1) och 25 februari (för period 2).
 
 ---
 
@@ -9422,78 +9401,14 @@ Källor:
 ## Tranemo
 
 Webbplats: http://www.tranemo.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [Bidrag | Tranemo](https://tranemo.se/uppleva--gora/foreningsliv/bidrag) (poäng 60)
 - [Bidrag | Tranemo](https://tranemo.se/uppleva--gora/foreningsliv/bidrag?open.12_4b24d4e19753bee4733aea=true) (poäng 60)
-- [Bidrag | Tranemo](https://tranemo.se/uppleva--gora/foreningsliv/bidrag?) (poäng 60)
+- [Pris för föreningsledare och unga föreningsledare | Tranemo](https://tranemo.se/uppleva--gora/foreningsliv/priser-och-utmarkelser/pris-for-foreningsledare-och-unga-foreningsledare) (poäng 40)
 
-### Verksamhetsbidrag
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Uppgift saknas
-*   **Åldersgränser:** 0–20 år (för idrotts- och övriga föreningar med barn- och ungdomsverksamhet)
-*   **Krav på sammankomst:** Uppgift saknas
-*   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** Söks 1 gång per år
-*   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** 31 mars
-
-### Lokal- och anläggningsbidrag
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Uppgift saknas
-*   **Åldersgränser:** 0–20 år (för idrotts- och övriga föreningar med barn- och ungdomsverksamhet)
-*   **Krav på sammankomst:** Uppgift saknas
-*   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** Söks 1 gång per år
-*   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** 31 mars
-
-### Bidrag till pensionärsföreningar
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Utgår med ett fast belopp för föreningens administrationskostnader, verksamhetsplaner mm.
-*   **Åldersgränser:** Uppgift saknas
-*   **Krav på sammankomst:** Uppgift saknas
-*   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** Söks 1 gång per år
-*   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** 31 mars
-
-### Bidrag till funktionshinderföreningar
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Utgår med ett fast belopp för föreningens administrationskostnader, verksamhetsplaner mm.
-*   **Åldersgränser:** Uppgift saknas
-*   **Krav på sammankomst:** Uppgift saknas
-*   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** Söks 1 gång per år
-*   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** 31 mars
-
-### Utvecklingsbidrag
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Uppgift saknas
-*   **Åldersgränser:** Uppgift saknas
-*   **Krav på sammankomst:** Uppgift saknas
-*   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** Kan sökas 2 gånger per år (1 februari och 1 augusti)
-*   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** Uppgift saknas
-
-### Investerings- och upprustningsbidrag för anläggningar och samlingslokaler
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Uppgift saknas
-*   **Åldersgränser:** Uppgift saknas
-*   **Krav på sammankomst:** Uppgift saknas
-*   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** Uppgift saknas
-*   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** 31 augusti året innan planerad byggnation ska ske
+Ingen information om aktivitetsbidrag hittades.
 
 ---
 
@@ -9559,7 +9474,7 @@ Utbetalning sker vanligtvis inom en månad efter sista ansökningsdatum.
 ## Trelleborg
 
 Webbplats: http://www.trelleborg.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [lathund-aktivitetsstod-verksamhetsbidrag-250217.pdf, sidan 3](https://www.trelleborg.se/wp-content/uploads/2024/04/lathund-aktivitetsstod-verksamhetsbidrag-250217.pdf#page=3) (poäng 45)
@@ -9570,18 +9485,23 @@ Källor:
 *   **Belopp per ledare:** Uppgift saknas
 *   **Grundbidrag:** Uppgift saknas
 *   **Åldersgränser:** Uppgift saknas
-*   **Krav på sammankomst (min/max antal deltagare, minsta längd):** Uppgift saknas
+*   **Krav på sammankomst:** Uppgift saknas
 *   **Antal ledare:** Uppgift saknas
 *   **Ansökningsperioder:** Uppgift saknas
-*   **Redovisningssystem:** DAK-fil (för föreningar som har fört närvaro via ScoutNet eller Repet) eller via föreningssystem (t.ex. Sportadmin.se, Laget.se, svenskalag) som kopplas till Rbok.
+*   **Redovisningssystem:** Rbok (för ansökan), DAK-fil (för närvarorapportering)
 *   **Sista ansökningsdag:** Uppgift saknas
+
+**Övriga krav/processer:**
+*   Föreningen måste aktivt ansöka om aktivitetsstöd i Rbok under fliken Närvaro > Ansök.
+*   Det räcker inte bara att ladda upp Kommunfilen.
+*   Vid närvarorapportering kan föreningen antingen låta sitt föreningssystem skicka data direkt till Rbok (efter att ha meddelat systemet och ID till kulturfritid@trelleborg.se) eller ladda upp en DAK-fil.
 
 ---
 
 ## Trollhättan
 
 Webbplats: http://www.trollhattan.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [Riktlinjer föreningsbidrag - Trollhättans stad](https://www.trollhattan.se/startsida/uppleva-och-gora/foreningar-foreningsliv/bidrag-stod-och-elitsponsring/riktlinjer-foreningsbidrag/) (poäng 54)
@@ -9594,10 +9514,10 @@ Källor:
 *   **Belopp per ledare:** Uppgift saknas.
 *   **Grundbidrag:** Uppgift saknas.
 *   **Åldersgränser:**
-    *   Verksamhetsbidrag: Förening måste ha minst 10 medlemmar i åldrarna 7 – 25 år.
-    *   Ingen lägre gräns för medlemstal och ingen övre åldersgräns när det gäller föreningar för personer med funktionsnedsättningar.
+    *   **Verksamhetsbidrag:** Förening måste ha minst 10 medlemmar i åldrarna 7 – 25 år.
+    *   **Undantag:** Ingen lägre gräns för medlemstal och ingen övre åldersgräns när det gäller föreningar för personer med funktionsnedsättningar.
 *   **Krav på sammankomst:**
-    *   Minst 3 deltagare i åldern 7-25 år som deltagit i en aktivitet minst 60 minuter.
+    *   **Verksamhetsbidrag:** En aktivitet med minst 3 deltagare i åldern 7-25 år som deltagit i en aktivitet minst 60 minuter.
 *   **Antal ledare:** Uppgift saknas.
 *   **Ansökningsperioder:** Ansökan för nästkommande års verksamhet ska ske senast 31 maj.
 *   **Redovisningssystem:** Uppgift saknas.
@@ -9621,7 +9541,7 @@ Källor:
 *   **Belopp per ledare:** Uppgift saknas.
 *   **Grundbidrag:** Uppgift saknas.
 *   **Åldersgränser:** Uppgift saknas.
-*   **Krav på sammankomst:** För att utgå krävs att föreningen helt svarar för anläggningens drift och underhållskostnader.
+*   **Krav på sammankomst:** Krävs att föreningen helt svarar för anläggningens drift och underhållskostnader.
 *   **Antal ledare:** Uppgift saknas.
 *   **Ansökningsperioder:** För nästkommande verksamhetsår.
 *   **Redovisningssystem:** Uppgift saknas.
@@ -9670,31 +9590,47 @@ Källor:
 ## Tyresö
 
 Webbplats: http://www.tyreso.se/  
-Insamlat: 2026-12-23, 14 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [Lokalt aktivitetsstöd (Lok) - Tyresö kommun](https://www.tyreso.se/uppleva--gora/forening/foreningsbidrag-och-stipendier/lokalt-aktivitetsstod-lok.html) (poäng 205)
-- [Föreningsbidrag och stipendier - Tyresö kommun](https://www.tyreso.se/uppleva--gora/forening/foreningsbidrag-och-stipendier.html) (poäng 120)
+- [Lokalbidrag - Tyresö kommun](https://www.tyreso.se/uppleva--gora/forening/foreningsbidrag-och-stipendier/lokalbidrag.html) (poäng 175)
+- [Styrdokument. Kultur- och fritidsnämndens riktlinjer för stöd till föreningar och studieförbund.pdf, sidan 18](https://www.tyreso.se/download/18.6dbfe68618e6596d0818299f/1711468956590/Styrdokument.%20Kultur-%20och%20fritidsn%C3%A4mndens%20riktlinjer%20f%C3%B6r%20st%C3%B6d%20till%20f%C3%B6reningar%20och%20studief%C3%B6rbund.pdf#page=18) (poäng 125)
 
 ### Lokalt aktivitetsstöd (Lok)
 
-*   **Belopp per deltagare/sammankomst:** Bidraget utgörs av ett fastställt belopp som beviljas per deltagare som medverkar i sammankomster som sker i föreningens regi. Bidragsbeloppet per deltagartillfälle beslutas av kultur- och fritidsnämnden.
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas.
-*   **Åldersgränser:** Bidrag utgår för medlemmar i åldern från det år barnet/ungdomen fyller 7 år till och med det året ungdomen fyller 20 år. Ledare i åldern 13–20 år är också bidragsberättigade.
-*   **Krav på sammankomst:**
-    *   Sammankomsten ska vara en ledarledd gruppaktivitet.
-    *   Sammankomsten ska pågå i minst 60 minuter.
-    *   Sammankomsten ska innehålla minst en gemensam samling och avslutning.
-    *   Minst tre deltagare i den angivna åldern (utöver ledaren) ska delta i sammankomsten.
-*   **Antal ledare:** En ansvarig ledare som är minst 13 år ska närvara under hela sammankomsten.
-*   **Ansökningsperioder:**
-    *   För sammankomster 1 januari–30 juni: Ansökan ska vara inlämnad senast 25 augusti samma år.
-    *   För sammankomster 1 juli–31 december: Ansökan ska vara inlämnad senast 25 februari året efter.
-*   **Redovisningssystem:** Föreningarna ansöker via Rbok.
-*   **Sista ansökningsdag:**
-    *   För perioden 1 januari–30 juni: Senast 25 augusti.
-    *   För perioden 1 juli–31 december: Senast 25 februari.
+**Belopp per deltagare/sammankomst:**
+*   Beloppet per deltagartillfälle beslutas av kultur- och fritidsnämnden. (Inga specifika belopp per ålder/kön anges).
+
+**Belopp per ledare:**
+*   Uppgift saknas.
+
+**Grundbidrag:**
+*   Bidraget utgörs av ett fastställt belopp som beviljas per deltagare som medverkar i sammankomster som sker i föreningens regi.
+
+**Åldersgränser:**
+*   Bidrag utgår för deltagare i åldern från det år barnet/ungdomen fyller 7 år till och med det året ungdomen fyller 20 år.
+*   Ansvarig ledare måste vara minst 13 år.
+
+**Krav på sammankomst:**
+*   **Min/max antal deltagare:** Minst tre deltagare (utöver ledaren).
+*   **Minsta längd:** Ska pågå i minst 60 minuter.
+*   **Krav på samling/avslutning:** Ska innehålla minst en gemensam samling och avslutning.
+
+**Antal ledare:**
+*   Minst en ansvarig ledare ska närvara under hela sammankomsten.
+
+**Ansökningsperioder:**
+*   För sammankomster 1 januari–30 juni: Senast 25 augusti samma år.
+*   För sammankomster 1 juli–31 december: Senast 25 februari året efter.
+
+**Redovisningssystem:**
+*   Ansökan grundar sig på deltagar- och närvarostatistik som rapporteras till kommunen via anvisat system.
+*   Föreningar kan antingen rapportera deltagartillfällen direkt i Rbok eller importera från ett annat föreningssystem.
+
+**Sista ansökningsdag:**
+*   För perioden 1 januari–30 juni: Senast 25 augusti.
+*   För perioden 1 juli–31 december: Senast 25 februari.
 
 ---
 
@@ -9837,7 +9773,7 @@ Källor:
 ## Töreboda
 
 Webbplats: http://www.toreboda.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 150 sidor besökta
 
 _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 
@@ -10038,47 +9974,31 @@ Källor:
 ## Upplands-Bro
 
 Webbplats: http://www.upplands-bro.se/  
-Insamlat: 2026-12-23, 10 sidor besökta
+Insamlat: 2026-12-24, 70 sidor besökta
 
 Källor:
 - [Bidrag och stöd till föreningar - Upplands-Bro](https://www.upplands-bro.se/uppleva-och-gora/foreningar-och-foreningsliv/bidrag-och-stod-till-foreningar.html) (poäng 155)
 - [Föreningar och föreningsliv - Upplands-Bro](https://www.upplands-bro.se/uppleva-och-gora/foreningar-och-foreningsliv.html) (poäng 155)
-- [Regler för ekonomiskt stöd och bidrag för kultur- och fritidsverksamhet - antagna av Kommunfullmäktige den 30 mars 2022.pdf, sidan 15](https://www.upplands-bro.se/download/18.ed24e5b1821f28587337/1658386384968/Regler%20f%C3%B6r%20ekonomiskt%20st%C3%B6d%20och%20bidrag%20f%C3%B6r%20kultur-%20och%20fritidsverksamhet%20-%20antagna%20av%20Kommunfullm%C3%A4ktige%20den%2030%20mars%202022.pdf#page=15) (poäng 40)
+- [Äldre och omsorg - Upplands-Bro](https://www.upplands-bro.se/stod-och-familj/aldre-och-omsorg.html) (poäng 40)
 
 ### Lokalt aktivitetsstöd (LOK-stöd)
 
-**Belopp per deltagare/sammankomst:**
-*   Beloppet fastställs årligen av Kultur- och fritidsnämnden.
-*   Beloppet beräknas utifrån antalet bidragsberättigade medlemmar som deltar i en stödberättigad aktivitet.
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas
+*   **Belopp per ledare:** Uppgift saknas
+*   **Grundbidrag:** Uppgift saknas
+*   **Åldersgränser:** 3–25 år (eller äldre om det gäller aktiviteter för personer med funktionsvariation)
+*   **Krav på sammankomst:**
+    *   Minstdeltagare: minst 3 deltagare
+    *   Minsta längd: minst 60 minuter
+    *   Krav: Ska innehålla en gemensam samling och avslutning.
+*   **Antal ledare:** Ledare/tränare i åldern 13–25 får bidrag. Ledaren/tränaren ska vara på plats under hela den planerade gruppaktiviteten.
+*   **Ansökningsperioder:** LOK-ansökan ska lämnas in senast den 25 februari och 25 augusti för respektive period.
+*   **Redovisningssystem:** APN – Aktivitetskort på nätet
+*   **Sista ansökningsdag:** 25 februari och 25 augusti
 
-**Belopp per ledare:**
-*   Ledare i bidragsberättigad ålder får räknas som deltagare.
+***
 
-**Grundbidrag:**
-*   Uppgift saknas.
-
-**Åldersgränser:**
-*   **Deltagare:** 3–25 år.
-*   **Ledare:** Måste vara i bidragsberättigad ålder (specificeras som 13–25 år i en annan del av källmaterialet, men här anges att ledare i bidragsberättigad ålder får räknas som deltagare).
-*   **Bidragsberättigade medlemmar:** De som fyller 3 år men inte fyller 26 år under det bidragsgrundande året som ansökan avser.
-*   **Personer med funktionsvariation:** Kan vara bidragsberättigade oavsett ålder.
-
-**Krav på sammankomst:**
-*   **Min/max antal deltagare:** Minst tre deltagare i åldern 3–25 år.
-*   **Minsta längd:** Minst 60 minuter.
-*   **Krav på samling/avslutning:** Ska innehålla en gemensam samling och avslutning.
-
-**Antal ledare:**
-*   Ledare i bidragsberättigad ålder får räknas som deltagare.
-
-**Ansökningsperioder:**
-*   LOK-ansökan ska lämnas in senast den 25 februari och 25 augusti för respektive period.
-
-**Redovisningssystem:**
-*   Redovisningen görs i en separat e-tjänst, APN – Aktivitetskort på nätet.
-
-**Sista ansökningsdag:**
-*   25 februari och 25 augusti.
+*Observera: Texten innehåller även information om andra bidrag (Startbidrag, Lokal- och driftsbidrag, Uppdragsbidrag, Projektstöd för publika arrangemang, Projektbidrag särskilt stöd, Snabb slant, Verksamhetsbidrag för kulturföreningar, Lokal- och driftbidrag för kulturföreningar, Bidrag för frivilligt socialt arbete) som inte är LOK-stöd.*
 
 ---
 
@@ -10162,7 +10082,7 @@ Här är en sammanställning av reglerna för kommunens aktivitetsbidrag/LOK-st�
 ## Uppvidinge
 
 Webbplats: http://www.uppvidinge.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [Riktlinjer och regler för föreningsbidrag.pdf, sidan 7](https://www.uppvidinge.se/download/18.c0eac2618f99a9c82734a08/1717481604164/Riktlinjer%20och%20regler%20f%C3%B6r%20f%C3%B6reningsbidrag.pdf#page=7) (poäng 55)
@@ -10171,30 +10091,30 @@ Källor:
 ### Kommunalt aktivitetsstöd
 
 *   **Syfte:** Stötta och uppmuntra föreningen i sin strävan att bedriva ungdomsverksamhet för ungdomar i åldern 5-25 år, samt främja aktiviteter som gynnar rörelse och fysisk hälsa hos personer med funktionsvariationer samt personer 65 år och äldre.
-*   **Kriterier för stöd:**
-    *   **Aktivitet:** Måste vara en aktivitet med minst 3 och max 20 deltagare per ledare och aktivitet, och varar minst 45 minuter.
-    *   **Deltagare (5-9 år):** Stöd för upp till 3 tillfällen per idrott och kalendervecka.
-    *   **Deltagare (10-25 år, funktionsnedsättning, 65 år och äldre):** Stöd för upp till 5 tillfällen per idrott och kalendervecka.
-    *   **Deltagare:** Endast medlemmar får räknas med som deltagare vid en aktivitet (undantag kan göras för prova-på tillfällen och liknande).
-    *   **Exkluderas:** Stöd utbetalas ej till entrébelagda tävlingar eller kommersiella arrangemang (exempelvis matcher, danser, bingo och basarer). Stöd utbetalas ej till studiecirkelsammankomster.
-    *   **Åldersgränser:** Åldern räknas från och med det kalenderår som deltagaren fyller 5 år samt till och med det kalenderår som deltagaren fyller 25 år.
-    *   **Krav på sammankomst:** Minst 3 deltagare, max 20 deltagare. Måste vara minst 45 minuter.
-    *   **Antal ledare:** Uppgift saknas.
-    *   **Belopp per deltagare/sammankomst:** Uppgift saknas.
-    *   **Belopp per ledare:** Uppgift saknas.
-    *   **Grundbidrag:** Uppgift saknas.
+*   **Belopp per deltagare/sammankomst:**
+    *   5-9 år: Stöd för upp till 3 tillfällen per idrott och kalendervecka.
+    *   10-25 år, personer med funktionsnedsättning, personer 65 år och äldre: Stöd för upp till 5 tillfällen per idrott och kalendervecka.
+*   **Belopp per ledare:** Uppgift saknas.
+*   **Grundbidrag:** Uppgift saknas.
+*   **Åldersgränser:**
+    *   Verksamhet för barn och unga: 5-25 år.
+    *   Aktiviteter för personer med funktionsvariationer samt personer 65 år och äldre.
+*   **Krav på sammankomst:**
+    *   Minst 3 och max 20 deltagare per ledare och aktivitet.
+    *   Minst 45 minuter.
+*   **Antal ledare:** Uppgift saknas.
 *   **Ansökningsperioder:**
-    *   Föreningar som registrerar närvaro (fullständigt) via Riksidrottsförbundets system, IdrottOnline Klubb ska ej redovisa uppgifter till kommunen.
-    *   Föreningar som har godkända fritidsaktiviteter som av godkänd anledning ej registreras i IdrottOnline Klubb ska registrera sina uppgifter två gånger per år till kommunen.
-    *   **Sista ansökningsdag:** Senast 25 februari och 25 augusti.
-*   **Redovisningssystem:** Uppgift saknas (Nämns att ansökan görs via kommunens e-tjänster och blanketter/verksamhetsstöd).
+    *   Halvårsvis.
+    *   Senast 25 februari och 25 augusti.
+*   **Redovisningssystem:** Föreningar som registrerar närvaro via Riksidrottsförbundets system, IdrottOnline Klubb ska ej redovisa uppgifterna till kommunen (redovisas via RF SISUs rapport). Föreningar som har godkända fritidsaktiviteter som ej registreras i IdrottOnline Klubb ska registrera uppgifterna två gånger per år till kommunen.
+*   **Sista ansökningsdag:** Senast 25 februari och 25 augusti.
 
 ---
 
 ## Vadstena
 
 Webbplats: http://www.vadstena.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 153 sidor besökta
 
 Källor:
 - [riktlinje-for-bidrag-till-ideburen-och-ideell-sektor-reviderad-2025.pdf, sidan 10](https://www.vadstena.se/wp-content/uploads/2026/08/riktlinje-for-bidrag-till-ideburen-och-ideell-sektor-reviderad-2025.pdf#page=10) (poäng 75)
@@ -10204,40 +10124,62 @@ Källor:
 
 *   **Belopp per deltagare/sammankomst:** Uppgift saknas (Bidraget utgörs av en fast budgeterad summa som fördelas jämnt mellan de föreningar som sökt och uppfyller villkoren i relation till följande kriterier: deltagarstöd per deltagare och gruppaktivitetstillfälle, ledarstöd per ledarledd gruppaktivitet, extra ledarstöd när gruppaktiviteten leds av två eller flera ledare.)
 *   **Belopp per ledare:** Uppgift saknas (Inkluderat i "ledarstöd per ledarledd gruppaktivitet").
-*   **Grundbidrag:** Inte direkt kopplat till aktivitetsbidraget.
+*   **Grundbidrag:** Inte tillämpligt (Detta är ett separat bidrag).
 *   **Åldersgränser:** Deltagarna ska vara mellan 7 och 25 år.
 *   **Krav på sammankomst:**
     *   Minsta antal deltagare: Minst 3 personer mellan 7 och 25 år utöver ledaren.
     *   Maximala antal deltagare: Maximalt 20 deltagare per ledare får räknas med i ansökan.
     *   Minsta längd: Minst 60 minuter.
-*   **Antal ledare:** Ledaren måste ha fyllt minst 13 år vid tidpunkten för aktiviteten.
+*   **Antal ledare:** Ledaren ska ha fyllt minst 13 år vid tidpunkten för aktiviteten.
 *   **Ansökningsperioder:** En gång per termin i efterhand.
-*   **Redovisningssystem:** Inte specificerat (Kräver närvarokort eller digitalt närvaroregister. För Riksidrottsförbundets LOK-stöd används det registret som underlag för ansökan. Övriga föreningar använder e-tjänstens närvarokort och bifogar dem i ansökan.)
-*   **Sista ansökningsdag:** Perioden framgår i e-tjänsten.
+*   **Redovisningssystem:** Inte specificerat (Föreningar som söker Riksidrottsförbundets LOK-stöd använder det registret som underlag för ansökan. Övriga föreningar använder e-tjänstens närvarokort och bifogar dem i ansökan.)
+*   **Sista ansökningsdag:** Period för ansökan framgår i e-tjänsten.
 
 ---
 
 ## Vaggeryd
 
 Webbplats: http://www.vaggeryd.se/  
-Insamlat: 2026-12-23, 5 sidor besökta
+Insamlat: 2026-12-24, 6 sidor besökta
 
 Källor:
 - [Föreningsbidrag - Välkommen till Vaggeryds kommuns officiella webbplats! Här hittar du allt du behöver som invånare i Vaggeryds kommun – självservice, e‑tjänster, felanmälan, skola, omsorg och aktuell information.](https://www.vaggeryd.se/uppleva-och-gora/foreningar-foreningsliv/foreningsbidrag.html) (poäng 170)
 - [Kommunalt aktivitetsstöd till föreningar - Välkommen till Vaggeryds kommuns officiella webbplats! Här hittar du allt du behöver som invånare i Vaggeryds kommun – självservice, e‑tjänster, felanmälan, skola, omsorg och aktuell information.](https://www.vaggeryd.se/uppleva-och-gora/foreningar-foreningsliv/foreningsbidrag/kommunalt-lokalt-aktivitetsstod.html) (poäng 150)
-- [Principer för ansökan utöver ordinarie föreningsbidrag - Välkommen till Vaggeryds kommuns officiella webbplats! Här hittar du allt du behöver som invånare i Vaggeryds kommun – självservice, e‑tjänster, felanmälan, skola, omsorg och aktuell information.](https://www.vaggeryd.se/uppleva-och-gora/foreningar-foreningsliv/foreningsbidrag/principer-for-ansokan-utover-ordinarie-foreningsbidrag.html) (poäng 80)
+- [Kommunalt aktivitetsstöd till föreningar - Välkommen till Vaggeryds kommuns officiella webbplats! Här hittar du allt du behöver som invånare i Vaggeryds kommun – självservice, e‑tjänster, felanmälan, skola, omsorg och aktuell information.](https://www.vaggeryd.se/uppleva-och-gora/foreningar-foreningsliv/foreningsbidrag/kommunalt-lokalt-aktivitetsstod.html.printable) (poäng 150)
 
-### Kommunalt aktivitetsstöd (LOK-stöd)
-
+### Belopp per deltagare/sammankomst
 *   **Belopp per deltagare/sammankomst:** Uppgift saknas
+
+### Belopp per ledare
 *   **Belopp per ledare:** Uppgift saknas
+
+### Grundbidrag
 *   **Grundbidrag:** Uppgift saknas
-*   **Åldersgränser:** Uppgift saknas
-*   **Krav på sammankomst:** Uppgift saknas
-*   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** Uppgift saknas
-*   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** Uppgift saknas
+
+### Åldersgränser
+*   **Idrottsverksamhet:** Personer mellan 7 och 25 år.
+*   **Barn- och ungdomsverksamhet:** Personer mellan 6 och 25 år.
+*   **Funktionsrättsföreningar:** Berättigade att söka kommunalt aktivitetsstöd oavsett ålder.
+
+### Krav på sammankomst
+*   **Min/max antal deltagare:** Minst 3 aktiva deltagare och högst 30 deltagare.
+*   **Minsta längd:** Minst 60 minuter.
+*   **Krav på sammankomst:** Ska innehålla en gemensam samling och avslutning.
+
+### Antal ledare
+*   **Antal ledare:** Minst en ledare som är utsedd av föreningen, ska ha fyllt 13 år och vara medlem i föreningen.
+*   **Ledare per grupp:** Gruppledaren eller biträdande gruppledaren ska vara närvarande under sammankomsten och får inte från bidragssynpunkt vara ledare för flera grupper under samma timma.
+
+### Ansökningsperioder
+*   **Period 1:** 1 januari–30 juni.
+*   **Period 2:** 1 juli–31 december.
+
+### Redovisningssystem
+*   **Redovisningssystem:** Uppgift saknas (Det nämns att redovisningen ska kunna uppvisas i sin helhet på begäran av kultur- och fritidsförvaltningen).
+
+### Sista ansökningsdag
+*   **För period 1:** Senast den 25 augusti (enligt 6 §) eller senast den 28 augusti (enligt 7 §).
+*   **För period 2:** Senast den 25 februari (enligt 6 §) eller senast den 28 februari (enligt 7 §).
 
 ---
 
@@ -10292,16 +10234,17 @@ Källor:
 ## Vallentuna
 
 Webbplats: https://www.vallentuna.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 77 sidor besökta
 
 Källor:
 - [Föreningsbidrag och stöd | Vallentuna kommun](https://www.vallentuna.se/uppleva-och-gora/foreningsliv-och-stod/foreningsbidrag-och-stod) (poäng 160)
-- [07. Godkännande av lokal för hyresbidrag, ansökan från Vallentuna Padelklubb.pdf, sidan 3](https://www.vallentuna.se/download/18.9bdfae119ed438671019220/1782732833137/07.%20Godk%C3%A4nnande%20av%20lokal%20f%C3%B6r%20hyresbidrag,%20ans%C3%B6kan%20fr%C3%A5n%20Vallentuna%20Padelklubb.pdf#page=3) (poäng 70)
-- [08. Godkännande av lokal för hyresbidrag, ansökan från Vallentuna friidrott.pdf, sidan 4](https://www.vallentuna.se/download/18.9bdfae119ed438671018f0a/1782732741687/08.%20Godk%C3%A4nnande%20av%20lokal%20f%C3%B6r%20hyresbidrag,%20ans%C3%B6kan%20fr%C3%A5n%20Vallentuna%20friidrott.pdf#page=4) (poäng 60)
+- [4.4.11 Fritidsnämndens bidragsbelopp.pdf, sidan 1](https://www.vallentuna.se/download/18.63572f8619eeecafce08360/1782478377340/4.4.11%20Fritidsn%C3%A4mndens%20bidragsbelopp.pdf#page=1) (poäng 110)
 
 ### Aktivitetsbidrag (LOK-stöd)
 
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas
+*   **Belopp per deltagare/sammankomst:**
+    *   7-12 år: 5 kr per deltagartillfälle
+    *   13-20 år: 10 kr per deltagartillfälle
 *   **Belopp per ledare:** Uppgift saknas
 *   **Grundbidrag:** Uppgift saknas
 *   **Åldersgränser:** Verksamhet riktad till barn mellan 7 och 20 år.
@@ -10315,7 +10258,7 @@ Källor:
 
 ***
 
-*Observera: Texten nämner även att föreningar kan ansöka om LOK-stöd (statligt lokalt aktivitetsstöd) hos Riksidrottsförbundet, men detta är inte en del av kommunens bidrag.*
+*Observera: Texten innehåller även information om "Hyresbidrag" och "Ledarutbildningsbidrag" som kan vara relaterat till aktiviteter, men de är separata bidragstyper.*
 
 ---
 
@@ -10348,63 +10291,45 @@ Källor:
 ## Vara
 
 Webbplats: http://www.vara.se/  
-Insamlat: 2026-12-23, 26 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
+- [Regler för bildningsnämndens stöd till föreningar och folkbildning - Vara kommun](https://www.vara.se/kommunochpolitik/varorganisationochverksamhet/planerochstyrandedokument/bidrag/reglerforbildningsnamndensstodtillforeningarochfolkbildning.1363.html) (poäng 130)
 - [Regler för bildningsnämndens stöd till föreningar och folkbildning - Vara kommun](https://vara.se/kommunochpolitik/varorganisationochverksamhet/planerochstyrandedokument/bidrag/reglerforbildningsnamndensstodtillforeningarochfolkbildning.1363.html) (poäng 130)
 - [Stöd till föreningslivet - Vara kommun](https://vara.se/upplevaochgora/foreningar/stodtillforeningslivet.832.html) (poäng 130)
 
+Här är en sammanfattning av reglerna för aktivitetsbidrag/LOK-stöd baserat på texten:
+
 ### Aktivitetsstöd för barn och unga
 
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas (Stödet baseras på antalet deltagartillfällen).
+*   **Belopp per deltagare/sammankomst:** Stödet baseras på antalet deltagartillfällen. Det går inte att veta i förväg exakt vad varje förening kommer att få.
 *   **Belopp per ledare:** Uppgift saknas.
 *   **Grundbidrag:** Uppgift saknas.
-*   **Åldersgränser:** 6–25 år.
-*   **Krav på sammankomst:** Maximalt 30 personer per tillfälle.
-*   **Antal ledare:** Varje aktivitet ska ha en utsedd ansvarig person närvarande.
+*   **Åldersgränser:** LOK-stöd följer Riksidrottsförbundets regler, former, ansökningsdatum och åldersintervall (6-25 år).
+*   **Krav på sammankomst:**
+    *   **Min/max antal deltagare:** Maximalt 30 personer per tillfälle.
+    *   **Minsta längd:** Uppgift saknas.
+    *   **Antal ledare:** Varje aktivitet ska ha en utsedd ansvarig person närvarande.
 *   **Ansökningsperioder:**
     *   Vårens aktiviteter: Ansök senast den 25 augusti.
     *   Höstens aktiviteter: Ansök senast den 25 februari.
 *   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:** Våren: 25 augusti; Hösten: 25 februari.
+*   **Sista ansökningsdag:** Varierar beroende på period (25 augusti för vår, 25 februari för höst).
 
 ### Samlingslokalstöd
 
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas (Baseras på ett system med koefficienter baserat på bokningar).
+*   **Belopp per deltagare/sammankomst:** Stödet beräknas efter ett system med koefficienter baserat på antalet bokningar (egna och externa). Det går inte att veta i förväg exakt vad varje förening kommer att få.
 *   **Belopp per ledare:** Uppgift saknas.
 *   **Grundbidrag:** Uppgift saknas.
 *   **Åldersgränser:** Uppgift saknas.
-*   **Krav på sammankomst:** Samlingslokalen ska vara externt uthyrd minst 10 gånger under ett verksamhetsår.
-*   **Antal ledare:** Uppgift saknas.
+*   **Krav på sammankomst:**
+    *   **Min/max antal deltagare:** Uppgift saknas.
+    *   **Minsta längd:** Uppgift saknas.
+    *   **Antal ledare:** Uppgift saknas.
 *   **Ansökningsperioder:**
-    *   Ansök senast den 31 mars.
+    *   Ansökan ska lämnas senast den 31 mars.
 *   **Redovisningssystem:** Uppgift saknas.
 *   **Sista ansökningsdag:** 31 mars.
-
-### Arrangemangsstöd
-
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas (Baseras på en bedömning av angelägenhetsgrad, kvalitet och kostnader).
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas.
-*   **Åldersgränser:** Uppgift saknas.
-*   **Krav på sammankomst:** Uppgift saknas.
-*   **Antal ledare:** En ansvarig person ska vara närvarande vid arrangemanget.
-*   **Ansökningsperioder:**
-    *   Vid ansökan om belopp över 5 000 kr: Senast 1 månad före arrangemangets genomförande.
-*   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:** Ingen specifik sista ansökningsdag anges, men ansökan måste lämnas in innan arrangemanget är genomfört.
-
-### Upprustningsstöd
-
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas (Stödet beviljas upp till 40 procent av materialkostnaderna).
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Uppgift saknas.
-*   **Åldersgränser:** Uppgift saknas.
-*   **Krav på sammankomst:** Uppgift saknas.
-*   **Antal ledare:** Uppgift saknas.
-*   **Ansökningsperioder:** Senast 1 oktober.
-*   **Redovisningssystem:** Uppgift saknas.
-*   **Sista ansökningsdag:** 1 oktober.
 
 ---
 
@@ -10456,7 +10381,7 @@ Källor:
 ## Vaxholm
 
 Webbplats: http://www.vaxholm.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [Riktlinjer för bidragsgivning TFK 2025-66.048.pdf, sidan 5](https://www.vaxholm.se/download/18.66feee0c199c8d6f1fc22a73/1760425802936/Riktlinjer%20f%C3%B6r%20bidragsgivning%20TFK%202025-66.048.pdf#page=5) (poäng 90)
@@ -10465,46 +10390,50 @@ Källor:
 
 ### Aktivitetsbidrag
 
-**Bidragsstruktur**
-*   **Fast del:** Utgör ett grundbidrag per sammankomst.
-*   **Rörlig del:** Utgör en deltagarpeng per sammankomst.
-*   Beloppen fastställs årligen av nämnden för Teknik, Fritid och Kultur.
+**Belopp per deltagare/sammankomst:**
+*   **Fast del (grundbidrag):** Belopp fastställs årligen av nämnden för Teknik, Fritid och Kultur.
+*   **Rörlig del (deltagarpeng):** Belopp fastställs årligen av nämnden för Teknik, Fritid och Kultur.
+*   *Belopp per ålder och kön:* Uppgift saknas.
 
-**Krav på deltagare/sammankomst**
-*   **Minsta antal deltagare:** Sammankomsten ska ha minst fem (5) deltagare utöver ledaren.
-*   **Minsta antal deltagare (total):** Minst 6 deltagare (5 + 1 ledare).
-*   **Minsta varaktighet:** Minst sextio (60) minuter.
-*   **Åldersgränser (bidragsberättigad medlem):** Barn och ungdomar mellan 7 – 20 år.
-*   **Ledarkrav:** Ledaren ska vara utsedd av föreningen samt vara lägst 13 år.
-*   **Antal ledare:** Minst en ledare.
-*   **Antal sammankomster (min):** Föreningen ska redovisa minst tio (10) sammankomster för de bidragsberättigade medlemmarna under ansökningsperioden.
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas (Belopp fastställs årligen).
-*   **Belopp per ledare:** Uppgift saknas.
-*   **Grundbidrag:** Fast del utgör ett grundbidrag per sammankomst.
-*   **Belopp per deltagare/sammankomst (per ålder och kön):** Uppgift saknas.
+**Belopp per ledare:**
+*   Uppgift saknas.
 
-**Ansökningsprocess och tidsramar**
-*   **Ansökningsperioder:**
-    *   **Vårtermin:**
-        *   Aktivitetsredovisningen ska vara registrerad i kommunens boknings- och bidragssystem/Riksidrottsförbundet senast 25 augusti samma år.
-        *   Ansökan ska göras senast 30 augusti samma år.
-    *   **Hösttermin:**
-        *   Aktivitetsredovisningen ska vara registrerad i kommunens boknings- och bidragssystem/Riksidrottsförbundet senast 25 februari efterföljande år.
-        *   Ansökan ska göras senast 28 februari efterföljande år.
-*   **Ansökningskrav:**
-    *   Bidraget utbetalas två gånger per år för vår- och hösttermin.
-    *   Ansökan ska vara komplett och inkomma i tid.
-*   **Redovisningssystem:**
-    *   Närvarorapportering ska ske i kommunens boknings- och bidragssystem alternativt via Riksidrottsförbundets system.
-    *   Bidraget söks digitalt via kommunens boknings- och bidragssystem.
-*   **Sista ansökningsdag:** Varierar beroende på termin (se ovan).
+**Grundbidrag:**
+*   Bidraget består av en fast del (grundbidrag per sammankomst) och en rörlig del (deltagarpeng per sammankomst).
+
+**Åldersgränser:**
+*   **Bidragsberättigad medlem:** Måste tillhöra den prioriterade målgruppen barn och ungdomar mellan 7 – 20 år.
+*   **Ledare:** Ska vara lägst 13 år.
+
+**Krav på sammankomst:**
+*   **Varaktighet:** Minst sextio (60) minuter.
+*   **Deltagare:** Ska vara ledarledd och ha minst fem (5) deltagare utöver ledaren.
+*   **Antal ledare:** Minst en ledare (ska vara utsedd av föreningen).
+*   **Antal sammankomster (redovisning):** Föreningen ska redovisa minst tio (10) sammankomster för de bidragsberättigade medlemmarna under ansökningsperioden.
+*   **Bidrag per dag/grupp:** Bidrag beviljas endast en gång per dag och grupp.
+
+**Ansökningsperioder:**
+*   **Vårtermin:**
+    *   Aktivitetsredovisningen ska vara registrerad senast 25 augusti samma år.
+    *   Ansökan ska göras senast 30 augusti samma år.
+*   **Hösttermin:**
+    *   Aktivitetsredovisningen ska vara registrerad senast 25 februari efterföljande år.
+    *   Ansökan ska göras senast 28 februari efterföljande år.
+
+**Redovisningssystem:**
+*   Närvarorapportering ska ske i kommunens boknings- och bidragssystem alternativt via Riksidrottsförbundets system.
+*   Ansökan sker i kommunens boknings- och bidragssystem.
+
+**Sista ansökningsdag:**
+*   **Vårtermin:** Senast 30 augusti samma år.
+*   **Hösttermin:** Senast 28 februari efterföljande år.
 
 ---
 
 ## Vellinge
 
 Webbplats: http://www.vellinge.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 
@@ -10539,39 +10468,65 @@ Källor:
 ## Vilhelmina
 
 Webbplats: http://www.vilhelmina.se/  
-Insamlat: 2026-12-23, 16 sidor besökta
+Insamlat: 2026-12-24, 31 sidor besökta
 
-_Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
+Källor:
+- [Tjänster - Vilhelmina kommun](https://sjalvservice.vilhelmina.se/oversikt#category-5) (poäng 160)
+- [Ansökan om kommunalt lokalt aktivitetsstöd - Vilhelmina kommun](https://sjalvservice.vilhelmina.se/oversikt/overview/286) (poäng 138)
+
+### Aktivitetsbidrag/LOK-stöd (Lokalt Aktivitetsstöd)
+
+*   **Målgrupp:** Föreningar som bedriver verksamhet med deltagande barn och ungdomar i åldern 7–25 år, samt personer med funktionsvariationer även över 25 år i Vilhelmina Kommun, och som är registrerade i Vilhelmina kommuns föreningsregister. Gäller den som under året fyller 7 år, liksom den som under året fyller 25 år.
+*   **Belopp per deltagare/sammankomst:** 50 kr per sammankomst.
+*   **Belopp per ledare:** Uppgift saknas.
+*   **Grundbidrag:** Uppgift saknas.
+*   **Åldersgränser:** 7–25 år (inkluderar de som under året fyller 7 år och 25 år).
+*   **Krav på sammankomst:** Uppgift saknas (Stödet är baserat på ett belopp per sammankomst).
+*   **Antal ledare:** Uppgift saknas.
+*   **Ansökningsperioder:**
+    *   Höstterminen (ht): Senast 25 februari.
+    *   Vårterminen (vt): Senast 25 augusti.
+*   **Redovisningssystem:** Uppgift saknas.
+*   **Sista ansökningsdag:** 25 februari (för ht) och 25 augusti (för vt).
 
 ---
 
 ## Vimmerby
 
 Webbplats: http://www.vimmerby.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 66 sidor besökta
 
 Källor:
-- [Närvarokort kommunalt LOK-stöd .pdf, sidan 1](https://www.vimmerby.se/download/18.5fc07afd1885167231521f35/1645452510489/N%C3%A4rvarokort%20kommunalt%20LOK-st%C3%B6d%20.pdf#page=1) (poäng 55)
+- [Regler för stöd till föreningar och studieförbund - reviderat 2025-11-17.pdf, sidan 11](https://www.vimmerby.se/download/18.5c8f2aab19ad870bb4667fd/1764843283310/Regler%20f%C3%B6r%20st%C3%B6d%20till%20f%C3%B6reningar%20och%20studief%C3%B6rbund%20-%20reviderat%202025-11-17.pdf#page=11) (poäng 170)
+- [Vimmerby kommuns regler för stöd till föreningar och studieförbund.pdf, sidan 11](https://www.vimmerby.se/download/18.5fc07afd18851672315266c6/1613654131557/Vimmerby%20kommuns%20regler%20f%C3%B6r%20st%C3%B6d%20till%20f%C3%B6reningar%20och%20studief%C3%B6rbund.pdf#page=11) (poäng 146)
+- [Summor och insatspunkter 2026 - för stöd till föreningar och studieförbund.pdf, sidan 3](https://www.vimmerby.se/download/18.5c8f2aab19ad870bb4667fe/1764843312203/Summor%20och%20insatspunkter%202026%20-%20f%C3%B6r%20st%C3%B6d%20till%20f%C3%B6reningar%20och%20studief%C3%B6rbund.pdf#page=3) (poäng 90)
 
-### Aktivitetsbidrag/LOK-stöd
+### Lokalt aktivitetsstöd
 
-*   **Belopp per deltagare/sammankomst:**
-    *   Över 20 år flickor, ålder: Uppgift saknas
-    *   Över 20 år pojkar, ålder: Uppgift saknas
-    *   7-12 flickor, ålder: Uppgift saknas
-    *   7-12 pojkar, ålder: Uppgift saknas
-    *   13-16 flickor, ålder: Uppgift saknas
-    *   13-16 pojkar, ålder: Uppgift saknas
-    *   17-20 flickor, ålder: Uppgift saknas
-    *   17-20 pojkar, ålder: Uppgift saknas
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Uppgift saknas
-*   **Åldersgränser:** 7-12, 13-16, 17-20 (för både flickor och pojkar)
-*   **Krav på sammankomst:** Uppgift saknas
-*   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** Uppgift saknas
-*   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** Uppgift saknas
+*   **Syfte:** Stödet har till syfte att underlätta för föreningar som har aktiviteter som riktas till barn och unga.
+*   **Stödberättigade föreningstyper:** Idrott- och fritid, kultur samt idé- och intresseföreningar.
+*   **Åldersgränser:**
+    *   Vimmerby kommun har 7-25 år som stödberättigad ålder.
+    *   För deltagare med funktionsnedsättning finns ingen övre åldersgräns.
+*   **Belopp per sammankomst:**
+    *   Aktuell summa per sammankomst beslutas politiskt i kommunens budget varje år. (I ett annat dokument nämns: 53 kr / sammankomst).
+*   **Belopp per deltagare/ledare:** Uppgift saknas.
+*   **Grundbidrag:** Stödet utgår med en summa för varje sammankomst.
+*   **Krav på sammankomst:**
+    *   Minst 60 min.
+    *   Minst 3 deltagare i åldern 7-25 år.
+    *   Stödet utgår enbart en gång per dag, per deltagare och grupp.
+*   **Antal ledare:** Aktiviteten skall vara ledarledd.
+*   **Ansökningsperioder:**
+    *   1 januari - 30 juni
+    *   1 juli - 31 december
+*   **Ansökningsdatum:**
+    *   För perioden 1 januari - 30 juni: Senast 25 augusti.
+    *   För perioden 1 juli - 31 december: Senast 25 februari.
+*   **Redovisningssystem:** Närvarokort skall föras vid varje sammankomst och ska förvaras av föreningen i 4 år. Närvarokort ska på begäran kunna redovisas.
+*   **Andra krav:**
+    *   Kommersiella arrangemang och studiecirklar är inte stödberättigade.
+    *   Föreningar som är anslutna till RF/SISU ansöker och handhar sina närvarokort via Idrottonline.
 
 ---
 
@@ -10608,13 +10563,36 @@ Källor:
 ## Vingåker
 
 Webbplats: http://www.vingaker.se/  
-Insamlat: 2026-12-23, 56 sidor besökta
+Insamlat: 2026-12-24, 146 sidor besökta
 
 Källor:
 - [Flik 9.4 Regler för föreningsbidrag som hanteras av kommunstyrelsen.pdf, sidan 7](https://vingaker.se/download/18.2a5f6dca19d9a7a7d1d1719d/1777447360688/Flik%209.4%20Regler%20f%C3%B6r%20f%C3%B6reningsbidrag%20som%20hanteras%20av%20kommunstyrelsen.pdf#page=7) (poäng 148)
 - [Närvarokort Aktivitetsbidrag RF och Vingåkers kommun.pdf, sidan 1](https://vingaker.se/download/18.5b7a62d6192bd21b962e435/1731504594382/N%C3%A4rvarokort%20Aktivitetsbidrag%20RF%20och%20Ving%C3%A5kers%20kommun.pdf#page=1) (poäng 60)
 
-Ingen information om aktivitetsbidrag hittades.
+### Statligt lokalt aktivitetsstöd (LOK-stöd)
+
+*   **Åldersgruppen:** 7–25 år.
+*   **Stödets grund:** Baseras på ledarledda sammankomster.
+*   **Belopp per deltagare/sammankomst:**
+    *   7–9 år: Första och andra tillfället ger 3xZ, tredje tillfället ger 2xZ.
+    *   10–25 år: Första och andra tillfället ger 3xZ, tredje tillfället ger 2xZ, fjärde och femte tillfället ger Z.
+    *   Funktionsnedsatta 26 år och äldre: Samma som för deltagare 10–25 år.
+*   **Belopp per ledare:** För ledare 13–25 år gäller samma som för deltagare 10-25 år.
+*   **Grundbidrag:** Uppgift saknas (Beloppen X, Y och Z fastställs av RS årligen i samband med beslut om budget).
+*   **Åldersgränser:** 7–25 år (för deltagare).
+*   **Krav på sammankomst:** Uppgift saknas (Det finns en tabell för "Deltagartillfällen" men inga specifika min/max krav på antal deltagare eller minsta längd anges i texten).
+*   **Antal ledare:** Uppgift saknas.
+*   **Ansökningsperioder:**
+    *   Period 1: 1 januari–30 juni.
+    *   Period 2: 1 juli–31 december.
+*   **Redovisningssystem:** RF i idrottens verksamhetsredovisningssystem.
+*   **Sista ansökningsdag:**
+    *   För period 1 (1 januari–30 juni): 25 augusti (enligt en källa) eller 31 december (när möjligheten stänger, enligt en annan källa).
+    *   För period 2 (1 juli–31 december): 25 februari (enligt en källa) eller 30 juni (när möjligheten stänger, enligt en annan källa).
+
+***
+
+*Observera: Texten innehåller flera olika uppsättningar regler och datum från olika källor/år. Informationen ovan sammanfattar de specifika punkterna som hittades i relation till LOK-stöd.*
 
 ---
 
@@ -10648,60 +10626,51 @@ Källor:
 ## Vänersborg
 
 Webbplats: http://www.vanersborg.se/  
-Insamlat: 2026-12-23, 39 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [Kultur- och fritidsföreningar | Vänersborgs kommun](https://vanersborg.se/uppleva-och-gora/foreningar-och-foreningsliv/stod-och-bidrag/kultur--och-fritidsforeningar) (poäng 105)
-- [Kultur- och fritidsföreningar | Vänersborgs kommun](https://vanersborg.se/uppleva-och-gora/foreningar-och-foreningsliv/stod-och-bidrag/kultur--och-fritidsforeningar?open.12_245727411865cddb0a212d3e=true) (poäng 105)
 - [Riktlinje för föreningsbidrag inom kultur- och fritidsnämndens verksamhetsområde antagten 2025-05-20.pdf, sidan 13](https://vanersborg.se/download/18.63cb04eb197a2053a89b3daa/1751518201295/Riktlinje%20f%C3%B6r%20f%C3%B6reningsbidrag%20inom%20kultur-%20och%20fritidsn%C3%A4mndens%20verksamhetsomr%C3%A5de%20antagten%202025-05-20.pdf#page=13) (poäng 85)
+- [Riktlinje för föreningsbidrag inom kultur- och fritidsnämndens verksamhetsområde antagen 2025-05-20, rev. 2026-07-21.pdf, sidan 13](https://vanersborg.se/download/18.34bcaa9c1a0d7c6965e6c3/1790327786149/Riktlinje%20f%C3%B6r%20f%C3%B6reningsbidrag%20inom%20kultur-%20och%20fritidsn%C3%A4mndens%20verksamhetsomr%C3%A5de%20antagen%202025-05-20,%20rev.%202026-07-21.pdf#page=13) (poäng 85)
 
 ### Kommunalt aktivitetsstöd
 
 **Syfte:**
 Att främja aktivitet inom föreningslivet.
 
-**Bidragsberättigade föreningar:**
-* Ideella föreningar som är medlemmar i ett specialidrottsförbund anslutet till Riksidrottsförbundet.
-* Föreningar som tillhör ett idrottsförbund med ett av Riksidrottsstyrelsen godkänt samarbetsavtal med ett specialidrottsförbund.
-* Andra ideella föreningar (ej idrottsföreningar) som uppfyller de fastställda kriterierna.
-
-**Belopp per deltagare/sammankomst:**
-* Beloppet utgår för maximalt 30 deltagare per sammankomst.
-* Beloppet utbetalas endast en gång per dag och grupp oavsett aktivitetens längd.
-* Beloppets totala storlek utgår från kommunens ekonomi och till verksamheten avsatt budget.
+**Bidrag per deltagare/sammankomst:**
+*   **Belopp:** Uppgift saknas (Bidraget utgår för maximalt 30 deltagare per sammankomst, men ett specifikt belopp per deltagare/sammankomst anges inte).
+*   **Ålder/Kön:** Bidraget ges för antal aktiva medlemmar 6–20 år. Verksamhet riktad till personer med funktionsnedsättning undantas krav på övre åldersgräns.
 
 **Belopp per ledare:**
-* Ledaren ska vara närvarande under sammankomsten.
-* I de fall ledaren är i bidragsberättigad ålder får denne också räknas som deltagare.
+*   **Belopp:** Uppgift saknas (Ledaren ska vara närvarande, men ett specifikt belopp per ledare anges inte).
 
 **Grundbidrag:**
-* Uppgift saknas (Detta avsnitt beskriver aktivitetsstöd, inte grundbidragets belopp).
+*   **Belopp:** Uppgift saknas (Detta är ett separat bidrag).
 
 **Åldersgränser:**
-* För bidraget ges det för antal aktiva medlemmar 6–20 år.
-* Verksamhet som riktar sig till personer med funktionsnedsättning undantas kriterier om en övre åldersgräns.
+*   **Deltagare:** 6–20 år (med undantag för personer med funktionsnedsättning).
+*   **Ledare:** Om ledaren är i bidragsberättigad ålder får denne räknas som deltagare.
 
 **Krav på sammankomst:**
-* **Minsta antal deltagare:** Minst tre deltagande medlemmar i åldern 6–20 år (med undantag för personer med funktionsnedsättning).
-* **Minsta längd:** Minst 60 minuter.
-* **Krav på planering:** Ska vara beslutad och planerad av styrelse, sektion, medlemsmöte eller motsvarande.
-* **Krav på genomförande:** Ska genomföras av den lokala föreningen.
+*   **Min/Max antal deltagare:** Minst tre deltagande medlemmar i åldern 6–20 år (med undantag för personer med funktionsnedsättning).
+*   **Minsta längd:** Minst 60 minuter.
+*   **Krav:** Ska vara ledarledd, beslutad och planerad av styrelse, sektion, medlemsmöte eller motsvarande, och genomföras av den lokala föreningen.
 
 **Antal ledare:**
-* Gruppledaren eller biträdande gruppledaren ska vara närvarande under sammankomsten.
-* Uppgiften saknas (Det specificeras att samma person inte får vara ledare för flera grupper under samma timma).
+*   **Krav:** Gruppledaren eller biträdande gruppledaren ska vara närvarande.
 
 **Ansökningsperioder:**
-* För sammankomster genomförda under våren (1/1–30/6): Sista ansökningsdag är 25 augusti.
-* För sammankomster genomförda under hösten (1/7–31/12): Sista ansökningsdag är 25 februari nästkommande år.
+*   **För första halvåret (1/1–30/6):** Ansökan kan göras två gånger per år.
+*   **För andra halvåret (1/7–31/12):** Ansökan kan göras två gånger per år.
 
 **Redovisningssystem:**
-* Idrottsföreningar rapporterar och ansöker digitalt i Riksidrottsförbundets system IdrottOnline.
-* Övriga föreningar laddar ner och fyller i närvarokort och ansökan görs via formulär i föreningregistret.
+*   **Idrottsföreningar:** Rapporterar och ansöker digitalt i Riksidrottsförbundets system IdrottOnline.
+*   **Övriga föreningar:** Fyller i närvarokort (nedladdningsbart PDF) och ansökan görs via formulär i föreningregistret.
 
 **Sista ansökningsdag:**
-* För våren: 25 augusti.
-* För hösten: 25 februari.
+*   **För första halvåret:** Senast 25 augusti innevarande år.
+*   **För andra halvåret:** Senast 25 februari nästkommande år.
 
 ---
 
@@ -10737,55 +10706,50 @@ Källor:
 ## Värmdö
 
 Webbplats: http://www.varmdo.se/  
-Insamlat: 2026-12-23, 33 sidor besökta
+Insamlat: 2026-12-24, 78 sidor besökta
 
 Källor:
 - [Kultur och fritidsnämndens riktlinjer föreningsbidrag.PDF, sidan 26](https://www.varmdo.se/download/18.787c0ce019b2c05262e1294/1768378508335/Kultur%20och%20fritidsna%CC%88mndens%20riktlinjer%20fo%CC%88reningsbidrag.PDF#page=26) (poäng 120)
 - [Föreningsbidrag - Värmdö kommun](https://www.varmdo.se/upplevaochgora/forening/foreningsbidrag.4.18c983316e0536cb1880dd7.html) (poäng 100)
+- [Riktlinjer för tidsfördelning 2021 beslutad.pdf, sidan 4](https://www.varmdo.se/download/18.727df2bc17ce4b6de275ec5b/1642515797374/Riktlinjer%20f%C3%B6r%20tidsf%C3%B6rdelning%202021%20beslutad.pdf#page=4) (poäng 55)
+
+Här är sammanfattningen av reglerna för aktivitetsbidraget, baserat på den angivna källan:
 
 ### Aktivitetsbidrag till idrottsföreningars barn- och ungdomsverksamhet
 
-**Syfte:**
-Att ge möjligheter för idrottsföreningar att bedriva barn- och ungdomsaktiviteter och verksamhet för funktionsnedsatta.
+**Syfte**
+Syftet med aktivitetsbidraget är att ge möjligheter för idrottsföreningar att bedriva barn- och ungdomsaktiviteter och verksamhet för funktionsnedsatta.
 
-**Bidragsberättigade deltagare:**
-*   Betalande medlemmar i föreningen i åldern 7–19 år, folkbokförda i Värmdö kommun.
-*   Deltagare med funktionsnedsättning är bidragsberättigade oavsett ålder men i övrigt samma särskilda villkor som barn och ungdomar.
+**Bidragsberättigade deltagare**
+*   **Ålder/Kön:** Betalande medlemmar i föreningen i åldern 7–19 år, folkbokförda i Värmdö kommun.
+*   **Funktionsnedsättning:** Deltagare med funktionsnedsättning är bidragsberättigade oavsett ålder men i övrigt samma särskilda villkor som barn och ungdomar.
 
-**Krav på sammankomst:**
-*   Minst 3 deltagare plus ledare/tränare.
-*   Aktiviteten ska vara ledarledd.
-*   Aktiviteten ska pågå minst 60 minuter.
-*   Måste innehålla gemensam samling och avslutning.
+**Krav på sammankomst**
+*   **Min/Max antal deltagare:** Minst tre deltagare plus ledare/tränare.
+*   **Längd:** Minst 60 minuter.
+*   **Krav:** Aktiviteten ska vara ledarledd och innehålla gemensam samling och avslutning.
+*   **Redovisning:** Vid varje sammankomst ska närvaro på deltagare och ledare redovisas. Redovisningen ska göras digitalt på närvarokort via närvarorapporteringssystem. Korten ska sparas i fyra år och på begäran insändas till Värmdö kommun.
+*   **Belopp per deltagare/sammankomst:** Beloppet utgörs av ett i förväg fastställt belopp per deltagare och sammankomst. Kultur- och fritidsnämnden beslutar årligen om hur stort bidragsbeloppet är per sammankomst och per deltagare.
+*   **Belopp per ledare:** Uppgift saknas.
+*   **Grundbidrag:** Uppgift saknas.
+*   **Antal ledare:** Uppgift saknas (Kravet är att aktiviteten ska vara ledarledd).
+*   **Belopp per deltagartillfälle:** Om en förening har en sammankomst med 10 deltagare registreras 10 deltagartillfällen.
+*   **Belopp per deltagare/sammankomst (specifikt):** Uppgift saknas (Beloppet fastställs årligen av nämnden).
 
-**Belopp per deltagare/sammankomst:**
-*   Beloppet utgörs av ett i förväg fastställt belopp per deltagare och sammankomst. Kultur- och fritidsnämnden beslutar årligen om hur stort bidragsbeloppet är per sammankomst och per deltagare. (Exakta belopp saknas).
+**Exkluderingar**
+Bidrag utgår inte till:
+*   Lärgrupper (före detta studiecirklar)
+*   Entrébelagda tävlingar
+*   Kommersiella arrangemang
 
-**Belopp per ledare:**
-*   Uppgift saknas.
+**Ansökningsperioder**
+*   **Vårterminen (1 jan-30 jun):** Ansökan ska inkomma senast den 25 augusti.
+*   **Höstterminen (1 jul-31 dec):** Ansökan ska inkomma senast den 25 februari.
 
-**Grundbidrag:**
-*   Uppgift saknas.
+**Redovisningssystem**
+*   Digitalt på närvarokort via närvarorapporteringssystem.
 
-**Åldersgränser:**
-*   Huvudsakligen 7–19 år för betalande medlemmar.
-*   Funktionsnedsättning: Oavsett ålder.
-
-**Antal deltagare (min/max):**
-*   Minst 3 deltagare plus ledare/tränare.
-
-**Antal ledare:**
-*   Minst 1 ledare/tränare.
-
-**Ansökningsperioder:**
-*   För vårterminen (1 jan-30 jun): Senast den 25 augusti.
-*   För höstterminen (1 jul-31 dec): Senast den 25 februari.
-
-**Redovisningssystem:**
-*   Redovisningen ska göras digitalt på närvarokort via närvarorapporteringssystem.
-*   Korten ska sparas i fyra år och på begäran insändas till Värmdö kommun.
-
-**Sista ansökningsdag:**
+**Sista ansökningsdag**
 *   Vårterminen: 25 augusti.
 *   Höstterminen: 25 februari.
 
@@ -10794,7 +10758,7 @@ Att ge möjligheter för idrottsföreningar att bedriva barn- och ungdomsaktivit
 ## Värnamo
 
 Webbplats: http://www.varnamo.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 150 sidor besökta
 
 Källor:
 - [807360f7-9a5a-44b3-b721-301fdaf03508, sidan 6](https://evodokweb2.varnamo.se/api/download/fa27ac79-b21c-443e-b556-c50598c273ec/807360f7-9a5a-44b3-b721-301fdaf03508#page=6) (poäng 100)
@@ -10808,7 +10772,7 @@ Ingen information om aktivitetsbidrag hittades.
 ## Västervik
 
 Webbplats: http://www.vastervik.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 150 sidor besökta
 
 Källor:
 - [Stöd, bidrag och stipendier - Västerviks kommun](https://www.vastervik.se/Uppleva-och-gora/Foreningar-foreningsliv/stod-bidrag-och-stipendier/) (poäng 135)
@@ -10816,21 +10780,19 @@ Källor:
 
 ### Lokalt aktivitetsstöd från kommunen för åldrarna 3 till 25 år
 
-*   **Målgrupp:** Idrotts- och övriga föreningar verksamma i Västerviks kommun som bedriver verksamhet för barn- och ungdomar.
-*   **Särskilt lokalstöd för idrotts och fritidsföreningar:** Stödet utbetalas normalt till föreningar som inte äger egen lokal och som inte kan hyra subventionerade kommunala lokaler.
-*   **Särskilt lokalstöd för kulturföreningar:** Stödet utbetalas normalt till föreningar som inte äger egen lokal och som inte kan hyra subventionerade kommunala lokaler.
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas
+*   **Belopp per ledare:** Uppgift saknas
+*   **Grundbidrag:** Uppgift saknas
+*   **Åldersgränser:** 3 till 25 år
+*   **Krav på sammankomst:** Uppgift saknas
+*   **Antal ledare:** Uppgift saknas
+*   **Ansökningsperioder:** Uppgift saknas
+*   **Redovisningssystem:** Uppgift saknas
+*   **Sista ansökningsdag:** Uppgift saknas
 
-**Information som saknas:**
+***
 
-*   Belopp per deltagare/sammankomst (per ålder och kön): Uppgift saknas
-*   Belopp per ledare: Uppgift saknas
-*   Grundbidrag: Uppgift saknas
-*   Åldersgränser: 3 till 25 år
-*   Krav på sammankomst (min/max antal deltagare, minsta längd): Uppgift saknas
-*   Antal ledare: Uppgift saknas
-*   Ansökningsperioder: Uppgift saknas
-*   Redovisningssystem: Uppgift saknas
-*   Sista ansökningsdag: Uppgift saknas
+*Observera: Texten hänvisar till en "Riktlinje för lokalt aktivitetsstöd till föreningar med barn- och ungdomsverksamhet i Västerviks kommun" som innehåller detaljerad information, men dessa detaljer framgår inte av den tillhandahållna texten.*
 
 ---
 
@@ -11062,7 +11024,7 @@ Källor:
 ## Ånge
 
 Webbplats: http://www.ange.se/  
-Insamlat: 2026-12-23, 6 sidor besökta
+Insamlat: 2026-12-24, 6 sidor besökta
 
 _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 
@@ -11346,62 +11308,30 @@ Källor:
 ## Älvdalen
 
 Webbplats: http://www.alvdalen.se/  
-Insamlat: 2026-12-23, 40 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [Statligt Lokalt aktivitetsstöd för idrottsföreningar. - Älvdalens kommun](https://www.alvdalen.se/arkiv/nyhetsarkiv/nyheter/2019-08-19-statligt-lokalt-aktivitetsstod-for-idrottsforeningar..html) (poäng 168)
 - [Bidrag, stöd och sponsring - Älvdalens kommun](https://www.alvdalen.se/uppleva-och-gora/foreningar/bidrag-stod-och-sponsring.html) (poäng 108)
 
-### Föreningsstöd
+### Statligt Lokalt aktivitetsstöd (LOK-stöd)
+
 *   **Belopp per deltagare/sammankomst:** Uppgift saknas
 *   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Föreningsstöd är ett stöd som alla ideella föreningar kan söka för det kommande året.
-*   **Åldersgränser:** Uppgift saknas
+*   **Grundbidrag:** Uppgift saknas
+*   **Åldersgränser:** 7–25 år
 *   **Krav på sammankomst:** Uppgift saknas
 *   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** Mellan 30 augusti - 1 oktober.
+*   **Ansökningsperioder:** Uppgift saknas (Det hänvisas till Riksidrottsförbundets webbsida för mer information.)
 *   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** 1 oktober (för ansökan om skötsel och underhåll av egna anläggningar). För Föreningsstöd: 1 oktober.
-
-### Särskilt bidrag
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Kan sökas för nystartad verksamhet, projekt, inventarier eller speciella aktiviteter.
-*   **Åldersgränser:** Uppgift saknas
-*   **Krav på sammankomst:** Uppgift saknas
-*   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** Kan skickas in när som helst under året.
-*   **Redovisningssystem:** Redovisning ska skickas in senast 30 dagar efter att projektet är avslutat.
-*   **Sista ansökningsdag:** Uppgift saknas
-
-### Förlusttäckningsbidrag/Arrangemangsstöd
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Riktar sig till ideella föreningar som ordnar kulturarrangemang med professionella kulturaktörer.
-*   **Åldersgränser:** Uppgift saknas
-*   **Krav på sammankomst:** Uppgift saknas
-*   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** Kan skickas in när som helst under året, men ansökan ska skickas in innan arrangemanget har skett.
-*   **Redovisningssystem:** Redovisning ska skickas in senast 30 dagar efter att arrangemanget är avslutat.
-*   **Sista ansökningsdag:** Uppgift saknas
-
-### Statligt LOK-stöd
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Stöd för idrottsföreningar som bedriver verksamhet för deltagare i åldern 7–25 år.
-*   **Åldersgränser:** 7–25 år.
-*   **Krav på sammankomst:** Uppgift saknas
-*   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** Uppgift saknas (Exempel från 2019: senast 25 augusti 2019 för aktiviteter under våren 2019).
-*   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** Uppgift saknas (Endast ett historiskt datum nämns).
+*   **Sista ansökningsdag:** Uppgift saknas (Det hänvisas till Riksidrottsförbundets webbsida för mer information.)
 
 ---
 
 ## Älvkarleby
 
 Webbplats: http://www.alvkarleby.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 
@@ -11560,16 +11490,20 @@ Att främja ett rikt utbud av kultur-, idrotts- och fritidsaktiviteter i Ängelh
 ## Öckerö
 
 Webbplats: http://www.ockero.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 150 sidor besökta
 
-_Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
+Källor:
+- [LOKAL AKTIVITETSKATALOG uppdaterad 20261218.pdf, sidan 11](https://www.ockero.se/download/18.1b8f5ec21a230f5301fbdb49/1797602367154/LOKAL%20AKTIVITETSKATALOG%20uppdaterad%2020261218.pdf#page=11) (poäng 40)
+- [Bassängen på Hedens by | Öckerö](https://www.ockero.se/fritid-och-kultur/idrott-motion-och-friluftsliv/idrottsanlaggningar/bassangen-pa-hedens-by) (poäng 40)
+
+Ingen information om aktivitetsbidrag hittades.
 
 ---
 
 ## Ödeshög
 
 Webbplats: http://www.odeshog.se/  
-Insamlat: 2026-12-23, 11 sidor besökta
+Insamlat: 2026-12-24, 10 sidor besökta
 
 Källor:
 - [Bidrag, stöd, stipendier - Ödeshögs kommun](https://www.odeshog.se/upplevaochgora/foreningarforeningsliv/bidragstodstipendier.4.78ae827d1605526e94b6179c.html) (poäng 90)
@@ -11619,13 +11553,14 @@ Källor:
 ## Örkelljunga
 
 Webbplats: http://www.orkelljunga.se/  
-Insamlat: 2026-12-23, 56 sidor besökta
+Insamlat: 2026-12-24, 150 sidor besökta
 
 Källor:
 - [Föreningsadministratörer - Örkelljunga](https://www.orkelljunga.se/16/uppleva-och-gora/fritid-och-foreningar/aktivitetskort-pa-natet/manual-och-video/foreningsadministratorer.html) (poäng 105)
 - [Regler för föreningsstöd 2025.pdf, sidan 4](https://www.orkelljunga.se/download/18.1526584f195b2462c74fed1/1743407684358/Regler%20f%C3%B6r%20f%C3%B6reningsst%C3%B6d%202025.pdf#page=4) (poäng 60)
+- [Lilla lunchhörnan - Örkelljunga](https://www.orkelljunga.se/16/omsorg-och-stod/lilla-lunchhornan.html) (poäng 40)
 
-### Aktivitetsbidrag (Lokalt Aktivitetsstöd)
+### Aktivitetsbidrag
 
 *   **Belopp per deltagare/sammankomst:** Uppgift saknas
 *   **Belopp per ledare:** Uppgift saknas
@@ -11635,50 +11570,50 @@ Källor:
     *   Sammankomst: Minst 5 medlemmar med funktionsnedsättning oavsett ålder.
     *   Sammankomst: Minst 5 medlemmar där majoriteten har pension eller förtidspension.
 *   **Krav på sammankomst:**
-    *   Minst 5 medlemmar (majoriteten i viss åldersgrupp eller med funktionsnedsättning/pension).
+    *   Minst 5 medlemmar (majoriteten i åldersgruppen 1–19 år, eller majoriteten med funktionsnedsättning, eller majoriteten med pension/förtidspension).
     *   Sammankomsten ska vara planerad och ledas av en föreningsledare skild från deltagarna.
     *   Minst 45 minuter.
     *   Får inte vara en entrébelagd tävling, ett kommersiellt evenemang, en studiecirkel eller ett styrelsemöte.
 *   **Antal ledare:** Måste leda av en föreningsledare skild från deltagarna.
 *   **Ansökningsperioder:**
     *   Aktivitetsstöd: 1 april/ 1 september
-*   **Redovisningssystem:** Digitalt närvarokort.
-*   **Sista ansökningsdag:** Uppgift saknas (men periodrapporten måste skickas in för att bidraget ska betalas ut).
+*   **Redovisningssystem:** Digitalt närvarokort
+*   **Sista ansökningsdag:** Uppgift saknas
 
 ---
 
 ## Örnsköldsvik
 
 Webbplats: http://www.ornskoldsvik.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 250 sidor besökta
 
 Källor:
 - [Föreningsbidrag som går att söka - Välkommen till Örnsköldsviks kommun](https://www.ornskoldsvik.se/fritid-och-kultur/foreningsliv/bidrag-till-ideella-foreningar/foreningsbidrag-som-gar-att-soka) (poäng 100)
 
 ### Aktivitetsbidrag
 
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas
-*   **Belopp per ledare:** Uppgift saknas
-*   **Grundbidrag:** Uppgift saknas
-*   **Åldersgränser:**
-    *   Idrottsföreningar: 6-25 år
-    *   Barn- och ungdomsföreningar: 6-25 år
-    *   Funktionsrättsföreningar: Uppgift saknas (bidraget avser att stödja funktionsrättsföreningar som är berättigade statligt lokalt aktivitetsstöd)
-*   **Krav på sammankomst:** Uppgift saknas
-*   **Antal ledare:** Uppgift saknas
-*   **Ansökningsperioder:** Uppgift saknas
-*   **Redovisningssystem:** Uppgift saknas
-*   **Sista ansökningsdag:** Uppgift saknas
+*   **Målgrupp:** Idrottsföreningar med barn och ungdomsverksamhet.
+*   **Åldersgrupp:** 6–25 år.
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
+*   **Belopp per ledare:** Uppgift saknas.
+*   **Grundbidrag:** Uppgift saknas.
+*   **Krav på sammankomst:** Uppgift saknas.
+*   **Antal ledare:** Uppgift saknas.
+*   **Ansökningsperioder:** Uppgift saknas.
+*   **Redovisningssystem:** Uppgift saknas.
+*   **Sista ansökningsdag:** Uppgift saknas.
 
-***
+### Aktivitetsbidrag (Funktionsrättsföreningar)
 
-**Sammanfattning av bidrag med koppling till aktiviteter:**
-
-*   **Idrottsföreningar:** Kan söka **Aktivitetsbidrag** för att stödja aktiviteter för barn och unga i åldersgruppen 6-25 år.
-*   **Barn- och ungdomsföreningar:** Kan söka **Medlemsbidrag** som avser att stödja föreningar med verksamhet för barn och unga i åldern 6-25 år.
-*   **Funktionsrättsföreningar:** Kan söka **Aktivitetsbidrag** om de är berättigade statligt lokalt aktivitetsstöd.
-
-*(Observera att det finns andra bidrag som kan vara relevanta för aktiviteter, såsom Utvecklingsbidrag, men dessa är inte specifikt namngivna som "Aktivitetsbidrag" i alla sammanhang.)*
+*   **Målgrupp:** Funktionsrättsföreningar.
+*   **Belopp per deltagare/sammankomst:** Uppgift saknas.
+*   **Belopp per ledare:** Uppgift saknas.
+*   **Grundbidrag:** Uppgift saknas.
+*   **Krav på sammankomst:** Uppgift saknas.
+*   **Antal ledare:** Uppgift saknas.
+*   **Ansökningsperioder:** Uppgift saknas.
+*   **Redovisningssystem:** Uppgift saknas.
+*   **Sista ansökningsdag:** Uppgift saknas.
 
 ---
 
@@ -11869,7 +11804,7 @@ Källor:
 ## Överkalix
 
 Webbplats: http://www.overkalix.se/  
-Insamlat: 2026-12-23, 60 sidor besökta
+Insamlat: 2026-12-24, 109 sidor besökta
 
 _Ingen sida om aktivitetsbidrag/LOK-stöd hittades automatiskt._
 

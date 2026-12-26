@@ -1,16 +1,17 @@
 ## Vallentuna
 
 Webbplats: https://www.vallentuna.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 77 sidor besökta
 
 Källor:
 - [Föreningsbidrag och stöd | Vallentuna kommun](https://www.vallentuna.se/uppleva-och-gora/foreningsliv-och-stod/foreningsbidrag-och-stod) (poäng 160)
-- [07. Godkännande av lokal för hyresbidrag, ansökan från Vallentuna Padelklubb.pdf, sidan 3](https://www.vallentuna.se/download/18.9bdfae119ed438671019220/1782732833137/07.%20Godk%C3%A4nnande%20av%20lokal%20f%C3%B6r%20hyresbidrag,%20ans%C3%B6kan%20fr%C3%A5n%20Vallentuna%20Padelklubb.pdf#page=3) (poäng 70)
-- [08. Godkännande av lokal för hyresbidrag, ansökan från Vallentuna friidrott.pdf, sidan 4](https://www.vallentuna.se/download/18.9bdfae119ed438671018f0a/1782732741687/08.%20Godk%C3%A4nnande%20av%20lokal%20f%C3%B6r%20hyresbidrag,%20ans%C3%B6kan%20fr%C3%A5n%20Vallentuna%20friidrott.pdf#page=4) (poäng 60)
+- [4.4.11 Fritidsnämndens bidragsbelopp.pdf, sidan 1](https://www.vallentuna.se/download/18.63572f8619eeecafce08360/1782478377340/4.4.11%20Fritidsn%C3%A4mndens%20bidragsbelopp.pdf#page=1) (poäng 110)
 
 ### Aktivitetsbidrag (LOK-stöd)
 
-*   **Belopp per deltagare/sammankomst:** Uppgift saknas
+*   **Belopp per deltagare/sammankomst:**
+    *   7-12 år: 5 kr per deltagartillfälle
+    *   13-20 år: 10 kr per deltagartillfälle
 *   **Belopp per ledare:** Uppgift saknas
 *   **Grundbidrag:** Uppgift saknas
 *   **Åldersgränser:** Verksamhet riktad till barn mellan 7 och 20 år.
@@ -24,4 +25,4 @@ Källor:
 
 ***
 
-*Observera: Texten nämner även att föreningar kan ansöka om LOK-stöd (statligt lokalt aktivitetsstöd) hos Riksidrottsförbundet, men detta är inte en del av kommunens bidrag.*
+*Observera: Texten innehåller även information om "Hyresbidrag" och "Ledarutbildningsbidrag" som kan vara relaterat till aktiviteter, men de är separata bidragstyper.*

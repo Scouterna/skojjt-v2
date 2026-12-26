@@ -1,7 +1,7 @@
 ## Hällefors
 
 Webbplats: http://www.hellefors.se/  
-Insamlat: 2026-12-23, 100 sidor besökta
+Insamlat: 2026-12-24, 124 sidor besökta
 
 Källor:
 - [Föreningsstöd - Hällefors kommun](https://www.hellefors.se/foreningsstod.html) (poäng 60)
@@ -10,42 +10,30 @@ Källor:
 
 ### Aktivitetsbidrag
 
-**Belopp per deltagare/sammankomst:**
-*   Uppgift saknas
+**Belopp per deltagare/sammankomst:** Uppgift saknas
+**Belopp per ledare:** Uppgift saknas
+**Grundbidrag:** Uppgift saknas
+**Åldersgränser:** Barn och ungdomar är en prioriterad målgrupp.
+**Krav på sammankomst (min/max antal deltagare):** Uppgift saknas
+**Minsta längd:** Uppgift saknas
+**Antal ledare:** Uppgift saknas
+**Ansökningsperioder:** Uppgift saknas
+**Redovisningssystem:** Uppgift saknas
+**Sista ansökningsdag:** Senast en månad före genomförandet (Undantaget är ansökningar som inkommer vecka 26–32 då två månaders framförhållning gäller).
 
-**Belopp per ledare:**
-*   Uppgift saknas
+**Bidragskriterier:**
+*   Sökande förening ska följa de allmänna villkoren.
+*   Sökande förening ska ha minst 10 medlemmar i åldern 6–20 år.
+*   Sökande ska beskriva vad aktiviteten tillför målgruppen och kommunen.
+*   Aktiviteterna ska bedrivas i Hällefors kommun.
+*   Sökande ska ange eventuella övriga bidragsgivare i sin ansökan.
+*   Bidraget kan inte beviljas retroaktivt.
 
-**Grundbidrag:**
-*   Uppgift saknas
-
-**Åldersgränser:**
-*   Prioriterad målgrupp: Barn och ungdomar.
-*   Krav på medlemmar i åldern 6–20 år: Minst 10 medlemmar.
-
-**Krav på sammankomst:**
-*   Uppgift saknas
-
-**Antal ledare:**
-*   Uppgift saknas
-
-**Ansökningsperioder:**
-*   Senast en månad före genomförandet.
-*   Undantag: Ansökningar som inkommer vecka 26–32, då två månaders framförhållning gäller.
-
-**Redovisningssystem:**
-*   Uppgift saknas
-
-**Sista ansökningsdag:**
-*   Uppgift saknas
-
-***
-
-**Allmänna villkor för bidragsberättigande (gäller även aktivitetsbidrag):**
-*   Föreningen ska ha minst 15 medlemmar. Dessa ska under senaste verksamhetsåret varit registrerad medlem och betalt fastställd medlemsavgift.
+**Allmänna villkor (för att föreningen ska bli berättigad till bidrag):**
+*   Föreningen ska ha minst 15 medlemmar. Medlemmarna ska under senaste verksamhetsåret varit registrerad medlem och betalt fastställd medlemsavgift.
 *   Föreningen ska ha varit verksam i minst sex månader, vara aktiv och bedriva en verksamhet av ideell och allmännyttig karaktär för kommunens invånare.
 *   Föreningen ska ha godkända stadgar, vald styrelse och organisationsnummer.
-*   Föreningen ska ha sin hemvist, bedriva sin huvudsakliga och regelbundna verksamhet och minst 51 procent av medlemmarna boende i Hällefors kommun.
+*   Föreningen ska ha sin hemvist, bedriva sin huvudsakliga och regelbundna verksamhet och ha minst 51 procent av medlemmarna boende i Hällefors kommun.
 *   Föreningen ska vara registrerad i kommunens föreningsregister.
 *   Föreningen ska tillhöra en riksorganisation där så är möjligt.
 *   Föreningen ska vara öppen för alla människor (oavsett kön, ålder, religionstillhörighet, sexuell läggning, nationalitet, fysiska eller psykiska förutsättningar) och präglas av demokratiska principer.

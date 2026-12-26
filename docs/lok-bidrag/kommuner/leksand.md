@@ -1,7 +1,7 @@
 ## Leksand
 
 Webbplats: http://www.leksand.se/  
-Insamlat: 2026-12-23, 8 sidor besökta
+Insamlat: 2026-12-24, 178 sidor besökta
 
 Källor:
 - [Föreningsbidrag - Leksands kommun](https://leksand.se/foretag-och-foreningsliv/foreningar-och-foreningsliv/foreningsbidrag) (poäng 140)
@@ -21,4 +21,4 @@ Källor:
 
 ***
 
-**Observera:** Texten anger att LOK-stöd för idrottsföreningar behandlas separat via ansökningsförfarande genom riksidrottsförbundet, och att de riktlinjer som presenteras inte omfattar denna typ av stöd för idrottsföreningar.
+*Observera: Texten innehåller även information om att LOK-stöd för idrottsföreningar behandlas separat via ansökningsförfarande genom riksidrottsförbundet, och att de aktuella riktlinjerna inte omfattar detta stöd.*
