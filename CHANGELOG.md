@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.5.26] - 2026-12-26
+* Ny uppdatering av LOK-bidrag för alla kommuner med LokBidragCrawler. Se [Kontrollera närvarokort](/dak-analys).
+* Ny excel rapport för närvaro, portad från v1.
+
 ## [2.5.25] - 2026-12-23
 * Ny logo, vänliga pricken: [vänliga pricken](/img/logo.png)
 
