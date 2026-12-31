@@ -81,14 +81,14 @@ public class ScoutnetImportService : IScoutnetImportService
             if (scoutGroup == null)
             {
                 result.Success = false;
-                result.ErrorMessage = $"Scout kår med id {scoutGroupId} hittades inte";
+                result.ErrorMessage = $"Scoutkår med id {scoutGroupId} hittades inte";
                 return result;
             }
 
             if (string.IsNullOrEmpty(scoutGroup.ApiKeyAllMembers))
             {
                 result.Success = false;
-                result.ErrorMessage = "Scout kåren har ingen API-nyckel konfigurerad";
+                result.ErrorMessage = "Scoutkåren har ingen API-nyckel konfigurerad";
                 return result;
             }
 
@@ -209,14 +209,17 @@ public class ScoutnetImportService : IScoutnetImportService
                 var group = member.Group;
                 if (group == null || group.RawValue == null || group.Value == null)
                 {
-                    _logger.LogError(result.ErrorMessage = $"Invalid group for member {memberId}");
+                    result.ErrorMessage = $"Medlem {memberId} saknar giltig scoutkår i Scoutnet";
+                    _logger.LogError("Invalid group for member {MemberId}", memberId);
                     return result;
                 }
 
                 int groupId = int.Parse(group.RawValue!);
                 if (groupId != scoutGroupId)
                 {
-                    _logger.LogError(result.ErrorMessage = $"Invalid group {groupId} for member {memberId} than what was imported for {scoutGroupId}");
+                    result.ErrorMessage = $"Medlem {memberId} tillhör scoutkår {groupId}, men importen gäller scoutkår {scoutGroupId}";
+                    _logger.LogError("Member {MemberId} belongs to group {GroupId}, but the import is for group {ScoutGroupId}",
+                        memberId, groupId, scoutGroupId);
                     return result;
                 }
 

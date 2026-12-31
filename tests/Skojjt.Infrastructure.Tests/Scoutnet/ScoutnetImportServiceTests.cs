@@ -409,7 +409,7 @@ public class ScoutnetImportServiceTests : IDisposable
 
         // Assert
         Assert.IsFalse(result.Success);
-        Assert.IsTrue(result.ErrorMessage?.Contains("API key") ?? false);
+        Assert.IsTrue(result.ErrorMessage?.Contains("API-nyckel") ?? false);
     }
 
     #endregion
@@ -454,7 +454,7 @@ public class ScoutnetImportServiceTests : IDisposable
         // Assert
         Assert.IsTrue(result.Success);
         Assert.IsNotEmpty(progressMessages);
-        Assert.IsTrue(progressMessages.Any(m => m.Contains("Processing") || m.Contains("members")));
+        Assert.IsTrue(progressMessages.Any(m => m.Contains("Behandlar") && m.Contains("medlemmar")));
     }
 
     #endregion

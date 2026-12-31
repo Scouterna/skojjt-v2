@@ -1,5 +1,10 @@
 # Changelog
 
+## [2.5.28] - 2026-12-31
+* Uppdaterad information för intressemärkes kartan.
+* Översatt scoutnet import progress
+* Nu kan man söka på hela namnet i person listan, flera ord matchas separat.
+
 ## [2.5.26] - 2026-12-26
 * Ny uppdatering av LOK-bidrag för alla kommuner med LokBidragCrawler. Se [Kontrollera närvarokort](/dak-analys).
 * Ny excel rapport för närvaro, portad från v1.
