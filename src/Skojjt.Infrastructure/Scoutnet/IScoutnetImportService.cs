@@ -98,11 +98,11 @@ public class ScoutnetImportResult
     public override string ToString()
     {
         if (!Success)
-            return $"Import failed: {ErrorMessage}";
+            return $"Importen misslyckades: {ErrorMessage}";
 
-        return $"Import completed in {Duration.TotalSeconds:F1}s: " +
-               $"{PersonsCreated} created, {PersonsUpdated} updated, {PersonsRemoved} removed, " +
-               $"{TroopsProcessed} troops, {TroopMembershipsCreated} memberships added, {TroopMembershipsRemoved} removed";
+        return $"Importen slutfördes på {Duration.TotalSeconds:F1}s: " +
+               $"{PersonsCreated} personer skapade, {PersonsUpdated} uppdaterade, {PersonsRemoved} borttagna, " +
+               $"{TroopsProcessed} avdelningar behandlade, {TroopMembershipsCreated} avdelningsmedlemskap tillagda, {TroopMembershipsRemoved} borttagna";
     }
 }
 

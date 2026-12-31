@@ -81,18 +81,18 @@ public class ScoutnetImportService : IScoutnetImportService
             if (scoutGroup == null)
             {
                 result.Success = false;
-                result.ErrorMessage = $"Scout group {scoutGroupId} not found";
+                result.ErrorMessage = $"Scout kår med id {scoutGroupId} hittades inte";
                 return result;
             }
 
             if (string.IsNullOrEmpty(scoutGroup.ApiKeyAllMembers))
             {
                 result.Success = false;
-                result.ErrorMessage = "Scout group does not have an API key configured";
+                result.ErrorMessage = "Scout kåren har ingen API-nyckel konfigurerad";
                 return result;
             }
 
-            progress?.Report($"Fetching members from Scoutnet for {scoutGroup.Name}...");
+            progress?.Report($"Hämtar medlemmar från Scoutnet för {scoutGroup.Name}...");
 
             var response = await _apiClient.GetMemberListAsync(
                 scoutGroupId,
@@ -117,7 +117,7 @@ public class ScoutnetImportService : IScoutnetImportService
         catch (Exception ex)
         {
             result.Success = false;
-            result.ErrorMessage = $"Unexpected error: {ex.Message}";
+            result.ErrorMessage = $"Oväntat fel: {ex.Message}";
             result.Duration = stopwatch.Elapsed;
             _logger.LogError(ex, "Unexpected error during import for group {GroupId}", scoutGroupId);
             return result;
@@ -143,11 +143,11 @@ public class ScoutnetImportService : IScoutnetImportService
             if (semester == null)
             {
                 result.Success = false;
-                result.ErrorMessage = $"Semester {semesterId} not found";
+                result.ErrorMessage = $"Termin {semesterId} hittades inte";
                 return result;
             }
 
-            progress?.Report($"Processing {response.Data.Count} members...");
+            progress?.Report($"Behandlar {response.Data.Count} medlemmar...");
             _logger.LogInformation("Starting import of {Count} members for group {GroupId}, semester {SemesterId}",
                 response.Data.Count, scoutGroupId, semesterId);
 
@@ -224,7 +224,7 @@ public class ScoutnetImportService : IScoutnetImportService
                 if (scoutGroup == null)
                 {
                     var groupName = group.Value;
-                    progress?.Report($"Creating ScoutGroup {groupName}({groupId})...");
+                    progress?.Report($"Skapar scoutkår {groupName}({groupId})...");
                     _logger.LogInformation($"Creating ScoutGroup {groupName}({groupId})...");
                     scoutGroup = new ScoutGroup
                     {
@@ -375,7 +375,7 @@ public class ScoutnetImportService : IScoutnetImportService
                 processedCount++;
                 if (processedCount % 50 == 0)
                 {
-                    progress?.Report($"Processed {processedCount}/{response.Data.Count} members...");
+                    progress?.Report($"Behandlar {processedCount}/{response.Data.Count} medlemmar...");
                 }
             }
 
@@ -418,7 +418,7 @@ public class ScoutnetImportService : IScoutnetImportService
             }
 
             // Mark persons as not in scoutnet if they weren't in the import
-            progress?.Report("Checking for removed members...");
+            progress?.Report("Letar efter borttagna medlemmar...");
             foreach (var scoutGroupPerson in existingScoutGroupPersons.Values)
             {
                 if (!seenPersonIds.Contains(scoutGroupPerson.PersonId) && !scoutGroupPerson.NotInScoutnet)
@@ -466,7 +466,7 @@ public class ScoutnetImportService : IScoutnetImportService
                 importedScoutGroup.UpdatedAt = now;
             }
 
-            progress?.Report("Saving changes to database...");
+            progress?.Report("Sparar ändringar till databasen...");
             await _context.SaveChangesAsync(cancellationToken);
 
             result.Success = true;
@@ -482,7 +482,7 @@ public class ScoutnetImportService : IScoutnetImportService
         catch (Exception ex)
         {
             result.Success = false;
-            result.ErrorMessage = $"Database error: {ex.Message}";
+            result.ErrorMessage = $"Databasfel: {ex.Message}";
             result.Duration = stopwatch.Elapsed;
             _logger.LogError(ex, "Database error during import for group {GroupId}", scoutGroupId);
             return result;
