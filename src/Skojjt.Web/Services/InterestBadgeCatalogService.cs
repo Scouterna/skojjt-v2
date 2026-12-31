@@ -118,8 +118,24 @@ public sealed class InterestBadgeNode
     /// <summary>Introductory text (Inledning) describing the badge.</summary>
     public string? Description { get; init; }
 
-    /// <summary>The badge requirements (Märkeskriterier).</summary>
+    /// <summary>
+    /// Text that introduces the criteria list, e.g. how many of the criteria must be completed.
+    /// </summary>
+    public string? CriteriaIntro { get; init; }
+
+    /// <summary>
+    /// The badge requirements (Märkeskriterier). A criterion may contain line breaks.
+    /// </summary>
     public IReadOnlyList<string> Criteria { get; init; } = [];
+
+    /// <summary>Heading for <see cref="Examples"/>.</summary>
+    public string? ExamplesTitle { get; init; }
+
+    /// <summary>Optional examples and suggestions. These are not requirements.</summary>
+    public IReadOnlyList<string> Examples { get; init; } = [];
+
+    /// <summary>Closing tip shown after the criteria.</summary>
+    public string? CriteriaNote { get; init; }
 
     [JsonPropertyName("imageUrl")]
     public string? ImageUrl { get; init; }

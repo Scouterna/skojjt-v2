@@ -192,6 +192,10 @@
             }
 
             <MudText Typo="Typo.subtitle1" Class="mb-1">Märkeskriterier</MudText>
+            @if (!string.IsNullOrEmpty(_selected.CriteriaIntro))
+            {
+                <MudText Typo="Typo.body2" Class="mb-2">@_selected.CriteriaIntro</MudText>
+            }
             @if (_selected.Criteria.Count > 0)
             {
                 <ul class="ibm-criteria">
@@ -204,6 +208,22 @@
             else
             {
                 <MudText Typo="Typo.body2" Color="Color.Secondary">Inga kriterier registrerade för det här märket.</MudText>
+            }
+
+            @if (_selected.Examples.Count > 0)
+            {
+                <MudText Typo="Typo.subtitle2" Class="mt-3 mb-1">@(_selected.ExamplesTitle ?? "Exempel")</MudText>
+                <ul class="ibm-criteria">
+                    @foreach (var example in _selected.Examples)
+                    {
+                        <li>@example</li>
+                    }
+                </ul>
+            }
+
+            @if (!string.IsNullOrEmpty(_selected.CriteriaNote))
+            {
+                <MudText Typo="Typo.body2" Class="mt-3">@_selected.CriteriaNote</MudText>
             }
         }
     </DialogContent>
@@ -398,6 +418,7 @@
     .ibm-criteria li {
         margin-bottom: 6px;
         line-height: 1.35;
+        white-space: pre-line;
     }
 </style>
 

@@ -77,6 +77,7 @@
           ],
           "imageUrl": "/img/interest-badges/tanda.png",
           "description": "Genom att jobba med intressemärket Tända övar du på grunderna för att elda. Märket Elda är det andra i en märkesstegring om eld.",
+          "criteriaIntro": "För att få det här märket ska du kunna och visa dina patrullkompisar och ledare att du:",
           "criteria": [
             "Kan tända en tändsticka och provat att tända en lykta och en eld.",
             "Känner till vilka risker levande ljus och eldar innebär och ha diskuterat hur man ska bete sig i närheten av ljus och eld.",
@@ -216,7 +217,10 @@
           "criteria": [
             "Är delaktig i att laga mat med, för dig, två nya metoder.",
             "Var med och förbered eller bygg det som krävs för att laga mat på det sätt du bestämt.",
-            "Lär någon annan att laga mat med de nya metoderna.",
+            "Lär någon annan att laga mat med de nya metoderna."
+          ],
+          "examplesTitle": "Exempel på matlagningsmetoder:",
+          "examples": [
             "Kokgrop",
             "Fågel/fisk/kött på spett som roterar över en eld",
             "Hänga kött vid eld i rep",
@@ -275,6 +279,7 @@
           ],
           "imageUrl": "/img/interest-badges/skapa.png",
           "description": "Märket Skapa är det andra i en serie om skapande. I det här märket får du prova att skapa saker med olika metoder.",
+          "criteriaIntro": "Skapa tre olika saker, med tre olika metoder och med tre olika material:",
           "criteria": [
             "Något du kan använda",
             "En dekoration",
@@ -412,13 +417,7 @@
           "description": "Märket Flora är det fjärde i en serie om naturen. I det här märket får du studera olika växter och prova att laga mat med något ätbart från naturen.",
           "criteria": [
             "Välj en ruta på 1m2 som du kan återkomma till under minst 3 årstider. Dokumentera det som växer där genom att fotografera, filma eller rita av det du ser och hur det förändras genom årstiderna.",
-            "Lära dig om 10 olika valfria växter som växer vilt i ditt närområde. Försök att hitta dem. Välj ur dessa grupper:",
-            "träd och buskar",
-            "svampar",
-            "örter",
-            "gräs",
-            "mossor eller lavar",
-            "alger eller sjögräs"
+            "Lära dig om 10 olika valfria växter som växer vilt i ditt närområde. Försök att hitta dem. Välj ur dessa grupper:\n- träd och buskar\n- svampar\n- örter\n- gräs\n- mossor eller lavar\n- alger eller sjögräs\nHur ser de ut? I vilken miljö växer de? Vad kan man använda dem till?"
           ]
         },
         {
@@ -647,7 +646,8 @@
           "criteria": [
             "Förstå hur en karta fungera och prova på att rita en egen karta över ett mindre område.",
             "Kunna och förstå de vanligaste karttecknen.",
-            "Med hjälp av en kompass kunna peka ut de fyra väderstrecken."
+            "Med hjälp av en kompass kunna peka ut de fyra väderstrecken.",
+            "Med hjälp av karta och kompass hitta en specifik plats."
           ]
         },
         {
@@ -752,6 +752,7 @@
           ],
           "imageUrl": "/img/interest-badges/blomman.png",
           "description": "Märket Blomman är det andra i en märkesstegring om odling. I det här märket får du lära dig om olika blommor och hur de sprids.",
+          "criteriaIntro": "För att få märket ska du göra minst två av följande punkter:",
           "criteria": [
             "Så eller odla två likadana blommor. Ge dem olika förutsättningar och upptäck hur skillnaden blir. (olika mycket ljus, vatten eller näring osv)",
             "Lär dig om olika typer av blommor som finns i Sverige, till exempel vilka som är invasiva giftiga, fridlysta eller ätbara.",
@@ -767,6 +768,7 @@
           "next": [],
           "imageUrl": "/img/interest-badges/skorden.png",
           "description": "Märket Skörden är det tredje i en märkesstegring om odling. I det här märket får du följa en odlingsprocess.",
+          "criteriaIntro": "För att få märket ska du göra minst tre av följande punkter:",
           "criteria": [
             "Planera och genomför en egen odling med ätbara växter, t.ex. pallkrage, fönsterodling eller hydroponik.",
             "Kunna berätta om vad de växter du planterat behöver för att trivas.",
@@ -997,7 +999,7 @@
           "imageUrl": "/img/interest-badges/sova-100.png",
           "description": "Märket Sova borta 100 är det fjärde i en märkesstegring om att sova hemifrån. I det här märket ska du sova över i ett scoutsammanhang sammanlagt 100 nätter.",
           "criteria": [
-            "För att få märket Sova borta 100 ska du ha klarat att sova på ett scoutläger, hajk, segling, övernattning eller liknande under sammanlagt 100 nätter."
+            "För att få märket Sova borta 100 ska du ha klarat att sova på ett scoutläger, hajk, segling, övernattning eller liknande under sammanlagt 100 dagar"
           ]
         },
         {
@@ -1009,7 +1011,7 @@
           "imageUrl": "/img/interest-badges/sova-ar.png",
           "description": "Märket Sova borta år är det femte i en märkesstegring om att sova hemifrån. I det här märket ska du sova över i ett scoutsammanhang sammanlagt ett år.",
           "criteria": [
-            "För att få märket Sova borta år ska du ha klarat att sova på ett scoutläger, hajk, segling, övernattning eller liknande under sammanlagt ett år (365 nätter)."
+            "För att få märket Sova borta år ska du ha klarat att sova på ett scoutläger, hajk, segling, övernattning eller liknande under sammanlagt ett år."
           ]
         }
       ]
@@ -1081,7 +1083,7 @@
           "order": 3,
           "next": [],
           "imageUrl": "/img/interest-badges/kapsejsa.png",
-          "description": "Märket Kapsejsa är det fjärde i en serie om säkerhet på och i vattnet. I det här märket lär du dig vad du ska göra om en båt kapsejsar.",
+          "description": "Märket Kapsejsa är det fjärde i en serie om säkerhet på och i vattnet. Genom att jobba med märket får du öva på vad du gör om din båt kapsejsar.",
           "criteria": [
             "Förstå vilken säkerhetsutrustning som är passande för båttypen och kunna använda den.",
             "Trilla i vattnet utan att farkosten välter och ta dig upp i farkosten igen.",
@@ -1155,7 +1157,14 @@
           "order": 3,
           "next": [],
           "imageUrl": "/img/interest-badges/innovationen.png",
-          "description": "Märket Innovationen är det fjärde i en serie om teknik och mekanik. I det här märket får du skapa något digitalt i ett projekt."
+          "description": "Märket Innovationen är det fjärde i en serie om teknik och mekanik. I det här märket får du skapa något digitalt i ett projekt.",
+          "criteria": [
+            "Med hjälp av en kombination av programmering, digital konst, digitala enheter, elektroniska komponenter och andra lämpliga material ska du skapa något digitalt som kan användas i en scoutaktivitet.",
+            "Använd en enkel projektmodell för idéutveckling, planering, genomförande och utvärdering av ett självvalt digitalt projekt.",
+            "Genomför ett mindre projekt med utgångspunkt i en projektplan.",
+            "Skapa och testa en prototyp av en maskin, eller lösning som patrullen bygger tillsammans.",
+            "Avsluta projektet med att fundera över vad ni skulle förändra om ni gjorde en ny version av ert projekt."
+          ]
         }
       ]
     },
@@ -1177,6 +1186,15 @@
             "Genomför någon form av vetenskapligt experiment under vägledning av ledare.",
             "Testa att genomföra minst två lättare experiment i din patrull.",
             "Lär dig om kemikalier (naturliga och konstruerade) och undersök var man kan hitta dem."
+          ],
+          "examplesTitle": "Exempel på experiment att testa:",
+          "examples": [
+            "Osynligt bläck",
+            "Mjölk och färg-experiment",
+            "Växthus-effekten i en burk",
+            "Skapa en regnbåge i ett glas",
+            "Gör eget slime eller oobleck",
+            "Få en växt eller blomma att byta färg"
           ]
         },
         {
@@ -1194,7 +1212,10 @@
             "Gör en hemmagjord pH-indikator (rödkålsindikator) och kontrollera resultaten med olika vätskor.",
             "Testa två svårare experiment",
             "Förstå grundläggande säkerhet vid genomförande av experiment",
-            "Kom på ett eget experiment som ni planerar och genomför i patrullen tillsammans med en ledare.",
+            "Kom på ett eget experiment som ni planerar och genomför i patrullen tillsammans med en ledare."
+          ],
+          "examplesTitle": "Exempel på experiment att testa:",
+          "examples": [
             "Testa vattenrening med enkla metoder",
             "Skapa en raket av bakpulver och ättika",
             "Elefanttandkräm",
@@ -1215,7 +1236,10 @@
             "Kunna planera experiment säkert och värdera risker innan experiment genomförs.",
             "Planera och genomför komplexa experiment tillsammans med patrullen och ledaren.",
             "Öva på att försöka förutspå experiment. Skapa en hypotes, testa experimentet och reflektera över resultatet.",
-            "Lär dig om ett experiment och visa hur det fungerar för andra i avdelningen, eller yngre scouter",
+            "Lär dig om ett experiment och visa hur det fungerar för andra i avdelningen, eller yngre scouter"
+          ],
+          "examplesTitle": "Exempel på experiment",
+          "examples": [
             "Gör kaseinplast/mjölkplast. Experimentera med olika temperaturer och typer av mjölk och syra t.ex. vinäger citron, apelsin och jämför resultaten.",
             "Färga kläder genom ex. batiktryck, batikfärgning eller genom att använda växtfärger."
           ]
@@ -1252,7 +1276,7 @@
           "imageUrl": "/img/interest-badges/losa.png",
           "description": "Märket Lösa är det andra i en serie om problemlösning. I det här märket får patrullen hitta problem i sin omgivning och hitta på lösningar.",
           "criteria": [
-            "full med gammal mjölk eller att det alltid står odiskade kåsor med gammalt kaffe i samlingssalen.",
+            "Patrullen skall identifiera minst tre olika problem, tex att kylen i kårstugan alltid är full med gammal mjölk eller att det alltid står odiskade kåsor med gammalt kaffe i samlingssalen.",
             "Patrullen skall ta fram lösningar på problemen.",
             "Presentera lösningen för avdelningen",
             "Om det behövs skriva en motion till kårens nästa stämma."
@@ -1322,7 +1346,8 @@
             "Göra detta kontinuerligt tillsammans med din patrull under en termin.",
             "Följa upp hur det går och stötta varandra under terminens gång.",
             "I slutet av terminen utvärdera på vilket sätt er insats gjorde skillnad och vilka erfarenheter ni har fått."
-          ]
+          ],
+          "criteriaNote": "Alternativ kan du göra något av materialen för samhällsengagemang från WOSM eller WAGGGS"
         }
       ]
     },
@@ -1360,9 +1385,9 @@
           "description": "Märket Hållbarhet är en del i en serie om att jobba om miljö, klimat och hållbarhet. Genom att jobba med märket får du lära dig om de globala målen för hållbarhet och utmana dig själv inom alla tre dimensionerna av hållbarhet, social, miljömässig och ekonomisk.",
           "criteria": [
             "Veta var de globala målen för hållbarhet är.",
-            "Gör en hållbarhetsutmaning inom **social** hållbarhet (t.ex. Gå på ett språkcafé, hjälpa till ett härbärge/kyrkan, sprida kunskap om hållbarhet, något hälsofrämjande eller kartlägg hur fördelningen mellan män och kvinnor ser ut i din scoutkår - vem gör vad?)",
-            "Gör en hållbarhetsutmaning inom **miljömässig** hållbarhet (rensa/städa ett vattendrag i er närhet, försök att duscha så snabbt som möjligt, arrangera en vegetarisk hajk, uppmuntra till samåkning i kåren)",
-            "Gör en hållbarhetsutmaning inom **ekonomisk** hållbarhet (arrangera en loppis, skapa något nytt av något gammalt, ta reda på hur dina ledare har det på scouterna och hur du kan visa dom din uppskattning på bästa sätt)",
+            "Gör en hållbarhetsutmaning inom social hållbarhet (t.ex. Gå på ett språkcafé, hjälpa till ett härbärge/kyrkan, sprida kunskap om hållbarhet, något hälsofrämjande eller kartlägg hur fördelningen mellan män och kvinnor ser ut i din scoutkår - vem gör vad?)",
+            "Gör en hållbarhetsutmaning inom miljömässig hållbarhet (rensa/städa ett vattendrag i er närhet, försök att duscha så snabbt som möjligt, arrangera en vegetarisk hajk, uppmuntra till samåkning i kåren)",
+            "Gör en hållbarhetsutmaning inom ekonomisk hållbarhet (arrangera en loppis, skapa något nytt av något gammalt, ta reda på hur dina ledare har det på scouterna och hur du kan visa dom din uppskattning på bästa sätt)",
             "Berätta om det du gjorde för andra till exempel genom att dela i patrullen eller lägga upp aktiviteten i aktivitetsbanken.",
             "Reflektera över hur det gick och hur du kan fortsätta arbeta för en hållbar värld."
           ]
@@ -1419,7 +1444,8 @@
             "Kontakta tillsammans med din patrull scoutgrupper från minst två andra länder och lär kanna dem och deras scoutkår.",
             "Hitta på en utmaning som ni vill utmana er nya vängrupp i. Kanske är det vem som lagar köttbullar snabbast, vem som kan surra det högsta tornet eller något helt annat. Ni bestämmer.",
             "Be er nya vängrupp att utmana er i en utmaning som de själva hittat på."
-          ]
+          ],
+          "criteriaNote": "Behöver ni hjälp att få kontakt med scouter i andra länder kan ni kontakta Scouterna."
         },
         {
           "key": "upptack-varlden",
@@ -1572,7 +1598,10 @@
           "order": 3,
           "next": [],
           "imageUrl": "/img/interest-badges/skogsrejv.png",
-          "description": "Märket Skogsrejv är det fjärde i en serie om musik. Det här märket får du planera och genomföra ett skogsrejv."
+          "description": "Märket Skogsrejv är det fjärde i en serie om musik. Det här märket får du planera och genomföra ett skogsrejv.",
+          "criteria": [
+            "Samla ett gäng vänner i en glänta eller skogsparti. Skaffa fram bra musik. Dansa och lev life. Ni gör det hur stort eller litet ni vill men ju större ni gör det, desto fler tillstånd och sådant finns det att ta hänsyn till."
+          ]
         }
       ]
     },
@@ -1663,10 +1692,11 @@
           "imageUrl": "/img/interest-badges/psykisk-halsa.png",
           "description": "Märket Psykiska hälsa är det tredje i en serie om kroppen. I det här märket får du utforska hur du gör för att du ska må bra på insidan.",
           "criteria": [
-            "Gå igenom _5 tips för psykisk hälsa._ De hittar du på Scouternas webbplats, klicka här.",
+            "Gå igenom 5 tips för psykisk hälsa. De hittar du på Scouternas webbplats, klicka här.",
             "Lista saker som får dig att må bra och saker som får dig att bli stressad eller känna oro.",
-            "Diskutera era listor tillsammans i patrullen och _5 tips för psykisk hälsa._ Hjälps sedan åt att komma på sätt som får er att kunna göra mer av det som får er att må bra och strategier för att minska det som får er att känna stress och oro.",
-            "Genomför ett må-bra-möte. Detta ska vara en “spa-dag för hjärnan” där ni kan prova på något av de tips ni kommit på i patrullen. Det kan också vara tex yoga, avslappning eller mindfullness. Se till att ni också äter och dricker något gott samt lyssnar på musik som ger er glädje."
+            "Diskutera era listor tillsammans i patrullen och 5 tips för psykisk hälsa. Hjälps sedan åt att komma på sätt som får er att kunna göra mer av det som får er att må bra och strategier för att minska det som får er att känna stress och oro.",
+            "Genomför ett må-bra-möte. Detta ska vara en “spa-dag för hjärnan” där ni kan prova på något av de tips ni kommit på i patrullen. Det kan också vara tex yoga, avslappning eller mindfullness. Se till att ni också äter och dricker något gott samt lyssnar på musik som ger er glädje.",
+            "Sprid pepp till andra! Planera och genomför en god gärning/aktivitet för andra som fokuserar på/handlar om välmående."
           ]
         }
       ]
@@ -1784,6 +1814,83 @@
       ]
     },
     {
+      "key": "dygna-aret-runt",
+      "name": "Dygna och året runt",
+      "badges": [
+        {
+          "key": "dygna",
+          "name": "Dygna",
+          "level": "aventyrare",
+          "order": 0,
+          "next": [
+            "hela-aret-runt"
+          ],
+          "imageUrl": "/img/interest-badges/dygna.png",
+          "description": "I det här märket ska du vara vaken i 24 timmar och utforska vad det gör med kropp och knopp.",
+          "criteria": [
+            "Var vaken 24 timmar i sträck.",
+            "Gör en valfri aktivitet eller lek tillsammans med andra varannan timme under dygnet.",
+            "Samtala kort om hur det gick efter varje aktivitet. Var det lättare eller svårare än på dagen eller tidigare på kvällen? När var det roligare och när var det tråkigare att göra aktiviteter?",
+            "När de 24 timmarna är över ska du reflektera över: Förutom när du vill ta ett märke, finns det andra anledningar till att vilja eller behöva vara vaken 24 timmar i sträck? Hur blir du när du är trött? Finns det saker som blir farliga att göra när man inte sovit tillräckligt?"
+          ]
+        },
+        {
+          "key": "hela-aret-runt",
+          "name": "Hela året runt",
+          "level": "utmanare",
+          "order": 1,
+          "next": [],
+          "imageUrl": "/img/interest-badges/hela-aret-runt.png",
+          "description": "I det här märket får du sova ute och uppleva naturen under olika årstider.",
+          "criteria": [
+            "Sov ute minst en natt under var och en av årets 12 månader. Det måste inte vara 12 månader i rad, men alla månader måste gås igenom.",
+            "Du får bara använda samma sovplats vid två tillfällen.",
+            "Gör en årstidsbaserad aktivitet vid varje tillfälle. Exempelvis hoppa i en lövhög på hösten, bygg en snöskulptur på vintern, ta ett nattligt bad på sommaren och pyssla med naturmaterial på våren.",
+            "Dokumentera ditt år genom text och bild och dela med dig till dina scoutkompisar."
+          ]
+        }
+      ]
+    },
+    {
+      "key": "offline-overlevnad",
+      "name": "Offline och överlevnad",
+      "badges": [
+        {
+          "key": "offline",
+          "name": "Offline",
+          "level": "aventyrare",
+          "order": 0,
+          "next": [
+            "overlevnad"
+          ],
+          "imageUrl": "/img/interest-badges/offline.png",
+          "description": "I det här märket får du testa att vara offline 48 timmar och reflektera över hur det känns.",
+          "criteria": [
+            "Under 48 timmar ska du vara utan mobiltelefon och andra tekniska prylar som kan kopplas upp mot internet.",
+            "Börja de 48 timmarna med att göra en lista på saker du tror du kommer tycka är bra respektive jobbiga med att inte ha någon uppkoppling. Gör samma sak efter 24 timmar och sen igen efter 48 timmar.",
+            "Gör en social uppgift och en kunskapsuppgift under perioden. En social uppgift kan vara att skapa eller hålla kontakt med varandra eller andra utanför gruppen eller förmedla information eller meddelanden. En kunskapsuppgift kan vara att söka svar på frågor eller lösa problem.",
+            "I slutet av 48-timmarsperioden ska ni reflektera över vad som hände. Kändes det på olika sätt i början och slutet av perioden? Diskutera fördelar och nackdelar med uppkopplade prylar. Hur påverkar de våra relationer och vår förmåga att hantera och lösa problem. Finns det något som du vill göra annorlunda nu när du testat att inte vara uppkopplad hela tiden?"
+          ]
+        },
+        {
+          "key": "overlevnad",
+          "name": "Överlevnad",
+          "level": "utmanare",
+          "order": 1,
+          "next": [],
+          "imageUrl": "/img/interest-badges/overlevnad.png",
+          "description": "I märket får du lära dig om människans grundläggande behov för överlevnad och hur du kan uppfylla dem i svåra situationer, såväl hemma som ute i naturen.",
+          "criteria": [
+            "Förstår människans grundläggande behov av värme, vatten och mat.",
+            "Känna till vad du behöver för att kunna klara dig i 72 timmar i en nödsituation.",
+            "Kunna orientera/navigera utan karta och kompass.",
+            "Skapa en säker övernattningsplats av naturliga medel och övernatta i den en natt.",
+            "Ha kännedom vad som är ätbart i svensk natur och identifiera när under året olika födoämnen finns att hitta, som bär, fisk, svamp eller växter."
+          ]
+        }
+      ]
+    },
+    {
       "key": "grejer",
       "name": "Ta hand om grejer",
       "badges": [
@@ -1869,7 +1976,7 @@
             "bygga-permanent"
           ],
           "imageUrl": "/img/interest-badges/bygga-avancerat.png",
-          "description": "Märket Bygga avancerat är det tredje i en märkesstegring. I märket Bygga avancerat får du tillsammans med din patrull utforska flera olika konstruktionstyper och vad de kan användas till i vår verksamhet. Ni kan komma fram till egna konstruktioner eller ta inspiration från andra byggen. Du hittar flera olika konstruktionstyper i Scouternas bok “ _Bygga_ ”.",
+          "description": "Märket Bygga avancerat är det tredje i en märkesstegring. I märket Bygga avancerat får du tillsammans med din patrull utforska flera olika konstruktionstyper och vad de kan användas till i vår verksamhet. Ni kan komma fram till egna konstruktioner eller ta inspiration från andra byggen. Du hittar flera olika konstruktionstyper i Scouternas bok “Bygga”.",
           "criteria": [
             "Förstå vad som gör en konstruktion och  byggprocess hållbar och säker.",
             "Test bygga minst 5 olika typer av konstruktioner och vad de kan användas till, exempelvis en portal till ett läger, en flotte, lägerkök, högsta tornet på ett lägerområde, en duschanordning , en karusell till de yngre scouterna eller en helt egen fantasifylld konstruktion.",
@@ -1915,6 +2022,7 @@
           ],
           "imageUrl": "/img/interest-badges/vara-ute-skogen.png",
           "description": "Intressemärkena Vara ute finns i fem varianter beroende på miljö, välj att jobba med ett av dem eller allihop.",
+          "criteriaIntro": "Vara ute märkena kan passa för alla åldersgrupper. Ju äldre scouterna är desto större del kan de ta i planeringen inför hajken. För att få ett av intressemärkena Vara ute ska du",
           "criteria": [
             "Ha varit med på en hajk med övernattning i den valda miljön (vatten, fjället, skogen, staden, vintern). Beroende på var och när ni genomför ert äventyr kan aktiviteten se olika ut, ni kan till exempel vandra, cykla, klättra, segla, paddla, åka skidor eller skridskor.",
             "Vara delaktig i de förberedelser som behövs, som att planera packning, färdväg, övernattningsplats och matsedel.",
@@ -1968,27 +2076,10 @@
       "name": "Klättra (distansmärke)",
       "badges": [
         {
-          "key": "klattring",
-          "name": "Klättring",
-          "level": "aventyrare",
-          "order": 0,
-          "next": [
-            "klattra-kebnekaise"
-          ],
-          "imageUrl": "/img/interest-badges/klattring.png",
-          "description": "I det här märket får du lära dig grunderna i klättring och hur du gör det på ett säkert sätt. Men också vad du behöver kunna om en olycka händer. För att få säkra andra klättrare ska du inneha topprepskort (grönt kort) eller motsvarande. Detta märke ger dig inte grönt kort och säkring av andra klättrare är inte del av detta märke. Topprepskort baseras på Svenska klätterförbundets nationella krav och utfärdas av godkända klätterklubbar.",
-          "criteria": [
-            "Kunna grundläggande säkerhet såsom hur utrustningen fungerar, regler för säkring, knopar som behövs och kommandon som används vid klättring. Vid klättring på bergsvägg finns extra säkerhet att tänka på som att förbereda så det finns nödtelefon, en plan för att ta skadade från platsen och hur man beter sig på själva klättringsplatsen.",
-            "Kunna sjukvård kopplad till klättring så som fallskador, stukade/vrickade leder, brutna leder, brännskador från rep, skärskador från vassa klippor mm.",
-            "Ha utfört en klättring med topprep upp för en bergsvägg eller klättervägg och sen ha rapellerat ner.",
-            "Kunna hur allemansrätten gäller vid klättring på klippor."
-          ]
-        },
-        {
           "key": "klattra-kebnekaise",
           "name": "Klättra Kebnekaise",
           "level": "utmanare",
-          "order": 1,
+          "order": 0,
           "next": [
             "klattra-everest"
           ],
@@ -2003,7 +2094,7 @@
           "key": "klattra-everest",
           "name": "Klättra Everest",
           "level": "rover",
-          "order": 2,
+          "order": 1,
           "next": [],
           "imageUrl": "/img/interest-badges/klattra-everest.png",
           "description": "Fysiska utmaningar är vanligt förekommande i Scouterna. Vi hajkar, klättrar och paddlar runt i den svenska naturen. Distansmärken är en serie med sex olika intressemärken, som uppmärksammar hur stora fysiska utmaningar du samlat på dig under din tid i Scouterna. Märket Klättra Everest är en fortsättning på märket Klättra Kebnekaise.",
@@ -2131,10 +2222,11 @@
           "imageUrl": "/img/interest-badges/kottmarket-rover.png",
           "description": "Skogen är full av kottar och de går att använda på många olika sätt. Med detta märke visar du att du blivit en expert på kottar och dess användningsområden.",
           "criteria": [
-            "Leta upp så många kottar som du kan under en halvtimme (gärna olika sorters kottar om det finns i närområdet)",
+            "Leta upp så många olika sorters kottar som du kan under en halvtimme (både gällande art, form, färg, utseende, struktur och storlek).",
             "Ta reda på vilka kottar du samlat in och varför de ser ut som de gör. Vilken art kommer kotten ifrån, varför har den formen, färgen, storleken, strukturen och utseendet?",
             "Ta reda på vem som ätit på kotten om den är tuggad på eller vilka som gillar den sortens kottar om de är hela.",
-            "Bygg eller skapa ett konstverk av kottarna – du väljer fritt om det ska vara ett kottdjur, en kottvärld, ett kottmonster eller någon helt annan skapelse."
+            "Pyssla något med hjälp av kottarna. Använd gärna färg och annat material som komplement i din skapelse. Exempelvis en krans av kottar, en bordsdekoration, kottdjur att leka med eller något valfritt pyssel.",
+            "Ta tillvara något från träden som kottarna växer på och tillaga något av det. Exempel är tallbarrs-te, örtolja på tallbarr, granskottssirap eller något annat recept som du provar att tillaga."
           ]
         }
       ]
@@ -2170,6 +2262,19 @@
       ]
     },
     {
+      "key": "klattring",
+      "name": "Klättring",
+      "level": "aventyrare",
+      "imageUrl": "/img/interest-badges/klattring.png",
+      "description": "I det här märket får du lära dig grunderna i klättring och hur du gör det på ett säkert sätt. Men också vad du behöver kunna om en olycka händer. För att få säkra andra klättrare ska du inneha topprepskort (grönt kort) eller motsvarande. Detta märke ger dig inte grönt kort och säkring av andra klättrare är inte del av detta märke. Topprepskort baseras på Svenska klätterförbundets nationella krav och utfärdas av godkända klätterklubbar.",
+      "criteria": [
+        "Kunna grundläggande säkerhet såsom hur utrustningen fungerar, regler för säkring, knopar som behövs och kommandon som används vid klättring. Vid klättring på bergsvägg finns extra säkerhet att tänka på som att förbereda så det finns nödtelefon, en plan för att ta skadade från platsen och hur man beter sig på själva klättringsplatsen.",
+        "Kunna sjukvård kopplad till klättring så som fallskador, stukade/vrickade leder, brutna leder, brännskador från rep, skärskador från vassa klippor mm.",
+        "Ha utfört en klättring med topprep upp för en bergsvägg eller klättervägg och sen ha rapellerat ner.",
+        "Kunna hur allemansrätten gäller vid klättring på klippor."
+      ]
+    },
+    {
       "key": "grottning",
       "name": "Grottning",
       "level": "aventyrare",
@@ -2187,37 +2292,12 @@
       ]
     },
     {
-      "key": "dygna",
-      "name": "Dygna",
-      "level": "aventyrare",
-      "imageUrl": "/img/interest-badges/dygna.png",
-      "description": "I det här märket ska du vara vaken i 24 timmar och utforska vad det gör med kropp och knopp.",
-      "criteria": [
-        "Var vaken 24 timmar i sträck.",
-        "Gör en valfri aktivitet eller lek tillsammans med andra varannan timme under dygnet.",
-        "Samtala kort om hur det gick efter varje aktivitet. Var det lättare eller svårare än på dagen eller tidigare på kvällen? När var det roligare och när var det tråkigare att göra aktiviteter?",
-        "När de 24 timmarna är över ska du reflektera över: Förutom när du vill ta ett märke, finns det andra anledningar till att vilja eller behöva vara vaken 24 timmar i sträck? Hur blir du när du är trött? Finns det saker som blir farliga att göra när man inte sovit tillräckligt?"
-      ]
-    },
-    {
-      "key": "offline",
-      "name": "Offline",
-      "level": "aventyrare",
-      "imageUrl": "/img/interest-badges/offline.png",
-      "description": "I det här märket får du testa att vara offline 48 timmar och reflektera över hur det känns.",
-      "criteria": [
-        "Under 48 timmar ska du vara utan mobiltelefon och andra tekniska prylar som kan kopplas upp mot internet.",
-        "Börja de 48 timmarna med att göra en lista på saker du tror du kommer tycka är bra respektive jobbiga med att inte ha någon uppkoppling. Gör samma sak efter 24 timmar och sen igen efter 48 timmar.",
-        "Gör en social uppgift och en kunskapsuppgift under perioden. En social uppgift kan vara att skapa eller hålla kontakt med varandra eller andra utanför gruppen eller förmedla information eller meddelanden. En kunskapsuppgift kan vara att söka svar på frågor eller lösa problem.",
-        "I slutet av 48-timmarsperioden ska ni reflektera över vad som hände. Kändes det på olika sätt i början och slutet av perioden? Diskutera fördelar och nackdelar med uppkopplade prylar. Hur påverkar de våra relationer och vår förmåga att hantera och lösa problem. Finns det något som du vill göra annorlunda nu när du testat att inte vara uppkopplad hela tiden?"
-      ]
-    },
-    {
       "key": "fika",
       "name": "Fika",
       "level": "utmanare",
       "imageUrl": "/img/interest-badges/fika.png",
       "description": "Genom märket Fika får du chans att ta fikat till nya höjder.",
+      "criteriaIntro": "Välj ut minst tre av följande punkter och genomför dem:",
       "criteria": [
         "Anordna ett traditionellt kafferep med sju sorters kakor.",
         "Bjud på brittiskt afternoon tea. Baka era egna scones till detta.",
@@ -2246,33 +2326,6 @@
         "Snorkling och dykningstekniker, inklusive kontroll av flytkraft, ytbad och rensning av vatten från din snorkel.",
         "Genomfört en snorkeltur vid ytan med kortare besök ner på 2 m djup.",
         "Om möjligt gjort ett provdyk under direkt övervakning av en dykledare och då ta dina första andetag under vattnet."
-      ]
-    },
-    {
-      "key": "overlevnad",
-      "name": "Överlevnad",
-      "level": "utmanare",
-      "imageUrl": "/img/interest-badges/overlevnad.png",
-      "description": "I märket får du lära dig om människans grundläggande behov för överlevnad och hur du kan uppfylla dem i svåra situationer, såväl hemma som ute i naturen.",
-      "criteria": [
-        "Förstår människans grundläggande behov av värme, vatten och mat.",
-        "Känna till vad du behöver för att kunna klara dig i 72 timmar i en nödsituation.",
-        "Kunna orientera/navigera utan karta och kompass.",
-        "Skapa en säker övernattningsplats av naturliga medel och övernatta i den en natt.",
-        "Ha kännedom vad som är ätbart i svensk natur och identifiera när under året olika födoämnen finns att hitta, som bär, fisk, svamp eller växter."
-      ]
-    },
-    {
-      "key": "hela-aret-runt",
-      "name": "Hela året runt",
-      "level": "utmanare",
-      "imageUrl": "/img/interest-badges/hela-aret-runt.png",
-      "description": "I det här märket får du sova ute och uppleva naturen under olika årstider.",
-      "criteria": [
-        "Sov ute minst en natt under var och en av årets 12 månader. Det måste inte vara 12 månader i rad, men alla månader måste gås igenom.",
-        "Du får bara använda samma sovplats vid två tillfällen.",
-        "Gör en årstidsbaserad aktivitet vid varje tillfälle. Exempelvis hoppa i en lövhög på hösten, bygg en snöskulptur på vintern, ta ett nattligt bad på sommaren och pyssla med naturmaterial på våren.",
-        "Dokumentera ditt år genom text och bild och dela med dig till dina scoutkompisar."
       ]
     },
     {
