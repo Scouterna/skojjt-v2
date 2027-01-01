@@ -26,8 +26,8 @@ The legacy SAML-based ScoutID is what production Skojjt currently authenticates 
 
 Which flow is used at runtime depends on configuration:
 
-- If `ScoutIdSaml:Enabled` is `true` → **Legacy ScoutID (SAML 2.0)** is used (current production setup).
-- Else if `ScoutId:ClientId` is set → **New ScoutID (Keycloak / OIDC)** is used.
+- If `ScoutIdSaml:Enabled` is `true` → **Legacy ScoutID (SAML 2.0)** is used (no longer used in production or staging).
+- Else if `ScoutId:ClientId` is set → **New ScoutID (Keycloak / OIDC)** is used (production and staging).
 - Else, in `Development`, the **Simulated ScoutID** flow is used.
 
 See [`Program.cs`](../src/Skojjt.Web/Program.cs) for the selection logic.
@@ -272,8 +272,8 @@ if (currentUserService.IsMemberRegistrar(scoutGroupId))
 
 Skojjt selects the authentication backend based on configuration (see [`Program.cs`](../src/Skojjt.Web/Program.cs)):
 
-1. `ScoutIdSaml:Enabled = true` → legacy SAML ScoutID (current production).
-2. Otherwise `ScoutId:ClientId` set → new Keycloak ScoutID (OIDC).
+1. `ScoutIdSaml:Enabled = true` → legacy SAML ScoutID (no longer used in production or staging).
+2. Otherwise `ScoutId:ClientId` set → new Keycloak ScoutID (OIDC), used in production and staging.
 3. Otherwise (Development only) → simulated ScoutID.
 
 ### Legacy ScoutID Configuration — SimpleSAML (`ScoutIdSaml`)
