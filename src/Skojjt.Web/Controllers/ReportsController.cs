@@ -142,8 +142,8 @@ public class ReportsController : ControllerBase
     {
         try
         {
-            // Verify the current user has access to this scout group
-            if (!_currentUserService.HasGroupAccess(scoutGroupId))
+            // The file contains personnummer for the whole scout group, so require member registrar
+            if (!_currentUserService.IsMemberRegistrar(scoutGroupId))
             {
                 return Forbid();
             }
@@ -208,8 +208,8 @@ public class ReportsController : ControllerBase
             return NotFound($"Troop not found with ScoutGroupId={scoutGroupId}, ScoutnetId={scoutnetId} and SemesterId={semesterId}");
         }
 
-        // Verify the current user has access to the troop's scout group
-        if (!_currentUserService.HasGroupAccess(troop.ScoutGroupId))
+        // Troop leaders may only export the troops they have access to
+        if (!_currentUserService.HasTroopAccess(troop.ScoutGroupId, troop.ScoutnetId))
         {
             return Forbid();
         }
@@ -267,8 +267,8 @@ public class ReportsController : ControllerBase
         [FromQuery] int semesterId,
         CancellationToken cancellationToken)
     {
-        // Verify the current user has access to this scout group
-        if (!_currentUserService.HasGroupAccess(scoutGroupId))
+        // The archive contains personnummer for the whole scout group, so require member registrar
+        if (!_currentUserService.IsMemberRegistrar(scoutGroupId))
         {
             return Forbid();
         }
@@ -457,7 +457,8 @@ public class ReportsController : ControllerBase
         if (troopId.HasValue)
         {
             var troop = await _troopRepository.GetWithMembersAsync(troopId.Value, cancellationToken);
-            if (troop == null)
+            // The troop id comes from the URL, so it must belong to the group the user was authorized for
+            if (troop == null || troop.ScoutGroupId != scoutGroupId)
             {
                 return NotFound($"Troop not found: {troopId.Value}");
             }

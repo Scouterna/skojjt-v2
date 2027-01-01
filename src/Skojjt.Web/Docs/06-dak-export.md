@@ -10,14 +10,33 @@ Kommuner i Sverige ger ekonomiskt stöd till föreningar baserat på deras aktiv
 
 1. Gå till kårens sida
 2. Välj **termin**
-3. Klicka på **Exportera DAK** (tillgänglig för registeransvariga)
-4. En XML-fil genereras med all närvarodata för terminen
+3. Öppna **Rapporter & Export** och klicka på **DAK-export (alla avdelningar)** (endast registeransvariga)
+4. En ZIP-fil laddas ner med en XML-fil per avdelning, med närvarodata för terminen
+
+Avdelningsledare kan exportera DAK-filen för sina egna avdelningar från avdelningens sida.
 
 DAK-filen innehåller:
 
 - Information om föreningen (kårens namn och organisationsnummer)
 - Varje sammankomst med datum och närvarande deltagare
 - Deltagarnas personnummer och kön
+
+## Medlemsfil för Göteborg (CSV)
+
+Göteborgs kommun vill även ha en medlemsfil med förnamn, efternamn, personnummer (12 siffror) och om personen har en funktionsnedsättning (Ja/Nej). Endast **registeransvariga** kan ladda ner den.
+
+1. Gå till kårens sida och välj en **termin** under det år filen gäller
+2. Öppna **Rapporter & Export** och klicka på **Aktivitetsbidrag CSV (Göteborg)**
+3. Välj **Årsvis** eller **Terminsvis** och klicka på **Ladda ner CSV**
+4. Ladda upp filen i kommunens e-tjänst och kryssa i **Filen innehåller kolumnnamn**
+
+Filen innehåller de som uppfyller närvarogränsen i kårinställningarna (normalt 10 möten per år eller 5 per termin). Kontrollera detta innan du skickar in den:
+
+- **Funktionsnedsättning** är alltid "Nej", eftersom Skojjt inte lagrar uppgiften. Ändra i filen där det behövs.
+- Personer **utan giltigt personnummer** kommer inte med.
+- Skojjt kontrollerar inte att **medlemsavgiften** är betald.
+
+> **OBS:** Redigera filen i en textredigerare, till exempel Anteckningar. Excel kan tolka personnumren som tal och förstöra dem när filen sparas.
 
 ## Bidragsberäkning
 

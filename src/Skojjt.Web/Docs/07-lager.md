@@ -103,7 +103,7 @@ Lägerdata integreras med Skojjts rapporter:
 
 - **Lägerbidrag** (Göteborg/Stockholm) — lägret kan väljas i lägerbidragsdialogen på terminsvyn
 - **DAK-export** — lägerdagar räknas som sammankomster och ingår i DAK-filen
-- **Aktivitetsbidrag CSV** — lägerdeltagare räknas in i närvarostatistiken
+- **Aktivitetsbidrag CSV** (endast registeransvariga) — lägerdeltagare räknas in i närvarostatistiken
 - **Personflödesgrafen** — läger exkluderas medvetet, eftersom lägerdeltagande inte representerar en avdelningstillhörighet
 
 ## Ta bort ett läger

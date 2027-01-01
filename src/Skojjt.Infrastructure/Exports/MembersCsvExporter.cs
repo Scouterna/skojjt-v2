@@ -9,7 +9,7 @@ namespace Skojjt.Infrastructure.Exports;
 /// <summary>
 /// Generates a members CSV file for Gothenburg municipality attendance grant (aktivitetsbidrag).
 /// Format: "Förnamn;Efternamn;Personnummer;Har funktionsnedsättning"
-/// UTF-8 with BOM, semicolon-delimited.
+/// UTF-8 with BOM, semicolon-delimited. Personnummer is written as 12 digits without dash.
 /// 
 /// See documentation at:
 /// https://goteborg.se/wps/portal/start/foretag-och-organisationer/foreningar/kulturstod-och-bidrag-till-foreningar/ansok-om-bidrag-till-foreningar-inom-idrott-och-fritid/aktivitetsbidrag
@@ -133,9 +133,9 @@ public class MembersCsvExporter : IMembersCsvExporter
 
         foreach (var person in eligiblePersons)
         {
-            // Format personal number with dash: YYYYMMDD-XXXX
+            // Göteborgs kommun expects 12 digits without dash: YYYYMMDDXXXX
             var personnummer = person.PersonalNumber!;
-            var formattedPersonnummer = personnummer.ToFormattedString();
+            var formattedPersonnummer = personnummer.ToString();
 
             sb.Append(person.FirstName);
             sb.Append(';');

@@ -22,7 +22,8 @@ Med någon av dessa roller kan du:
 - **Lägga till** nya medlemmar manuellt
 - Hantera **märken** för kåren
 - Ändra **kårinställningar** (organisationsnummer, etc.)
-- **Exportera DAK-filer**
+- **Exportera DAK-filer** för alla avdelningar på en gång
+- Ladda ner **medlemsfilen** för aktivitetsbidrag i Göteborg (CSV)
 
 ### Avdelningsledare
 
@@ -33,6 +34,8 @@ Avdelningsledare kan:
 - Se och hantera **närvaro** för sina avdelningar
 - Se **medlemmar** i sina avdelningar
 - Hantera **märkesframsteg** för sina avdelningar
+- **Exportera närvaro** (till exempel DAK) för sina avdelningar
+- Ta fram underlag för **lägerbidrag**
 
 ## Hur tilldelas roller?
 
